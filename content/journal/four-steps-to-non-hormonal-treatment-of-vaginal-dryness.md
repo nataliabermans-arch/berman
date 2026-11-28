@@ -16,6 +16,14 @@ tags:
 author: "Dr. Jennifer Berman, MD"
 ---
 
+## Quick Summary
+
+- Vaginal dryness can result from hormonal changes, medications, medical conditions, irritation, and emotional or psychological factors.
+- Identifying the underlying cause is an important first step before choosing a treatment.
+- Non-hormonal options include vaginal moisturizers for ongoing moisture support and lubricants for temporary comfort during sexual activity.
+- Avoiding douches, fragranced products, and other potential irritants may help reduce vaginal discomfort.
+- Persistent dryness, unusual discharge, itching, odor, or bleeding should be evaluated by a healthcare professional to identify the cause and guide appropriate treatment.
+
 Vaginal dryness is much more than a troublesome nuisance. But given the time constraints of office visits, many patients are understandably reluctant to discuss it, spending their limited time on more pressing questions. However, treating the emotional and physical discomfort that dryness can impose on a woman’s life is an opportunity to greatly improve her quality of life. For that reason, it is important to fully appreciate and communicate the potential for good that can come as a result of the right diagnosis and effective treatment for this correctable predicament.
 
 Vaginal dryness ranks among the 10 most common problems occurring during menopause. According to a recent Gallup study,(1) as many as 13.9 million women 18 and older have experienced vaginal dryness. As Baby Boomers continue to age, this number has steadily risen well past 15 million. Over a quarter (26 percent) of women 50 and older experience irritating, recurring vaginal dryness, and 12 percent of women under 40 complain of it. Among those complaining of vaginal dryness, nearly nine out of 10 women (87 percent) describe it as at least moderately bothersome, with 51 percent finding it very bothersome.(2)
@@ -35,6 +43,8 @@ With a dry condition, not only is sexual intercourse uncomfortable and even pain
 Changes in vaginal moisture can occur in response to hormonal cycles, for example during breastfeeding, menopause, or while on low-dose oral contraceptives. It can also occur in response to douching, pelvic radiation, prolonged use of tampons, advanced endometriosis and a variety of medications and other causes.(7)
 
 Some cancer treatment medications, such as tamoxifen (Nolvadex) and – aromatase inhibitors such as Arimidex, designed to interfere with the aromatization of androgens to estrogens, may produce vaginal dryness. (8) Allergy medications and antihistamines can also dry out the body’s mucous membranes, causing dryness in the vaginal wall. Certain ulcer, antidepressant and high blood pressure medications can contribute to vaginal dryness.
+
+Women experiencing persistent discomfort can explore more about [vaginal dryness symptoms and treatment options](/vaginal-dryness-and-its-impact-on-everyday-life/).
 
 Estrogen causes the vagina to thicken and moisten. When estrogen levels become depleted, [hormone therapy](/services/menopause-hormones/) (HT) with estrogen is the most-often prescribed treatment for vaginal dryness; but it may also slightly increase a woman’s risk for breast and/or uterine cancer. (9) Understandably, many women are opting to try other means of relief.
 
@@ -136,6 +146,8 @@ First and foremost, avoid routinely using chemicals or products such as douches 
 
 Seek professional counseling for psychological or emotional stress, past or current sexual abuse, and establish and maintain a good emotional life with a strong level of support from friends and/or family. Stabilizing emotional or psychological suffering, stress and anxieties can go a long way toward ensuring longer-term physical health and well-being. If you are sexually active, make sure there is adequate foreplay to increase lubrication. As coital frequency increases, vaginal lubrication often increases as well.
 
+According to the [North American Menopause Society](https://pubmed.ncbi.nlm.nih.gov/32852449/), non-prescription moisturizers and lubricants can provide sufficient relief for many women with mild genitourinary symptoms, although treatment selection depends on symptom severity and individual needs. Read the NAMS position statement on genitourinary syndrome of menopause.
+
 Step 4: Treat the problem directly with a good vaginal moisturizer
 
 In addition to treating the underlying physiological, emotional and psychological causes of dryness, there are a number of safe, over-the-counter treatments specifically designed to alleviate this problem. Among them, one of the best and longest acting is Replens Vaginal Moisturizer. Studies have shown Replens to be an effective complement to vaginal estrogen creams in treating dryness and it works well without estrogen. (20) Lubrin is another product found over the counter.
@@ -143,6 +155,20 @@ In addition to treating the underlying physiological, emotional and psychologica
 Replens has been proven safe and effective for women suffering from cancer and taking medications including Tamoxifen. (21) It alleviates vaginal dryness safely and quickly for those with diabetes, after childbirth, during and after menstruation, and during sexual intercourse, particularly with a partner taking Viagra. A moisturizer differs significantly from lubricant, and should be used in different situations. Vaginal lubricants are short-term help used to ease discomfort with sexual intercourse and do not correct the vaginal dryness.
 
 Replens is made with the bio-adhesive ingredient, Polycarbophil, that re-moisturizes and normalizes the vagina, replenishing and maintaining natural moisture for up to three days per application. In a clinical study of 89 peri- and post-menopausal women suffering vaginal dryness, the Replens polycarbophil-based moisturizer was found by over 61 percent to be the preferred option over the two other options: estrogen hormonal replacement therapy, and KY Jelly, a non-prescription water-based lubricant. (22)
+
+Another option worth discussing is the use of [vaginal moisturizer suppositories](/vaginal-moisturizer-suppositories-guide/), which are designed to provide ongoing moisture support.
+
+## What Is the Difference Between a Vaginal Moisturizer and a Lubricant?
+
+A vaginal moisturizer is designed for regular use to help relieve ongoing dryness, while a personal lubricant is used during sexual activity to reduce friction and discomfort. Although both products can improve comfort, they serve different purposes.
+
+**Vaginal moisturizers** are generally applied on a regular schedule, independent of sexual activity. They help maintain moisture and provide longer-lasting symptom relief. Depending on the product, they may be used internally or externally.
+
+**Personal lubricants** are applied before or during sexual activity to reduce friction and make intimacy more comfortable. They provide temporary lubrication but do not treat the underlying cause of persistent vaginal dryness.
+
+Some women benefit from using both products. A regular moisturizer may help manage everyday dryness, while a lubricant can provide additional comfort during intercourse.
+
+When choosing either product, consider its ingredients and intended use. Fragrance-free products designed for vaginal use may help reduce irritation. If you experience burning, itching, or worsening discomfort after using a product, stop using it and discuss the reaction with your healthcare professional.
 
 What else works?
 
@@ -163,6 +189,23 @@ A mixture of soy flour (6 tablespoons) and flaxseed (2 tablespoons) has been sho
 Some women have tried opening a soft gel of Vitamin E oil and squirting it into the vagina daily for about a week, and after that once or twice per week. While adequate oral vitamin E intake has long been associated with healthy skin, there is little data to suggest that using E topically in the vagina is any more effective than any other oil (27).
 
 In short, it’s best to stick with treatment, either prescription or over-the-counter, that has proven safe and effective. It is best to avoid self-treatments that have not been the subject of scientific and medical study over a long period of time.
+
+## When Should You See a Doctor About Vaginal Dryness?
+
+You should speak with a healthcare professional if vaginal dryness persists, causes painful intercourse, interferes with daily activities, or occurs alongside other unusual symptoms. Although mild dryness may improve with non-hormonal moisturizers and lubricants, persistent symptoms can indicate an underlying condition that needs evaluation.
+
+Consider scheduling an appointment if you experience:
+
+- Persistent vaginal or vulvar itching, burning, or irritation
+- Pain during sexual activity that continues despite using a lubricant
+- Unusual vaginal discharge or a noticeable change in odor
+- Recurrent symptoms that do not improve with over-the-counter products
+- Bleeding after intercourse or unexplained vaginal bleeding
+- Dryness accompanied by urinary discomfort, urgency, or recurrent urinary symptoms
+
+These symptoms do not necessarily mean that something serious is wrong, but they should not automatically be attributed to vaginal dryness. Infections, dermatologic conditions, hormonal changes, and other medical issues can produce overlapping symptoms.
+
+A healthcare professional can review your symptoms, medical history, and medications and determine whether a physical examination or appropriate testing is needed. Getting the correct diagnosis helps ensure that treatment addresses the underlying problem rather than simply masking the discomfort.
 
 Final Word About Dryness
 
@@ -272,3 +315,12 @@ References
 3. _Bygdeman, M., & Swahn, M. L. (1996). Replens versus dienoestrol cream in the symptomatic treatment of vaginal atrophy in postmenopausal women. Maturitas, 23, 259-63. *[PubMed Official Source](https://pubmed.ncbi.nlm.nih.gov/8794418/)*.
 4. _Loprinzi, C. L., Abu-Ghazaleh, S., Sloan, J. A., et al. (1997). Phase III randomized double-blind study to evaluate the efficacy of a polycarbophil-based vaginal moisturizer in women with breast cancer. J Clin Oncol, 15(3), 969-73. *[ASCO Publications](https://ascopubs.org/doi/10.1200/JCO.1997.15.3.969?referrer=https%3A%2F%2Fwww.google.com%2F)*.
 5. _4. Mignogna, M. D., Fedele, S., Russo, L. L., et al. (2005). Sjogren’s syndrome: the diagnostic potential of early oral manifestations preceding hyposalivation/xerostomia. J Oral Pathol Med, 34, 1-6. *[Wiley Online Library](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1600-0714.2004.00247.x)*.
+
+## Conclusion: Finding the Right Non-Hormonal Treatment for Vaginal Dryness
+
+Non-hormonal treatment for vaginal dryness begins with understanding what is causing the discomfort. Hormonal changes, medications, medical conditions, infections, and external irritants can all contribute to vaginal dryness, so identifying the underlying factors is an important part of effective care.
+
+A thorough medical evaluation, attention to personal health and lifestyle factors, and appropriate use of vaginal moisturizers and lubricants can help many women manage their symptoms without hormone-based treatment. However, persistent discomfort, unusual discharge, odor, itching, or unexplained bleeding should not be treated with over-the-counter products alone.
+
+There is no single solution that works for every woman. The most appropriate approach depends on the cause and severity of symptoms, medical history, and individual treatment preferences. With an accurate diagnosis and evidence-based guidance, women can make informed decisions about non-hormonal options and improve their everyday comfort and intimate health.
+
