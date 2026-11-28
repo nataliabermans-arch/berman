@@ -20,7 +20,7 @@ Many of us are familiar with the occasional twinge or cramp in our lower abdomen
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
 - **Get a Clear Diagnosis First**: Sharp pelvic pain can stem from many sources, from harmless ovulation to conditions like endometriosis. A professional diagnosis is the only way to identify the root cause and find the right treatment instead of just masking symptoms.
 - **Know When to Seek Immediate Help**: While most pelvic pain isn’t an emergency, sudden and severe pain—especially with a fever or dizziness—requires immediate medical attention. Trust your body’s warning signs and don’t wait to get checked out.
