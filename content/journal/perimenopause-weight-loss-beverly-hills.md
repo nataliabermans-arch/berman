@@ -5,8 +5,7 @@ title: >-
   Women, Los Angeles
 italicWord: Angeles
 excerpt: >-
-  Get practical tips on Perimenopause and Weight Loss Beverly Hills. Learn how
-  to manage symptoms, nutrition, and fitness for lasting results.
+  Learn what contributes to weight gain during perimenopause and explore practical strategies for nutrition, strength training, sleep, and medical support.
 category: Body Contouring
 publishedAt: "2026-03-11T16:04:51Z"
 updatedAt: "2026-03-11T16:04:51Z"
@@ -22,11 +21,16 @@ You’ve probably been told your whole life that weight management comes down to
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Hormonal shifts are the primary driver of weight gain**: Perimenopause changes your body’s chemistry, leading to a slower metabolism, different fat storage patterns, and increased insulin resistance. This isn’t about effort; it’s about your biology’s new normal.
-- **Adapt your wellness routine with new priorities**: Focus on building muscle through strength training to support your metabolism, eating an anti-inflammatory diet rich in protein and fiber, and managing stress and sleep to keep appetite-regulating hormones in check.
-- **A personalized medical plan offers targeted solutions**: If lifestyle changes aren’t enough, working with a specialist can provide clarity. Treatments like [Bioidentical Hormone](/services/menopause-hormones/) Replacement Therapy, based on thorough hormone testing, address the root cause of your symptoms for more effective results.
+- Weight gain during midlife is influenced by several factors, including aging, changes in muscle mass, physical activity, nutrition, sleep, and menopause-related changes in body fat distribution.
+- Perimenopause may be associated with a shift toward more abdominal fat, even when overall weight changes only slightly.
+- A balanced eating pattern with adequate protein and fiber can support healthy weight management and help maintain muscle.
+- Combining strength training with aerobic activity supports muscle, physical function, and overall health during midlife.
+- Poor sleep and persistent menopause symptoms can make healthy routines harder to maintain, so addressing them is an important part of a broader wellness plan.
+- Supplements should be selected for specific nutritional or medical needs. They are not proven stand-alone treatments for perimenopause weight loss.
+- Menopausal hormone therapy may help manage certain menopause symptoms, but it should not be used as a weight-loss treatment.
+
 
 ## Why Perimenopause Can Lead to Weight Gain
 
@@ -54,7 +58,15 @@ It’s easy to feel frustrated when the diet and exercise routines that always w
 
 ### How Estrogen Affects Your Metabolism
 
-Think of estrogen as one of your body’s primary metabolic conductors. For years, it helped direct fat storage to your hips and thighs, partly in preparation for potential pregnancies. As you enter perimenopause, your ovaries produce less estrogen. This decline signals a major shift in your body’s operations. Without as much estrogen to guide it, your body begins to store fat more centrally, around the abdomen. This is why many women notice a change in their body shape, even if their weight hasn’t changed dramatically. This hormonal shift can also slow down your overall metabolism, meaning you burn fewer calories at rest. Addressing these changes often requires a new approach, and for some, hormone replacement therapy can help restore balance.
+Estrogen changes during the menopause transition can influence where your body stores fat, particularly around the abdomen. However, estrogen is not the only factor behind midlife weight gain. Aging, changes in muscle mass, daily activity, sleep, nutrition, and other health factors also contribute.
+
+During perimenopause, estrogen levels can fluctuate before declining as menopause approaches. These changes may affect body composition and increase the tendency to store fat around the waist. This can explain why some women notice a change in their body shape even when their overall weight has not changed significantly.
+
+It is important to distinguish between weight gain and changes in fat distribution. A woman may notice more abdominal fat without experiencing a dramatic increase on the scale. Waist circumference, body composition, and other health indicators can provide a broader picture than weight alone.
+
+Menopausal hormone therapy may be appropriate for managing certain bothersome menopause symptoms after an individual medical assessment. However, it should not be used or presented as a weight-loss treatment. Sustainable weight management still depends on a combination of nutrition, physical activity, strength training, sleep, and appropriate medical care.
+
+The [International Menopause Society explains](https://www.tandfonline.com/doi/full/10.1080/13697137.2025.2585487) that midlife weight gain is influenced largely by chronological aging, while menopause-related estrogen changes are particularly associated with increased abdominal fat distribution. Read the International Menopause Society recommendations on women's midlife health and menopause.
 
 ### The Link Between Insulin and Fat Storage
 
@@ -62,23 +74,41 @@ Hormones don’t operate in a vacuum. The drop in estrogen can also affect how y
 
 ### How Poor Sleep Impacts Your Appetite
 
-Perimenopause can disrupt your sleep with symptoms like night sweats, anxiety, and insomnia. Unfortunately, a lack of quality sleep does more than just make you feel tired; it directly impacts the hormones that control your appetite. When you’re sleep-deprived, your body produces more ghrelin, the “hunger hormone,” and less leptin, the hormone that signals fullness. This hormonal imbalance can lead to intense cravings for sugary and high-fat foods, making it much harder to stick to a healthy eating plan. Over time, this cycle of poor sleep and increased calorie intake can contribute to significant weight gain and increase your risk for other health issues. Prioritizing sleep is a non-negotiable part of any effective perimenopausal weight management plan.
+Poor sleep during perimenopause can make weight management more difficult by affecting energy, appetite, food choices, and motivation to exercise. Night sweats, hot flashes, mood changes, and insomnia may interrupt sleep and make it harder to maintain consistent healthy routines.
+
+When you do not get enough restorative sleep, you may feel hungrier, experience stronger cravings, or have less energy for physical activity the following day. Sleep disruption can also make it harder to plan meals, prepare nutritious food, and maintain a regular exercise schedule. These effects can create a cycle that makes weight management more challenging.
+
+A practical approach starts with consistent sleep and wake times, a comfortable bedroom environment, and a relaxing bedtime routine. Regular physical activity during the day may also support better sleep. If night sweats, hot flashes, or persistent insomnia are repeatedly interrupting your rest, discuss these symptoms with a healthcare professional rather than assuming they are simply part of aging.
+
+Sleep is one part of a broader weight-management strategy. It works alongside balanced nutrition, regular movement, strength training, and stress management. Improving sleep may make these habits easier to maintain, even though sleep changes alone do not determine whether someone gains or loses weight.
 
 ## How to Lose Weight During Perimenopause
 
-If you’ve noticed that your usual diet and exercise routine isn’t working like it used to, you’re not alone. Perimenopause changes the game, and losing weight requires a new strategy that works with your shifting hormones. Instead of focusing on restriction, let’s look at three key areas you can adjust to feel your best: nourishing your body with the right foods, building strength to fire up your metabolism, and creating routines that support your sleep and stress levels.
+Losing weight during perimenopause usually requires a consistent approach that combines nutrition, physical activity, strength training, sleep, and realistic long-term habits. There is no single diet or exercise routine that works for every woman, so the best starting point is a plan that fits your health, preferences, and daily routine.
 
-### Eat for Your Hormones
+### Eat a Balanced, Nutrient-Dense Diet
 
-During perimenopause, declining estrogen and progesterone levels can change how your body stores fat, often leading to more weight around your midsection. To counteract this, focus on eating for your hormones. This means prioritizing whole foods packed with fiber, like fruits and vegetables, and lean proteins to keep you full. Incorporate foods rich in calcium, iron, and magnesium, such as leafy greens, nuts, and beans. At the same time, try to limit processed foods, sugary drinks, and excess salt, which can worsen inflammation. Making these simple swaps can make a significant difference and help you manage your overall health during this transition.
+Build meals around vegetables, fruits, whole grains, beans, and other fiber-rich foods. Include protein sources such as fish, poultry, eggs, dairy products, beans, or lentils to support fullness and help maintain muscle. Healthy fats from foods such as nuts, seeds, olive oil, and avocado can also be part of a balanced eating pattern.
 
-### Build Muscle to Support Your Metabolism
+Pay attention to portion sizes and overall food intake without relying on extreme restriction. Reducing frequent sugary drinks and highly processed foods may help you manage calorie intake while improving the nutritional quality of your meals. Your nutritional needs can vary, so a registered dietitian or qualified healthcare professional can help you develop a suitable eating plan.
 
-As we age, we naturally lose muscle mass, which slows down our metabolism since muscle burns more calories than fat. This is why strength training becomes so important during perimenopause. You don’t have to become a bodybuilder; simply incorporating resistance training two to three times a week helps build and maintain lean muscle. This supports a healthier metabolism and helps your body burn calories more efficiently. A well-rounded routine combines aerobic activities like brisk walking with resistance training and balance exercises. This approach not only helps with weight management but also strengthens your bones.
+For more practical ways to support well-being through daily habits, explore these [lifestyle strategies for managing menopause symptoms](/thriving-in-menopause-and-beyond/).
 
-### Manage Stress and Prioritize Sleep
+### Include Strength Training and Aerobic Activity
 
-Stress and sleep are two of the most underrated factors in perimenopausal weight gain. When you’re stressed, your body produces more cortisol, a hormone that can trigger cravings and encourage fat storage around your abdomen. Likewise, poor sleep disrupts the hormones that regulate your appetite, making you feel hungrier. Prioritizing your well-being is crucial. Find healthy ways to manage stress, whether through meditation, yoga, or a hobby you love. Aim for seven to eight hours of quality sleep per night to help your body recover and keep your appetite in check. These habits are foundational to any successful women’s wellness plan.
+Strength training is particularly useful during midlife because it helps preserve and build muscle. Muscle mass supports physical function and contributes to daily energy expenditure. Resistance exercises can include weights, resistance bands, bodyweight movements, or supervised strength sessions.
+
+Combine resistance training with aerobic activity such as walking, cycling, swimming, or other activities you enjoy. Start at a level that matches your current fitness and increase gradually. If you have joint pain, a chronic condition, or have been inactive for a long time, ask a healthcare professional how to begin safely.
+
+A [2026 clinical review in Menopause](https://pmc.ncbi.nlm.nih.gov/articles/PMC13592837/) discusses weight management during the menopause transition and emphasizes nutrition, physical activity, resistance training, and behavioral support as central parts of care. Read the review on weight management in midlife women.
+
+### Manage Stress and Make Sleep a Priority
+
+Stress and sleep problems can make it harder to follow a consistent weight-management routine. Consider practical habits such as keeping a regular sleep schedule, reducing stimulating activities before bed, and using relaxation techniques that fit your lifestyle.
+
+Walking, breathing exercises, meditation, yoga, and enjoyable hobbies may help you manage daily stress. If hot flashes, night sweats, or anxiety repeatedly interfere with sleep, discuss those symptoms with a healthcare professional. Addressing the symptoms that disrupt your routine may help you stay consistent with nutrition and physical activity.
+
+The goal is not to follow a perfect routine every day. It is to build habits that are realistic enough to maintain over time. Perimenopause can also affect emotional well-being, and women experiencing mood changes alongside sleep disruption may find it helpful to understand [how to manage perimenopause mood swings](/manage-perimenopause-mood-swings/).
 
 ## Medical Support for Perimenopause Weight Management
 
@@ -106,27 +136,26 @@ The goal is to provide you with a complete set of tools for achieving and mainta
 
 ## Which Supplements Can Help with Perimenopause Weight Loss?
 
-Navigating the supplement aisle can feel overwhelming, especially when you’re looking for something to support you through perimenopause. While no single pill is a magic solution for weight loss, the right supplements can play a powerful supporting role in a holistic plan that includes a balanced diet, regular movement, and stress management. Think of them as helpers that can fill nutritional gaps, support your changing metabolism, and ease some of the symptoms that make weight management feel so challenging during this phase.
+No supplement has been established as a reliable stand-alone treatment for weight loss during perimenopause. Supplements may be useful when they address a confirmed nutritional deficiency or a specific health need, but they should not replace balanced nutrition, physical activity, sleep, or appropriate medical care.
 
-The key is to be strategic. Instead of grabbing every bottle that promises results, it’s about understanding which ingredients are backed by science and how they fit into your unique health profile. From vitamins that support your energy levels to herbs that help balance your system, certain supplements can make a real difference. Below, we’ll explore some of the most effective options, where to find quality products in the Beverly Hills area, and why getting expert advice before you start is the most important step you can take.
+### Supplements Should Match Your Individual Needs
 
-### Supplements That Actually Work
+Vitamin D and calcium are important for bone health, particularly as women move through the menopause transition. However, taking extra amounts does not automatically lead to weight loss. Omega-3 supplements, probiotics, and B-complex vitamins also should not be presented as proven perimenopause weight-loss treatments.
 
-When it comes to perimenopause, certain nutrients become even more crucial. Research points to a few key players that can help manage weight and overall well-being. Vitamin D and calcium are essential for bone health, which is a concern as estrogen declines. Omega-3 fatty acids can help reduce inflammation, a common contributor to weight gain. Probiotics support a healthy gut, which is directly linked to your metabolism. B-complex vitamins are also fantastic for maintaining energy levels.
+Whether a supplement is appropriate depends on your diet, health history, medications, and any confirmed nutritional deficiencies. A healthcare professional can help determine whether testing or supplementation is necessary.
 
-Some women also find relief with herbal supplements or targeted formulas designed to address hormonal shifts. The goal is to find a combination that addresses your specific needs, whether that’s curbing cravings or supporting your metabolic health. A comprehensive list of the best supplements for perimenopause can give you a great starting point for a conversation with your doctor.
+### Be Careful with Products Marketed for Hormone Balance or Weight Loss
 
-### Where to Find Quality Supplements Locally
+Products marketed as hormone-balancing or metabolism-boosting supplements may make claims that are not supported by strong clinical evidence. Herbal ingredients can also cause side effects or interact with prescription medications. A product being labeled natural does not automatically make it safe or effective.
 
-Living in Beverly Hills gives you access to some of the best wellness resources available. You can find high-quality supplements at dedicated health food stores, boutique pharmacies, and specialized wellness clinics. Many local practitioners offer curated selections of professional-grade supplements that you can’t find on typical store shelves. These products are often more potent and free from unnecessary fillers.
+Before purchasing a supplement, check the ingredients, serving size, safety information, and whether the claims are supported by reliable evidence. Avoid products that promise rapid weight loss, claim to correct all hormonal problems, or suggest that they can replace medical treatment.
 
-Some local clinics even offer weight loss supplementary products designed to complement a broader health plan. The advantage of sourcing supplements locally through a trusted provider is the guidance that comes with them. Instead of guessing what you need, you can get a professional recommendation based on your health goals and any symptoms you’re experiencing.
+### Discuss Supplements with Your Healthcare Professional
 
-### Supplement Safety and Expert Advice
+Speak with a qualified healthcare professional before starting a new supplement, especially if you take prescription medication or have an existing health condition. Your clinician can review potential interactions and help you decide whether a supplement is appropriate.
 
-Before you add any new supplement to your routine, it’s essential to talk to a healthcare professional. This step is non-negotiable. A specialist can run tests to identify any nutritional deficiencies and recommend the right dosages for your body. They can also ensure that a new supplement won’t interfere with any medications you’re currently taking. This personalized approach is far safer and more effective than trying to figure it out on your own.
+For women experiencing perimenopause-related symptoms, a medical consultation can also help distinguish symptoms associated with the menopause transition from other health concerns. Treatment should be based on an appropriate assessment, not on the assumption that every change in weight is caused by a hormone deficiency.
 
-A comprehensive plan for perimenopause often involves more than just supplements. Your doctor might discuss other options, such as bioidentical hormone replacement therapy, to address the root cause of your symptoms. By working with an expert like Dr. Berman, you can create a safe, effective, and personalized plan that treats you as a whole person.
 
 ## Find the Right Fitness Support in Beverly Hills
 
@@ -172,6 +201,8 @@ It’s one thing to notice a few pounds creeping on, but it’s another when wei
 
 When looking for a doctor in Beverly Hills, you want someone who truly understands the complexities of perimenopause. Look for a specialist who takes a personalized approach, listening to your unique concerns rather than offering a one-size-fits-all solution. The right expert will focus on your overall wellness, combining medical expertise with a deep understanding of women’s health. Dr. Jennifer Berman is known for her comprehensive and compassionate approach to women’s wellness. She specializes in creating customized treatment plans that address the root cause of your symptoms, acting as a supportive partner in your health journey.
 
+For a separate discussion of prescription weight-management options, read about [GLP-1 weight-loss treatment](/dr-jennifer-berman-glp1-weight-loss/) considerations during menopause.
+
 ### Your First Consultation: What to Expect
 
 Your first visit should feel like a collaborative conversation about your health. Expect a thorough evaluation that includes a detailed discussion of your symptoms, a physical exam, and a review of your medical history. To get a complete picture of what’s happening with your hormones, your doctor will likely order specific tests to check your hormone levels and other health markers. Based on these results, a specialist can create a personalized treatment plan for you. This might include recommendations for Bioidentical Hormone Replacement Therapy, lifestyle adjustments, or other therapies to help you regain control over your health.
@@ -197,12 +228,31 @@ Your wellness plan should be a living document, not a rigid set of rules. As you
 
 ## Frequently Asked Questions
 
-**Why does perimenopause weight gain feel so different from other weight I’ve gained in the past?** Perimenopausal weight gain is driven by internal biological shifts, not just lifestyle habits. As estrogen levels decline, your body’s fat storage patterns change, often moving fat to your abdomen. At the same time, you naturally begin to lose muscle mass, which slows your metabolism. This means your body is fundamentally operating under a new set of rules, which is why the weight can feel so stubborn and different from anything you’ve experienced before.
+### Q: 1. Why does perimenopause weight gain feel different from other weight I’ve gained in the past?
 
-**Is it possible to lose this weight with just diet and exercise?** For some women, dedicated lifestyle changes can be effective. However, because the weight gain is tied to hormonal and metabolic changes, many find that their usual diet and exercise routines no longer work. If you feel like you’re doing everything right but not seeing results, it’s not a personal failure. It often means you need a strategy that also addresses the underlying hormonal shifts, which is where medical support can be a game-changer.
+Weight changes during perimenopause can feel different because body composition and fat distribution may change during midlife. Aging-related changes, reduced muscle mass, activity levels, sleep disruption, and fluctuating estrogen can all contribute. Some women notice more abdominal fat even when their overall weight has not changed dramatically. These changes are not simply a reflection of willpower, and a sustainable plan should consider more than the number on the scale.
 
-**What’s more important for managing perimenopause weight: changing my diet or changing my workout routine?** Think of them as equally important partners. You can’t out-exercise a diet that doesn’t support your hormonal health. Your nutrition should focus on anti-inflammatory foods, lean protein, and fiber to help manage blood sugar and cravings. At the same time, strength training becomes essential to build and maintain muscle, which directly supports a healthy metabolism. A combination of both is the most effective approach.
+### Q: 2. Is it possible to lose weight during perimenopause with just diet and exercise?
 
-**I’m doing everything right but still not seeing results. When should I consider seeing a specialist?** It’s time to see a specialist when your efforts feel frustratingly ineffective and the weight gain is accompanied by other symptoms that impact your quality of life. If you’re also dealing with persistent fatigue, poor sleep, mood swings, or brain fog, it’s a clear sign that your body needs more support. A doctor can help you get to the root of the issue instead of just treating the symptoms.
+Yes, many women can manage their weight through consistent nutrition and physical activity. A balanced eating pattern, appropriate portion sizes, regular aerobic activity, and strength training are important foundations. However, the right approach varies from person to person. If weight changes continue despite consistent habits, a healthcare professional can assess other possible contributors, including medications, sleep problems, and underlying medical conditions.
 
-**How exactly does hormone replacement therapy help with weight management?** Bioidentical Hormone Replacement Therapy (BHRT) helps by addressing the hormonal imbalances that contribute to weight gain. By restoring estrogen and other key hormones to optimal levels, BHRT can help regulate your metabolism, reduce your body’s tendency to store belly fat, improve your sleep quality, and increase your energy levels. This makes it easier for your healthy diet and exercise habits to be effective again.
+### Q: 3. What is more important for managing perimenopause weight: changing my diet or changing my workout routine?
+
+Both nutrition and physical activity matter, and they work best as part of the same plan. A nutrient-dense eating pattern can help manage overall calorie intake and provide the protein needed to support muscle. Strength training helps preserve muscle, while aerobic activity supports cardiovascular health and energy expenditure. The most useful routine is one that is safe, realistic, and sustainable for your health and fitness level.
+
+### Q: 4. I’m doing everything right but still not seeing results. When should I consider seeing a specialist?
+
+Consider seeking medical guidance if weight changes persist despite consistent habits, or if they occur alongside symptoms such as ongoing fatigue, disrupted sleep, hot flashes, or other changes that affect your daily life. Weight gain can have several causes, so a clinician may review your medical history, medications, lifestyle, and symptoms to determine whether further assessment is appropriate. You do not need to wait until the problem becomes severe to ask for help.
+
+### Q: 5. How exactly does hormone replacement therapy help with weight management?
+
+Menopausal hormone therapy is used to manage certain menopause symptoms, not as a weight-loss treatment. For some women, treating bothersome symptoms such as hot flashes and night sweats may make it easier to sleep and maintain healthy routines. Hormone therapy may also influence body-fat distribution, but it should not be prescribed solely to reduce weight or abdominal fat. A healthcare professional can discuss whether hormone therapy is appropriate for your symptoms and medical history.
+
+## Conclusion
+
+Weight gain during perimenopause can be frustrating, especially when the habits that once worked no longer seem to produce the same results. However, midlife weight changes are influenced by several factors, including aging, body composition, physical activity, nutrition, sleep, and hormonal changes. Understanding these influences can help you move away from restrictive diets and toward a more sustainable approach.
+
+Prioritize balanced meals, regular movement, strength training, adequate sleep, and realistic goals. If weight changes persist or occur alongside disruptive perimenopause symptoms, a healthcare professional can help assess possible causes and discuss appropriate options.
+
+For women in Beverly Hills and the greater Los Angeles area, [Dr. Jennifer Berman](/) and the Berman Women's Wellness team provide women's wellness consultations. A personalized assessment can help clarify which aspects of your health need attention and whether any medical services are appropriate for your circumstances.
+
