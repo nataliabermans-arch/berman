@@ -20,91 +20,157 @@ Vaginal dryness is one of those topics we don’t talk about enough, yet it’s 
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Focus on long-term hydration, not just temporary fixes**: Vaginal moisturizers work by being absorbed into the tissue to restore moisture from within, while lubricants only provide surface-level relief for sexual activity.
-- **Prioritize gentle, effective ingredients**: Look for products containing proven hydrators like hyaluronic acid and avoid common irritants such as fragrances, glycerin, and parabens to ensure you are soothing, not aggravating, sensitive tissue.
-- **Don’t hesitate to seek expert advice**: Over-the-counter suppositories are a great starting point, but if your symptoms persist, a conversation with your doctor is essential. A professional can provide a personalized plan and help you decide between non-hormonal and hormonal treatment options.
+- Vaginal moisturizer suppositories are designed for regular use to help relieve ongoing vaginal dryness and discomfort.
+- Unlike lubricants, which reduce friction during sexual activity, moisturizers provide longer-lasting moisture between sexual encounters.
+- Some vaginal suppositories contain hyaluronic acid, which helps attract and retain water. Other formulations use different moisturizing ingredients.
+- No single ingredient or product is best for everyone. Your symptoms, sensitivities, medical history, and product instructions should guide your choice.
+- Vaginal moisturizers may help with dryness, but they do not necessarily correct the underlying cause, such as low estrogen.
+- Follow the product's instructions for insertion and frequency. Stop using it if you experience persistent burning, itching, or irritation.
+- If dryness continues, becomes painful, or occurs with unusual discharge, bleeding, or urinary symptoms, speak with a healthcare professional.
 
 ## How Do Vaginal Moisturizer Suppositories Work?
 
-If you’re dealing with vaginal dryness, you know it’s more than just a minor inconvenience. It can affect your comfort, confidence, and intimacy. Vaginal moisturizer suppositories are designed to tackle this issue head-on by delivering long-lasting hydration directly where you need it most. Unlike topical creams or temporary lubricants, these suppositories work from the inside out to restore moisture to the vaginal tissues. They are a discreet and effective way to manage dryness, helping you feel more like yourself again. Understanding how they work is the first step toward finding the right solution for your body.
+Vaginal moisturizer suppositories work by releasing moisturizing ingredients inside the vagina to help relieve dryness and discomfort. Depending on the formulation, the suppository dissolves or softens after insertion, allowing its ingredients to come into contact with the vaginal lining. These products are generally intended for regular use rather than only during sexual activity. They can help improve moisture and reduce friction, although they do not necessarily treat the underlying cause of vaginal dryness.
 
 ### What Causes Vaginal Dryness?
 
-Vaginal dryness can happen for many reasons, and it’s incredibly common. The primary cause is often a drop in estrogen levels. This happens naturally during perimenopause and menopause, but it can also occur after childbirth, while breastfeeding, or as a side effect of certain medications like antihistamines or some birth control pills. The resulting discomfort can range from itching and burning to pain during sex. If you’re experiencing these symptoms, know that you’re not alone and that effective help is available. A personalized vaginal dryness treatment plan can address the root cause of your discomfort and provide lasting relief.
+Vaginal dryness can result from hormonal changes, medications, and other health or life circumstances. A decline in estrogen is a common cause, particularly during perimenopause and menopause. Dryness can also occur after childbirth, while breastfeeding, or in association with certain medications, including some antihistamines and hormonal contraceptives.
 
-### How Suppositories Provide Lasting Moisture
+Symptoms may include itching, burning, irritation, and discomfort or pain during sexual activity. Because several conditions can cause similar symptoms, persistent dryness should not automatically be assumed to be a hormonal problem.
 
-Vaginal moisturizer suppositories are specifically designed to be inserted into the vagina, where they dissolve and release their hydrating ingredients. Think of it like a deep conditioning treatment for your vaginal tissues. These ingredients, often including hyaluronic acid, are absorbed directly into the cells of the vaginal wall. This process increases the water content in the tissue, helping restore natural moisture and elasticity. Unlike lubricants that only provide temporary surface-level slickness, a suppository offers ongoing relief that can last for several days. This internal hydration helps soothe irritation and makes daily activities, as well as intimacy, much more comfortable.
+For a closer look at common symptoms and possible causes, see [Vaginal Dryness: Symptoms, Causes & Treatments](/vaginal-dryness-and-its-impact-on-everyday-life/).
 
-### Moisturizers vs. Lubricants: What’s the Difference?
+### How Suppositories Provide Moisture
 
-It’s easy to confuse vaginal moisturizers with lubricants, but they serve very different purposes. Lubricants are for on-the-spot use, typically right before or during sex, to reduce friction and make intercourse more comfortable. They sit on top of the skin and provide temporary relief. On the other hand, vaginal moisturizers are meant for regular use to address the underlying issue of dryness. They are absorbed by the skin to rehydrate the tissue itself, providing long-term comfort. If dryness is causing pain and contributing to a low libido, using a regular moisturizer can help restore comfort and confidence over time, while a lubricant can help in the moment.
+Vaginal moisturizer suppositories are inserted into the vagina, where the product softens or dissolves and releases its moisturizing ingredients. Some formulations contain hyaluronic acid, a substance that attracts and holds water. Other products use different moisturizing ingredients designed to help maintain moisture and reduce friction.
+
+The exact way a product works depends on its formulation. It is more accurate to say that these ingredients help hydrate the vaginal surface and surrounding tissue than to claim that every ingredient is absorbed directly into vaginal cells.
+
+Unlike a lubricant used immediately before or during sex, a vaginal moisturizer is intended to provide ongoing relief when used according to its instructions. The duration of relief varies by product and individual response, so it should not be assumed that every suppository provides several days of hydration.
+
+### Moisturizers vs. Lubricants: What's the Difference?
+
+Vaginal moisturizers and lubricants both help reduce discomfort associated with dryness, but they are designed for different situations.
+
+- **Vaginal moisturizers:** Used regularly to help maintain moisture and relieve ongoing dryness between sexual activities.
+- **Vaginal lubricants:** Used before or during sexual activity to reduce friction and make intimacy more comfortable.
+
+A moisturizer may help manage everyday dryness, while a lubricant can provide additional comfort during sex. Some women use both, depending on their symptoms and needs.
+
+The American Urological Association's 2025 guideline recognizes vaginal moisturizers and lubricants as non-hormonal options that may be used alone or alongside other treatments for vaginal dryness and discomfort. Read the [AUA guideline on genitourinary syndrome of menopause](https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/GSM%20Unabridged%202025.pdf).
+
 
 ## What to Look For in an Over-the-Counter Vaginal Moisturizer Suppository
 
-Walking down the pharmacy aisle can feel overwhelming with so many options available. When you’re dealing with the discomfort of vaginal dryness, the last thing you need is more confusion. The key to finding relief is knowing what to look for on the ingredient label. The right formulation can restore moisture and comfort, while the wrong one can cause irritation or make the problem worse.
+When choosing an over-the-counter vaginal moisturizer suppository, look for a product specifically formulated for vaginal use, check its active and inactive ingredients, and consider whether the formulation suits your symptoms and sensitivities. Ingredients such as hyaluronic acid are used in some vaginal moisturizers to help retain moisture, but no single ingredient is proven to be the best choice for every woman.
 
-Think of it like choosing a quality face cream; you want effective, gentle ingredients that nourish your skin. The same principle applies here. A good vaginal moisturizer suppository should contain ingredients that hydrate and soothe delicate tissues without disrupting your natural pH balance. Understanding which ingredients are your allies and which to avoid will help you confidently choose a product that provides lasting relief. If you’re struggling with persistent dryness, it’s always a great idea to discuss a comprehensive vaginal dryness treatment plan with a specialist.
+The goal is to find a product that helps relieve dryness without causing additional irritation. A simple formulation, clear product instructions, and a reliable manufacturer are useful starting points.
 
 ### Hyaluronic Acid for Hydration
 
-If you see hyaluronic acid on the ingredient list, you’ve found a winner. You might recognize it from skincare products, and it’s just as beneficial for vaginal tissue. Hyaluronic acid is a moisture-binding molecule that occurs naturally in your body. Its superpower is its ability to withstand 1,000 times its weight in water, allowing it to draw in and retain moisture.
+Hyaluronic acid is a moisture-binding substance naturally found in the body. It can attract and retain water, which is why it is used in some vaginal moisturizers, including gels, inserts, and suppositories.
 
-When used in a suppository, it provides deep, long-lasting hydration directly to the vaginal walls. This helps restore elasticity, plump up the tissue, and relieve the friction and irritation associated with dryness. Because it’s a substance your body already produces, it’s incredibly gentle and well-tolerated by most women, making it a safe and effective choice.
+When applied vaginally, a hyaluronic acid formulation may help improve moisture and relieve symptoms such as dryness and discomfort. However, the available research does not establish that every hyaluronic acid product works equally well or that it is superior to all other vaginal moisturizers.
+
+A systematic review published in PubMed found that vaginal and vulvar hyaluronic acid products showed potential for improving symptoms such as dryness, itching, burning, and discomfort. The review also noted the need for better-designed clinical trials to clarify their effectiveness and safety.
+
+Read the [systematic review of hyaluronic acid in vulvar and vaginal use](https://pubmed.ncbi.nlm.nih.gov/33759670/).
 
 ### Vitamin E and Natural Oils
 
-Beyond a primary hydrator like hyaluronic acid, look for ingredients that soothe and protect. Vitamin E is a fantastic antioxidant that helps heal and condition delicate skin. When included in a vaginal suppository, it can calm irritation and support the overall health of your vaginal tissues.
+Some vaginal moisturizers contain vitamin E or oil-based ingredients as part of their formulation. These ingredients may help condition or lubricate the area, but their suitability depends on the product and the individual using it.
 
-You might also find beneficial botanical oils in the mix. Ingredients like coconut oil, sea buckthorn oil, or jojoba oil provide an extra layer of moisture and create a protective barrier to prevent further water loss. These natural moisturizers and lubricants work in harmony with your body to soothe dryness and promote comfortable intimacy. They offer a gentle, nourishing touch that helps your body feel its best.
+Do not assume that an ingredient is appropriate for vaginal insertion simply because it is described as natural. Products made for external skin use are not automatically suitable for internal vaginal use. Check that the product is specifically labeled for vaginal application and follow its instructions.
 
-### Ingredients to Avoid
+If you have a history of sensitivity or irritation, review the full ingredient list with a healthcare professional before trying a new product.
 
-Just as important as what’s in your suppository is what’s _not_ in it. Many over-the-counter products contain ingredients that can cause irritation or disrupt your vaginal pH, leading to more problems. Be sure to read the label and avoid fragrances, parabens, glycerin, and propylene glycol. Fragrances are a common cause of allergic reactions, while glycerin can convert to sugar, potentially feeding yeast.
+### Ingredients to Check Before Use
 
-You should also be cautious with products advertised as “warming” or “tingling.” While they might sound appealing, these often contain ingredients like capsaicin or menthol that can be extremely irritating to dry, sensitive tissue. If you’re already experiencing discomfort, these additives can make it much worse and may even contribute to pelvic pain. Stick to simple, clean formulas focused purely on hydration and soothing.
+There is no universal ingredient list that every woman must avoid. Some ingredients may irritate sensitive tissue in certain people, while others may be tolerated without problems. Fragrances, warming or tingling additives, and certain preservatives are worth checking carefully, especially if you have previously experienced irritation.
 
-## What Are the Most Effective Brands?
+Glycerin and propylene glycol are not automatically harmful in every vaginal product, but individual sensitivity and the overall formulation matter. The same applies to parabens and other preservatives. Rather than relying on a blanket rule, review the product's full ingredient list and stop using it if it causes persistent burning, itching, or discomfort.
 
-Walking down the pharmacy aisle can feel overwhelming with so many products promising relief. How do you know which ones actually work? To make it easier, I’ve put together a list of some of the most effective and trusted brands on the market. These products consistently receive great feedback for their gentle ingredients and real results. Think of this as your expert-approved shortlist to help you find the right solution for your body.
+If you use condoms, also check whether the product is compatible with the condom material. Oil-based products can weaken latex condoms.
 
-### Dr. Berman’s Top Picks
+For ongoing dryness or irritation, a clinician can help you choose an appropriate product rather than relying on ingredient claims alone.
 
-When I recommend over-the-counter products, I focus on three key factors: high-quality ingredients, clinical evidence of effectiveness, and positive patient experiences. The brands listed below check all those boxes. They are formulated to work with your body to restore moisture and provide lasting comfort. While these are excellent starting points, remember that the best approach is always personalized. We can discuss these options and more during a consultation to find the perfect fit for your specific needs and address any concerns, like vaginal dryness.
+
+## What Are the Most Effective Vaginal Moisturizer Suppository Brands?
+
+There is no single vaginal moisturizer suppository brand that is proven to be the most effective for every woman. Products differ in their ingredients, formulation, application method, and directions for use. A product that works well for one person may not be suitable for someone with different symptoms or sensitivities.
+
+When comparing brands, look at whether the product is specifically designed for vaginal use, which moisturizing ingredients it contains, how often the manufacturer recommends using it, and whether the claims are supported by reliable evidence. Patient reviews can offer personal experiences, but they should not replace clinical evidence or individualized medical advice.
+
+### Dr. Berman's Top Picks
+
+When comparing vaginal moisturizer produHow to Choose the Right Suppository for Youcts, useful considerations include the formulation, ingredient list, intended use, available clinical evidence, and the user's individual health needs.
+
+The products below are examples of options discussed in the vaginal moisturizer market. Their inclusion does not mean that one brand is suitable for every woman or that all advertised benefits have been independently established. Product formulations and availability can also change, so check the current packaging and manufacturer information before purchasing.
 
 ### Revaree
 
-If you’re looking for a hormone-free option that delivers powerful hydration, Revaree is a fantastic choice. It’s a small vaginal insert that uses hyaluronic acid, a substance your body naturally produces, to attract and retain moisture. This helps restore your body’s natural lubrication, making intimacy more comfortable and relieving daily dryness. Many women report feeling a difference in just over a week. According to the company, Revaree helps 91% of women feel better by day 30, making it a reliable and fast-acting solution.
+Revaree is a non-hormonal vaginal insert formulated with hyaluronic acid. Hyaluronic acid is used in some vaginal moisturizers because it can attract and retain water.
+
+It may be an option for women who want to try a non-hormonal moisturizer for vaginal dryness. However, the expected response can vary, and individual experiences or company-reported results should not be treated as a guarantee of improvement.
+
+Check the manufacturer's current instructions, ingredients, and product information before use.
 
 ### Good Clean Love
 
-For those who prioritize natural and organic ingredients, Good Clean Love is a go-to brand. Their products are scientifically formulated to be “bio-matched,” meaning they mimic your body’s natural chemistry and help maintain a healthy vaginal pH. Their moisturizers provide long-lasting hydration without relying on hormones, parabens, or artificial fragrances. As one of the top editor’s picks for vaginal moisturizers, Good Clean Love offers a safe and gentle way to support your vaginal health and find relief from dryness and discomfort.
+Good Clean Love offers several intimate care products, including vaginal moisturizers and lubricants. These products are not all interchangeable, so it is important to distinguish a moisturizer intended for regular use from a lubricant intended to reduce friction during sexual activity.
+
+Review the specific product's ingredients and intended application before choosing it. A product described as natural or pH-balanced is not automatically suitable for everyone, particularly if you have a history of sensitivity.
 
 ### RepaGyn and Other Formulations
 
-RepaGyn is another excellent non-hormonal option, specifically designed as a restorative suppository. It’s particularly helpful for women experiencing menopause-related dryness, as it soothes common symptoms such as burning, itching, and general discomfort. The suppositories are easy to use and provide targeted relief right where you need it. Beyond RepaGyn, many other formulations are available that use different combinations of natural oils and vitamins. The key is finding one with ingredients that work for your body and provide the consistent moisture you need.
+RepaGyn is another product name associated with non-hormonal vaginal moisturizing formulations. As with other products, check the current formulation, intended use, and manufacturer instructions before deciding whether it is appropriate for you.
 
-## How to Choose the Right Suppository for You
+Other vaginal moisturizers may contain hyaluronic acid, polycarbophil, vitamin E, or different moisturizing ingredients. There is no established evidence that one brand or ingredient is universally superior. The best choice depends on your symptoms, personal tolerance, and the advice of your healthcare professional.
 
-With so many options available, picking the right vaginal moisturizer suppository can feel a little overwhelming. But it doesn’t have to be. The key is to approach it methodically, focusing on what your body is telling you and what fits best into your life. This isn’t about finding a single ‘best’ product on the market, but about finding the best product for _you_. Your ideal solution will address your level of dryness, feel easy to use and comfortable, and align with your personal health preferences. Think of it as a partnership with your body: listen to its needs and provide targeted support.
+For additional information about hormonal changes during this stage of life, read [Understanding Menopause](/understanding-menopause/).
 
-We’ll walk through three simple considerations to help you narrow down the choices. First, we’ll look at how to assess your symptoms to determine the level of moisture you need. Then, we’ll explore how different product formats, like suppositories versus gels, can fit different lifestyles. Finally, we’ll clarify the distinction between hormonal and non-hormonal treatments so you can make an informed decision. By the end, you’ll have a clear framework for choosing a moisturizer that brings you relief and confidence.
+
+## How to Choose the Right Vaginal Moisturizer Suppository for You
+
+To choose the right vaginal moisturizer suppository, consider the severity of your dryness, the product's ingredients, its application method, and whether a non-hormonal option is appropriate for your situation. The best product is not necessarily the most expensive or the one with the most ingredients. It is the product that suits your symptoms, is intended for vaginal use, and can be used comfortably according to its instructions.
+
+If your symptoms are persistent or affecting daily life, a healthcare professional can also help determine whether a moisturizer is likely to be sufficient or whether another treatment should be considered.
 
 ### Assess Your Level of Dryness
 
-The first step is to get honest about your symptoms. Are you occasionally experiencing mild discomfort, or is it a more persistent issue that affects your daily comfort? Unlike lubricants that provide temporary relief by sitting on the skin’s surface, vaginal moisturizers are absorbed into the tissue to provide deeper, longer-lasting hydration. For more significant or chronic cases of vaginal dryness, a dedicated moisturizer that increases the water content of your cells is essential. If your dryness is mild, you might only need a suppository a couple of times a week. For moderate to severe dryness, a more consistent routine with a powerfully hydrating ingredient like hyaluronic acid will likely be more effective.
+Start by considering how often you experience dryness and how much it affects your comfort. Occasional dryness may require a different approach from symptoms that occur most days or cause pain during sexual activity.
+
+Vaginal moisturizers are generally used regularly to help relieve ongoing dryness. The frequency depends on the specific product, so follow its packaging rather than assuming that every suppository should be used on the same schedule.
+
+If dryness is accompanied by persistent burning, itching, unusual discharge, bleeding, or urinary symptoms, do not rely on a moisturizer alone. These symptoms may have causes that require medical assessment.
+
+For more practical information about managing persistent dryness, read [How to Fix Dryness Down There: Tips for Relief](/fix-dryness-down-there/).
 
 ### Consider Your Lifestyle
 
-Practicality plays a huge role in sticking with any new routine. Vaginal moisturizers come in different forms, most commonly as suppositories or gels, and each has its pros and cons. Many women prefer suppositories because they are pre-measured, simple to insert, and can be used at bedtime to minimize any mess. It’s a straightforward, set-it-and-forget-it approach. Others might prefer a gel, which offers more control over where and how much product is applied, including on the external labia. Think about what fits most seamlessly into your life. The best product is the one you’ll actually use consistently, so choose the format that feels the most comfortable and convenient for you.
+Vaginal moisturizers are available in different forms, including suppositories, inserts, and gels. A suppository or insert may appeal to someone who prefers a pre-measured product. A gel may offer a different application experience, depending on its packaging and instructions.
+
+Consider the following before choosing:
+
+- **Application:** Decide whether you are comfortable using an insert or would prefer a gel.
+- **Routine:** Check how often the product needs to be used.
+- **Ingredients:** Review the complete ingredient list, especially if you have experienced irritation with other intimate care products.
+- **Intended use:** Make sure the product is designed for internal vaginal use if that is how you plan to apply it.
+
+Convenience matters, but comfort and suitability should come first.
 
 ### Hormonal vs. Non-Hormonal Options
 
-Vaginal moisturizers fall into two main categories: hormonal and non-hormonal. Non-hormonal options, like the suppositories we’ve discussed containing hyaluronic acid and natural oils, work by directly hydrating the vaginal tissues. They are available over the counter and are a great starting point for anyone seeking relief.
+Non-hormonal vaginal moisturizers help relieve dryness by providing moisture to the vaginal area. Products containing hyaluronic acid and other moisturizing ingredients are examples of this approach. They do not replace estrogen or necessarily correct hormonal changes that may be contributing to dryness.
 
-Hormonal options, on the other hand, are available by prescription and address the underlying cause of dryness, which is often the loss of estrogen associated with menopause. These products deliver a low dose of hormones directly to the vaginal tissue. Deciding between these two paths is a conversation to have with your doctor. A healthcare expert like Dr. Berman can help you understand if non-hormonal options are sufficient or if you might benefit from hormonal therapies to restore your vaginal health.
+Prescription treatments may be considered when symptoms are related to low estrogen, particularly during menopause. Depending on the individual's medical history and symptoms, a clinician may discuss local vaginal hormone therapy or other treatment options.
+
+The choice between non-hormonal and hormonal treatment should be based on the cause and severity of symptoms, medical history, and individual preferences. Dr. Jennifer R. Berman can help assess these factors and discuss suitable options during a consultation.
+
+You can also read about [Sex & Dryness: Solutions for Treating Vaginal Dryness](/sex-dryness-solutions-for-treating-vaginal-dryness/).
+
 
 ## Potential Side Effects and Safety Tips
 
@@ -121,6 +187,8 @@ When you’re already dealing with dryness and irritation, the last thing you wa
 ### When to Talk to Your Doctor
 
 While over-the-counter suppositories can be a great help, self-treating isn’t always the best first step. If you’re experiencing persistent vaginal dryness and irritation, it’s important to schedule a visit with your doctor. A professional can confirm that dryness is the root cause and rule out any underlying issues, like an infection. Your health history, age, and any medications you’re taking all play a role in finding the right solution. A personalized consultation is the best way to create a safe and effective plan for your sexual and urinary tract health.
+
+According to Mayo Clinic, vaginal moisturizers may help restore some vaginal moisture, while lubricants can reduce friction during sexual activity. Persistent symptoms may require other treatment options depending on their cause. Read [Mayo Clinic's guidance on vaginal atrophy diagnosis and treatment](https://www.mayoclinic.org/diseases-conditions/vaginal-atrophy/diagnosis-treatment/drc-20352294).
 
 ## How to Use Vaginal Moisturizer Suppositories
 
@@ -159,12 +227,43 @@ Most over-the-counter vaginal moisturizers are not covered by insurance, but the
 
 ## Frequently Asked Questions
 
-**How soon can I expect to feel relief after starting a vaginal moisturizer suppository?** Many women notice a decrease in discomfort after just a few uses. However, the real benefits come from consistent application. These products work by gradually rehydrating vaginal tissue, so you can expect significant improvements in dryness, itching, and comfort within a few weeks of regular use.
+### How Soon Can I Expect to Feel Relief After Starting a Vaginal Moisturizer Suppository?
 
-**What’s the real difference between using a moisturizer and just using a lubricant during sex?** Think of it this way: a lubricant is, for the moment, providing temporary slickness to reduce friction during sex. A vaginal moisturizer is for ongoing health. It’s absorbed by your tissues to provide deep, lasting hydration that helps relieve day-to-day discomfort, making your body more ready and comfortable for intimacy when the time comes.
+Relief varies depending on the product, the cause of dryness, and the individual's response. Some women may notice improvement after a few applications, while others may need consistent use over several weeks. Follow the product's instructions and speak with a healthcare professional if your symptoms do not improve.
 
-**Are these suppositories safe for long-term, regular use?** Yes, high-quality vaginal moisturizers formulated with gentle ingredients, such as hyaluronic acid, are designed for safe, long-term use. They work with your body to maintain its natural moisture balance. The key is to choose products without irritating additives like fragrances, parabens, or glycerin, which can disrupt your vaginal health over time.
+### What's the Real Difference Between Using a Moisturizer and a Lubricant During Sex?
 
-**Can using a vaginal moisturizer help with a low libido?** While a moisturizer won’t directly affect your hormonal drive, it can absolutely help create a better environment for desire. When sex is painful due to dryness, your brain naturally starts to avoid it, which can feel like a low libido. By restoring comfort and eliminating pain, you remove a major physical barrier to intimacy, which can help you feel more relaxed and open to sexual connection again.
+A vaginal moisturizer is designed for regular use to help manage ongoing dryness, while a lubricant is used before or during sexual activity to reduce friction. Some women may benefit from using both, depending on their symptoms and comfort.
 
-**Can I use these moisturizers if I’m also on [hormone therapy](/services/menopause-hormones/)?** This is an important question to discuss with your doctor. In many cases, using a non-hormonal moisturizer alongside hormone therapy is perfectly safe and can even be beneficial. However, a healthcare professional like Dr. Berman can give you personalized advice to ensure your treatments work together effectively and safely for your specific health needs.
+### Are These Suppositories Safe for Long-Term, Regular Use?
+
+Some vaginal moisturizers are designed for regular use, but suitability depends on the formulation and individual health needs. Follow the manufacturer's instructions and discuss long-term use with a healthcare professional if you have persistent symptoms or experience irritation.
+
+### Can Using a Vaginal Moisturizer Help With a Low Libido?
+
+A vaginal moisturizer does not directly increase sexual desire or change hormone levels. However, if vaginal dryness makes intimacy uncomfortable or painful, improving moisture may help reduce one physical barrier to comfortable sexual activity. Low libido can have several causes, so ongoing concerns may need a broader evaluation.
+
+### Can I Use These Moisturizers If I'm Also on Hormone Therapy?
+
+A non-hormonal vaginal moisturizer may be used alongside some hormone treatments, but the right approach depends on the specific products and your medical history. Ask your prescribing clinician before combining treatments, especially if you are using prescription vaginal medication.
+
+### Can Vaginal Moisturizer Suppositories Replace Vaginal Estrogen?
+
+No. Non-hormonal vaginal moisturizers can help relieve dryness, but they do not replace estrogen or treat every cause of vaginal tissue changes. If symptoms are related to low estrogen and remain bothersome, a healthcare professional can discuss whether prescription treatment may be appropriate.
+
+### How Often Should I Use a Vaginal Moisturizer Suppository?
+
+The recommended frequency depends on the product's formulation and instructions. Some vaginal moisturizers are intended for use several times a week, while others have different schedules. Follow the specific product label rather than applying a general schedule to every suppository.
+
+## Conclusion
+
+Vaginal moisturizer suppositories can be a useful non-hormonal option for women experiencing ongoing vaginal dryness. By releasing moisturizing ingredients inside the vagina, these products may help improve moisture and reduce discomfort when used regularly according to their instructions.
+
+Choosing the right product means looking beyond brand names and marketing claims. Check the ingredients, confirm that the product is designed for vaginal use, and consider your individual symptoms and sensitivities. Remember that moisturizers and lubricants serve different purposes, and some women may benefit from using both.
+
+If dryness continues, causes pain, or occurs alongside other symptoms, an over-the-counter product may not be enough. The underlying cause should be evaluated so that treatment can be matched to your needs.
+
+[Dr. Jennifer R. Berman](/) can help assess vaginal dryness, discuss non-hormonal and hormonal options, and develop an individualized approach to sexual and vaginal health.
+
+To discuss persistent dryness or discomfort, [schedule a consultation with Dr. Berman](https://bermansexualhealth.com/contact/) or explore the [Sexual Health & Intimacy program](/services/sexual-health/).
+
