@@ -20,55 +20,102 @@ Stronger orgasms, an end to embarrassing bladder leaks, and renewed natural lubr
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Harness your body’s natural healing power**: The O-Shot uses Platelet-Rich Plasma (PRP) from your own blood, making it a safe and effective way to rejuvenate vaginal tissue without introducing foreign substances.
-- **Solve multiple intimate health issues with one treatment**: The procedure is designed to enhance sexual pleasure and sensitivity while also offering a reliable solution for common problems like urinary incontinence and vaginal dryness.
-- **Invest in a quick procedure with long-term benefits**: The O-Shot appointment is fast with minimal downtime, and the results can last up to 18 months, making it a simple way to maintain your intimate wellness over time.
+- The O-Shot, also known as the Orgasm Shot, is a procedure that uses platelet-rich plasma (PRP) prepared from a patient's own blood.
+- The PRP is injected into selected areas of the vaginal or clitoral region, depending on the provider's treatment approach.
+- The procedure is marketed for concerns involving sexual function, sensitivity, vaginal lubrication, and urinary leakage.
+- Research into PRP injections for female sexual function is developing. A small randomized controlled trial published in 2026 reported encouraging early findings, but the evidence is not yet sufficient to guarantee specific outcomes.
+- The O-Shot is not a proven treatment for every cause of low libido, difficulty reaching orgasm, vaginal dryness, or urinary incontinence.
+- Preparation involves a consultation, medication review, discussion of treatment goals, and clear aftercare instructions. Patients should never stop prescribed medication without medical guidance.
+- Temporary tenderness, swelling, bruising, spotting, or discomfort may occur after injections.
+- There is no established universal timeline for results or reliable evidence that benefits routinely last 14 to 18 months.
+- Patients should discuss the available evidence, potential risks, and alternative treatments with a qualified healthcare professional before proceeding.
 
 ## What Is the O-Shot and How Does It Work?
 
-Let’s talk about the O-Shot, also known as the Orgasm Shot. While the name is certainly direct, the treatment itself is a straightforward, non-surgical procedure designed to improve female sexual health and overall wellness. It’s a form of regenerative medicine that uses your body’s own healing abilities to rejuvenate vaginal and clitoral tissue. The goal is to help you experience stronger, more frequent orgasms, increased natural lubrication, and greater arousal.
+The O-Shot, also known as the Orgasm Shot, is a procedure that uses platelet-rich plasma (PRP) prepared from a person's own blood and injected into selected areas of the vaginal or clitoral region. It is marketed as a treatment for concerns involving sexual function, sensitivity, and vaginal health. However, its effectiveness for these purposes is still being investigated, and results are not guaranteed.
 
-The entire process is based on a well-established medical treatment called Platelet-Rich Plasma (PRP) therapy. Instead of introducing foreign substances into your body, the O-Shot harnesses the powerful growth factors already present in your blood. By concentrating these healing elements and re-introducing them to specific areas, the procedure encourages tissue growth and improved blood flow. This can lead to heightened sensitivity and a more satisfying sexual experience. It’s an innovative way to address common concerns like low libido, difficulty reaching orgasm, and even some forms of urinary incontinence, helping you feel more confident and connected with your body.
+The treatment is based on PRP therapy, which concentrates platelets and associated growth factors from a blood sample. Although PRP has been studied in several areas of medicine, evidence supporting its use for female sexual dysfunction and urinary symptoms remains limited. The O-Shot should therefore be understood as an emerging treatment rather than an established solution for low libido, difficulty reaching orgasm, vaginal dryness, or urinary incontinence.
 
 ### What Is Platelet-Rich Plasma (PRP) Therapy?
 
-So, what exactly is this “liquid gold” that powers the O-Shot? Platelet-Rich Plasma (PRP) therapy starts with a simple blood draw, just like you’d have at a routine doctor’s visit. That blood sample is then placed in a centrifuge, a machine that spins it at high speed to separate its components. This process isolates the platelets and plasma, creating a concentrated serum packed with powerful growth factors. These growth factors are your body’s natural repair crew, responsible for healing wounds and regenerating tissue. Once the PRP is prepared, it is carefully injected into specific, numbed areas of the vagina, primarily around the clitoris and the G-spot.
+Platelet-rich plasma (PRP) is a preparation made from a person's own blood. During the process, a healthcare professional collects a blood sample and places it in a centrifuge. The centrifuge separates the blood components so that a portion containing a higher concentration of platelets can be collected.
 
-### How the O-Shot Promotes Natural Rejuvenation
+Platelets contain growth factors and other signaling proteins involved in the body's normal healing processes. The resulting PRP preparation may then be injected into a selected treatment area.
 
-Once injected, the PRP gets to work immediately. The concentrated growth factors send signals to your body to begin a natural healing cascade. This process stimulates the growth of new, healthier tissue, including new collagen, blood vessels, and nerves. Think of it as waking up the cells in the area and giving them the resources they need to rebuild and revitalize. This increase in collagen helps improve the structure and elasticity of the vaginal tissue, while new blood vessels enhance circulation. Better blood flow leads to heightened sensitivity and responsiveness, improving your overall sexual and urinary tract health. It’s not about adding anything artificial; it’s about empowering your body to restore itself.
+For the O-Shot, providers typically describe injections into areas around the clitoris and anterior vaginal wall. The exact injection locations and preparation methods may differ between providers. Patients should ask which areas will be treated and why those locations have been selected.
 
-## What Are the Benefits of the O-Shot?
+### How the O-Shot Is Intended to Work
 
-The O-Shot is a versatile treatment that uses your body’s own healing abilities to address several intimate health concerns at once. It works by using platelet-rich plasma (PRP), a concentrated solution of platelets and growth factors derived from your own blood. Think of it as a supercharged healing serum, custom-made by your body. When this PRP is carefully injected into the vaginal and clitoral tissues, it kicks off a natural rejuvenation process, stimulating new cell growth, improving blood flow, and repairing tissue.
+The proposed mechanism of PRP involves signaling processes that may influence tissue repair, inflammation, and cellular activity. Researchers are investigating whether these effects could contribute to changes in vaginal tissue or sexual function.
 
-This isn’t just a temporary fix; it’s a way to restore function from the inside out. The benefits are both physical and emotional, helping you reclaim a part of yourself that may have changed due to childbirth, [menopause](/services/menopause-hormones/), or the natural aging process. From making intimacy more pleasurable to helping you feel more confident and comfortable in your own skin, the O-Shot can truly change your day-to-day life. Let’s look at some of the most significant advantages you can expect.
+However, it is important to distinguish a proposed biological mechanism from a proven clinical outcome. The fact that PRP contains growth factors does not establish that an O-Shot injection will reliably create new nerves, improve vaginal elasticity, increase natural lubrication, or restore sexual function.
 
-### Enhance Sexual Pleasure and Sensitivity
+Early clinical research is developing, but larger studies with standardized PRP preparation, injection methods, and longer follow-up are needed to establish which patients may benefit and how durable any improvements might be.
 
-One of the most celebrated benefits of the O-Shot is its ability to heighten sexual satisfaction. The PRP stimulates new cell growth and improves blood flow and nerve sensitivity in the clitoris and upper vagina. For many women, this translates into a stronger libido, more powerful and frequent orgasms, and an overall greater sense of arousal. If you’ve noticed a decline in your sexual response, this procedure can help reawaken your body’s natural pleasure centers. It’s a powerful treatment for low libido in females that works by restoring the physical sensitivity needed for a fulfilling intimate life.
+According to [Cleveland Clinic](https://my.clevelandclinic.org/health/treatments/17761-energy-based-treatments-and-vaginal-rejuvenation), the O-Shot is an experimental PRP injection procedure marketed to enhance orgasms, and its claimed benefits should be considered in light of the available evidence.
 
-### Find Relief from Urinary Incontinence
+The O-Shot is one of several procedures marketed under the broader category of vaginal rejuvenation. Readers can explore the treatments discussed by Berman Women's Wellness on the [Vaginal Rejuvenation service page](/services/vaginal-rejuvenation/).
 
-If you’re tired of worrying about accidental leaks when you laugh, sneeze, or exercise, the O-Shot can offer a welcome solution. This common issue, known as stress urinary incontinence, often happens when the tissues supporting the urethra weaken over time. The growth factors in the PRP help strengthen and rebuild this supportive tissue, providing better control over your bladder. Many women report a significant reduction in leakage after the procedure, allowing them to feel more secure and spontaneous. It’s an effective way to address incontinence without surgery, helping you get back to your favorite activities with confidence.
+## What Are the Potential Benefits of the O-Shot?
 
-### Restore Natural Lubrication
+The O-Shot is marketed as a treatment that may improve aspects of female sexual function, vaginal comfort, and urinary symptoms. It uses platelet-rich plasma (PRP) derived from the patient's own blood. However, research has not yet established that the O-Shot consistently delivers these benefits, and it should not be presented as a proven treatment for sexual dysfunction, urinary incontinence, or vaginal dryness.
 
-Vaginal dryness is a frustrating problem that can make intimacy uncomfortable or even painful. The O-Shot addresses this at the source by promoting healthier, more hydrated vaginal tissue. As the PRP stimulates new blood vessel growth and cellular regeneration, your body’s ability to produce its own natural lubrication improves. This means more comfort and pleasure during sex without constantly reaching for artificial lubricants. If you’re looking for a long-term vaginal dryness treatment, the O-Shot offers a way to restore your body’s natural function, making intimacy feel easy and enjoyable again.
+### Sexual Pleasure and Sensitivity
+
+One proposed use of the O-Shot is to improve sexual function, including desire, arousal, lubrication, and orgasm. Researchers are investigating whether PRP injections into the vaginal tissue may influence these outcomes.
+
+A randomized controlled pilot trial published in 2026 compared anterior vaginal wall PRP injections with saline injections. The study reported a greater improvement in overall sexual function scores in the PRP group at six weeks, with some improvement still observed at six months. However, the differences in individual desire, arousal, lubrication, and orgasm scores were not statistically significant compared with the control group.
+
+These findings are encouraging but preliminary. The study was small and evaluated a particular injection approach, so its results do not prove that every O-Shot protocol will produce the same effects. Patients should not be promised stronger orgasms, increased libido, or improved sexual satisfaction.
+
+### Urinary Incontinence
+
+Some providers promote PRP injections as a possible treatment for stress urinary incontinence, which involves urine leakage during activities such as coughing, sneezing, laughing, or exercising.
+
+Early studies have investigated whether PRP injections around the urethral or vaginal tissues could help improve symptoms. However, the findings are not consistent enough to establish PRP as a reliable treatment for urinary leakage. A randomized placebo-controlled trial published in 2024 did not demonstrate a difference in treatment success between PRP and saline injections for stress urinary incontinence.
+
+Anyone experiencing bladder leakage should first receive an appropriate evaluation to identify the type and cause of incontinence. Established options may include pelvic floor muscle training, other nonsurgical treatments, or medical and surgical interventions depending on the diagnosis.
+
+### Vaginal Lubrication and Dryness
+
+Vaginal dryness can occur for several reasons, including hormonal changes, menopause, certain medications, and other health conditions. The O-Shot is marketed as a way to improve natural lubrication through PRP injections, but reliable evidence that it consistently restores vaginal lubrication is not yet available.
+
+The 2026 randomized pilot trial observed changes in lubrication scores, but the difference between PRP and saline was not statistically significant for that individual outcome. Therefore, patients should not assume that the O-Shot will resolve vaginal dryness.
+
+A healthcare professional can help identify the cause of dryness and discuss options supported by clinical evidence. Treatment may differ depending on whether symptoms are related to menopause, medication effects, irritation, or another condition.
+
+A [2026 randomized](https://pubmed.ncbi.nlm.nih.gov/41855531/) controlled pilot trial published in Obstetrics & Gynecology investigated vaginal PRP injections for sexual function. It found a greater improvement in overall sexual function scores in the PRP group, although the study was small and individual outcome differences were not statistically significant compared with saline.
+
+Women experiencing bladder leakage should understand the available treatment options rather than assuming an experimental injection is the only solution. Berman Women's Wellness also has an article about whether [vaginal rejuvenation can help with bladder leakage](/can-vaginal-rejuvenation-help-with-bladder-leakage/).
 
 ## How to Prepare for Your O-Shot Appointment
 
-Getting ready for your O-Shot appointment is simple, but a few key steps can make a big difference in your experience and results. Proper preparation helps ensure the procedure goes smoothly and supports your body’s natural healing process afterward. Think of it as setting the stage for a successful treatment. By taking care of a few things beforehand, you can walk into your appointment feeling confident and relaxed, knowing you’ve done your part to get the best possible outcome. We’ll walk through exactly what you need to do—and what you should avoid—before you come in for your O-Shot.
+Preparing for an O-Shot appointment starts with a medical consultation, not simply following a standard checklist. Before undergoing PRP injections, patients should discuss their medical history, current medications, symptoms, treatment expectations, and the limited evidence surrounding the procedure. The provider should also explain the planned injection areas, possible side effects, and aftercare instructions.
 
 ### Your Pre-Treatment Checklist
 
-First things first, let’s talk about what to do before your appointment. The most important step is having a thorough consultation to discuss your health history and goals. This conversation ensures the O-Shot is the right fit for you and gives you a chance to ask any questions you might have. Once your appointment is on the books, a little planning for your post-treatment care can help you feel more at ease. We recommend having some comfortable, loose-fitting clothes ready to wear home and picking up some sanitary pads, as you may experience minor spotting. Staying well-hydrated by drinking plenty of water in the days leading up to your procedure is also a great idea.
+Before the appointment, consider the following steps:
+
+- **Discuss your health history:** Tell the provider about relevant medical conditions, allergies, previous procedures, bleeding disorders, and any history of infections or ongoing genital symptoms.
+- **Review your medications:** Provide a complete list of prescription medicines, over-the-counter medications, and supplements.
+- **Clarify your treatment goals:** Explain whether your main concern is sexual function, vaginal dryness, or urinary leakage. These symptoms can have different causes and may require different treatments.
+- **Ask about the procedure:** Confirm how PRP will be prepared, where injections will be placed, what type of anesthesia or numbing will be used, and what the appointment involves.
+- **Understand the limitations:** Ask what research supports the proposed treatment and what alternatives are available.
+- **Plan for aftercare:** Ask whether you may experience spotting or tenderness and whether you will need to modify any activities afterward.
+
+Follow the specific instructions provided by your treating clinician. Do not assume that every provider uses the same preparation protocol.
 
 ### What to Avoid Before Your Procedure
 
-Just as important as what you do is what you _don’t_ do. To minimize the risk of bruising and bleeding, it’s best to avoid blood-thinning medications for at least one week before your appointment. This includes common over-the-counter pain relievers like aspirin and ibuprofen (Advil, Motrin, Aleve). You should also steer clear of alcohol and smoking for a few days before and after your treatment, as they can slow down your body’s healing process. Finally, please stop using any vaginal creams, gels, or douches three days before your procedure. This helps ensure the treatment area is clean and ready for your [vaginal rejuvenation](/services/vaginal-rejuvenation/) treatment.
+Do not stop prescribed blood-thinning medication or other medication on your own before an O-Shot appointment. Although some medicines can affect bleeding or bruising, stopping them without medical guidance may create serious health risks. Ask the prescribing clinician and the provider performing the procedure whether any medication adjustments are appropriate.
+
+Also ask whether you should temporarily avoid alcohol, smoking, vaginal creams, gels, or other products before treatment. These instructions may depend on your medical history and the provider's protocol.
+
+Avoid douching or using harsh vaginal cleansing products. If you have unusual discharge, genital irritation, sores, pain, or symptoms of an infection, tell your provider before proceeding. The clinician should determine whether the appointment needs to be postponed or whether the symptoms require evaluation first.
+
+A consultation is important because the right treatment depends on the cause of the symptoms, the patient's health history, and realistic expectations. Readers can also review [Who Is a Candidate for Vaginal Rejuvenation?](/how-does-one-qualify-for-vaginal-rejuvenation/) to understand why individual assessment matters.
 
 ## What to Expect During and After the O-Shot
 
@@ -104,27 +151,37 @@ Because the results are long-lasting but not permanent, many women choose to sch
 
 ## Is the O-Shot Safe? What You Need to Know
 
-It’s completely normal to have questions about the safety of any new treatment, especially one that involves such an intimate area. When it comes to the O-Shot, the good news is that it has a very strong safety profile. The procedure is designed to be minimally invasive and works with your body’s natural healing processes.
+The O-Shot involves injections of platelet-rich plasma (PRP) into sensitive genital tissue, so it should not automatically be considered risk-free simply because the PRP comes from the patient's own blood. Early research has reported generally mild side effects in some studies, but the available evidence is not sufficient to establish the long-term safety and effectiveness of every O-Shot technique or treatment protocol.
 
-Because the treatment uses a concentrate of your own blood, the risks are significantly lower than those associated with synthetic fillers or more invasive surgeries. Still, it’s important to understand the full picture—from common myths to potential side effects—so you can make a decision that feels right for you. Let’s walk through what you need to know.
+Patients should understand the possible risks, the limitations of current research, and the alternatives before deciding whether to undergo the procedure.
 
-### Debunking Common O-Shot Myths
+### Understanding Common O-Shot Safety Claims
 
-One of the biggest questions I hear is, “Is it safe to inject something _down there_?” It’s a fair question, and the answer lies in what’s actually in the shot. The O-Shot procedure uses Platelet-Rich Plasma (PRP), which is created from a small sample of your own blood. Your blood is placed in a centrifuge to separate the platelets and plasma, creating a super-concentrated healing serum.
+One common claim is that the O-Shot is completely safe because it uses PRP derived from the patient's own blood. Using autologous PRP may reduce certain concerns associated with introducing an unrelated donor's blood or a synthetic filler. However, it does not eliminate the risks associated with blood collection, processing, injections, or the treatment itself.
 
-Because the injection is made from your own biological material, the risk of an allergic reaction or your body rejecting the treatment is virtually eliminated. This is the key reason the O-Shot is considered a safe procedure. It’s not a foreign substance or a synthetic chemical; it’s simply a powerful, concentrated dose of your body’s own regenerative properties.
+The quality and preparation of PRP, the injection technique, the treatment location, and the provider's clinical training can all matter. The fact that PRP is derived from a patient's own blood also does not prove that it will produce the advertised regenerative or sexual health benefits.
+
+Patients should ask the provider to explain the available clinical evidence, the specific PRP preparation method, the injection technique, and the steps taken to reduce infection and other complications.
 
 ### A Transparent Look at Potential Side Effects
 
-While the O-Shot is very safe, it’s still a medical procedure involving injections, so some minor, temporary side effects are possible. Most women report very little discomfort and find the side effects to be mild and short-lived. You might experience some mild redness, swelling, or a feeling of numbness in the area for a few days.
+Possible short-term effects of injections may include tenderness, swelling, bruising, spotting, or discomfort around the treatment area. The frequency and duration of these effects may vary, and the available studies are not large enough to rule out less common or longer-term complications.
 
-It’s also common to feel some tenderness or soreness at the injection sites for up to three days. Some light bruising can occur, which may last a bit longer. Think of it like the temporary sensitivity you might feel after any standard injection. Serious complications are very rare, especially when you’re in the hands of an experienced medical professional who specializes in women’s sexual health.
+Patients should seek medical advice if they experience worsening pain, fever, heavy bleeding, unusual discharge, increasing swelling, or other concerning symptoms after treatment.
+
+Before proceeding, ask the provider what complications have been reported, how they are managed, and who to contact if a problem develops after the appointment.
 
 ### Is the O-Shot Right for You?
 
-Ultimately, the best way to determine if the O-Shot is a good fit for your goals is to have an open conversation with a trusted medical provider. A one-on-one consultation allows a doctor to review your health history, listen to your concerns—whether it’s urinary incontinence or changes in sexual satisfaction—and confirm if you’re a good candidate.
+Whether the O-Shot is appropriate depends on the patient's symptoms, medical history, treatment goals, and understanding of the available evidence. A consultation should include an assessment of the actual cause of concerns such as reduced sexual satisfaction, vaginal dryness, or urinary leakage.
 
-It’s also crucial to choose a provider who is properly trained and certified to perform the procedure. An expert will follow strict safety protocols to ensure you get the best possible results with the lowest possible risk. This initial consultation is your opportunity to ask every question you have and build a treatment plan that aligns perfectly with your personal wellness journey.
+Patients should also discuss established treatment options before choosing PRP injections. For example, urinary leakage may require evaluation for stress incontinence or another pelvic floor condition, while vaginal dryness may be related to hormonal changes or other treatable causes.
+
+Choose a qualified healthcare professional who can explain the procedure without guaranteeing results. Ask about their training, experience, PRP preparation protocol, injection locations, potential complications, and follow-up arrangements. A good consultation should help you make an informed decision, including the option not to proceed.
+
+According to [Cleveland Clinic](https://my.clevelandclinic.org/health/treatments/17761-energy-based-treatments-and-vaginal-rejuvenation), the O-Shot is considered an experimental PRP procedure, and patients should discuss its potential risks, limitations, and alternatives with a trusted healthcare professional.
+
+Before choosing an intimate procedure, it is important to understand the difference between marketed benefits and established clinical evidence. The article [Is Vaginal Rejuvenation Safe?](/is-vaginal-rejuvenation-safe/) Evidence, Limitations, and Questions to Ask provides additional context about evaluating safety claims and treatment limitations.
 
 ## Take the Next Step with Dr. Jennifer Berman
 
@@ -141,12 +198,42 @@ You deserve to feel vibrant and confident, and you don’t have to figure it out
 
 ## Frequently Asked Questions
 
-**Does the O-Shot procedure hurt?** Your comfort is a top priority, so we take every step to make the experience as painless as possible. Before the injections, a powerful topical numbing cream is applied to the area. Most women say they feel a slight pinch or a sense of pressure during the injections, but not significant pain. The entire injection part of the procedure is over in just a few minutes.
+### Does the O-Shot procedure hurt?
 
-**How is the O-Shot different from the G-Shot?** This is a great question, as both treatments enhance sexual pleasure but work in different ways. The O-Shot uses your body’s own platelet-rich plasma (PRP) to rejuvenate the clitoral and vaginal tissues, which improves overall sensitivity, lubrication, and can even help with incontinence. The G-Shot, on the other hand, uses a hyaluronic acid filler to add volume specifically to the G-spot, making it easier to stimulate during intercourse.
+The level of discomfort can vary. Some providers use topical numbing products or another anesthetic method before the injections. Patients may still experience pressure, pinching, or temporary discomfort during treatment. Ask your provider what pain-management approach will be used and what to expect afterward.
 
-**Am I a good candidate for the O-Shot?** The O-Shot can help with a wide range of concerns. You might be a great candidate if you’re experiencing a decreased libido, difficulty reaching orgasm, vaginal dryness that makes sex uncomfortable, or mild stress urinary incontinence. The best way to know for sure is to schedule a private consultation where we can discuss your specific health history and goals.
+### How is the O-Shot different from the G-Shot?
 
-**How long does the entire appointment take?** The O-Shot is a surprisingly quick procedure that you can easily fit into your day. From start to finish, the entire appointment usually takes less than an hour. This includes the initial blood draw, the time it takes to prepare your platelet-rich plasma in the centrifuge, and the treatment itself. You can return to your normal daily activities right after you leave the office.
+The O-Shot and G-Shot use different materials and approaches. The O-Shot involves injecting platelet-rich plasma (PRP) prepared from the patient's own blood into selected vaginal or clitoral areas. The G-Shot is marketed as an injection of a filler, commonly hyaluronic acid, into the area described as the G-spot. Neither procedure should be presented as a proven way to guarantee stronger orgasms or improved sexual satisfaction.
 
-**When can I have sex again after the procedure?** You can get back to your routine almost immediately, but we do ask that you wait at least 24 hours before engaging in sexual activity or inserting anything into the vagina. This short break gives the injection sites a little time to settle and allows the healing process to begin without any interruption.
+### Am I a good candidate for the O-Shot?
+
+Whether the O-Shot is appropriate depends on your symptoms, medical history, and treatment goals. People considering it for changes in sexual function, vaginal dryness, or urinary leakage should first receive an assessment to identify possible underlying causes. A consultation should also cover the limited evidence supporting the procedure and other available treatment options.
+
+### How long does the entire appointment take?
+
+The appointment duration varies depending on the provider's process, blood collection, PRP preparation, consultation, and injection technique. Some clinics advertise appointments lasting less than an hour, but this should not be treated as a guaranteed duration. Ask the clinic how much time to allow for your specific appointment.
+
+### When can I have sex again after the procedure?
+
+The appropriate time to resume sexual activity depends on the provider's injection technique and your individual recovery. Some providers may recommend a temporary period without sexual activity or vaginal insertion. Follow the specific instructions provided by your treating clinician rather than relying on a universal 24-hour rule.
+
+### How long do O-Shot results last?
+
+There is no established duration that applies to everyone. Long-term evidence is limited, so claims that results routinely last 14 to 18 months or require repeat treatment every 18 months should be discussed cautiously with a qualified healthcare professional.
+
+### Can the O-Shot treat urinary incontinence?
+
+The O-Shot is marketed for urinary leakage, but it is not an established first-line treatment for stress urinary incontinence. Research into PRP injections is ongoing, and results have not been consistent across studies. A healthcare professional can assess the cause of leakage and discuss better-established treatment options.
+
+## Conclusion
+
+The O-Shot is a PRP-based procedure that has attracted attention as a possible approach to concerns involving female sexual function, vaginal lubrication, and urinary symptoms. It uses platelet-rich plasma prepared from a patient's own blood and injected into selected areas of the vaginal or clitoral region.
+
+Although early research is encouraging in some areas, the evidence remains limited. A 2026 randomized controlled pilot trial reported improvements in overall sexual function scores after vaginal PRP injections, but further research is needed to establish which patients may benefit, how consistently improvements occur, and how long they last.
+
+The O-Shot should not be viewed as a guaranteed solution for stronger orgasms, vaginal dryness, or bladder leakage. Before considering treatment, discuss your symptoms, medical history, available alternatives, possible complications, and realistic expectations with a qualified healthcare professional.
+
+An informed consultation can help you understand whether PRP treatment is worth considering or whether another approach may be more appropriate for your intimate health concerns.
+
+If you would like to discuss your concerns and available options, schedule a [consultation with Dr. Berman](/).
