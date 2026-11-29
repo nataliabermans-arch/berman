@@ -20,43 +20,77 @@ If you’ve felt like your body has been speaking a different language for the p
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Perimenopause is the transition, not the final destination**: This phase of hormonal fluctuations officially ends—and menopause begins—only after you’ve gone 12 consecutive months without a period.
-- **Some symptoms fade while others emerge**: While the end of perimenopause often brings relief from irregular periods and mood swings, low-estrogen symptoms like vaginal dryness or urinary changes can become more consistent.
-- **You have options for managing your symptoms**: You don’t have to just wait out the transition. Personalized solutions, from hormone therapy to targeted treatments for sexual health, can help you find relief and feel like yourself again.
+- Perimenopause is the transition leading up to menopause. It ends when menopause is reached, which is identified after 12 consecutive months without a menstrual period when no other cause explains the absence of bleeding.
+- Menstrual cycles often become increasingly irregular during late perimenopause, but cycle changes alone cannot tell you the exact date menopause will occur.
+- Symptoms do not all disappear after menopause. Hot flashes, sleep problems, and mood changes may continue, while vaginal dryness and urinary symptoms can persist or become more noticeable.
+- Every woman's experience is different. Some women have relatively mild symptoms, while others experience changes that affect sleep, intimacy, mood, and daily activities.
+- Hormone therapy and non-hormonal treatments may help manage bothersome symptoms. The right option depends on your medical history, symptoms, preferences, and individual risks.
+- Bleeding after 12 consecutive months without a period should always be medically evaluated.
 
-## Perimenopause vs. Menopause: What’s the Difference?
+## Perimenopause vs. Menopause: What's the Difference?
 
-Think of perimenopause and menopause not as the same event, but as two distinct chapters in the same story. Perimenopause is the transition, and menopause is the destination. While the terms are often used interchangeably, they represent very different phases. Understanding what’s happening in your body during each stage is the first step toward managing this natural part of life with confidence and clarity. Let’s break down what sets them apart.
+Perimenopause is the hormonal transition leading up to menopause, while menopause is the point reached after 12 consecutive months without a menstrual period when no other cause explains the absence of bleeding. The distinction matters because symptoms and menstrual changes can continue throughout the transition, and some may remain after menopause. Understanding which stage you are experiencing can help you make informed decisions about symptom management and long-term health.
 
 ### Understanding the Hormonal Shift
 
-Perimenopause is the lead-up to menopause, often beginning in your mid-to-late 40s. The hallmark of this phase is hormonal unpredictability. Your estrogen levels don’t just decline steadily; they can swing wildly from high to low, creating a rollercoaster effect that contributes to many of the symptoms you might be feeling. Once you reach menopause, these fluctuations end, and your hormones settle into a new, consistently lower baseline. This is where treatments like [Bioidentical Hormone](/services/menopause-hormones/) Replacement Therapy can help manage the transition by restoring balance and easing symptoms.
+During perimenopause, ovarian hormone production becomes less predictable. Estrogen levels can fluctuate, and ovulation may become irregular. These changes can affect menstrual cycles, sleep, body temperature, mood, and sexual health.
+
+After menopause, ovarian estrogen production remains much lower. This does not mean that every hormone-related symptom suddenly stops. Some symptoms may improve over time, while others associated with lower estrogen can continue or become more noticeable.
+
+Treatment decisions should be based on symptoms and individual medical history rather than the assumption that hormone levels need to be restored to a particular number. Menopausal hormone therapy may be an option for some women, but its benefits and risks need to be discussed with a qualified healthcare professional.
 
 ### The Journey from Perimenopause to Menopause
 
-The journey through perimenopause can last anywhere from a few years to a decade, with the average being about four to eight years. You officially reach menopause only after you’ve gone 12 consecutive months without a menstrual period. The most telling sign that you’re nearing the end of perimenopause is a significant change in your cycle. Your periods will likely become much more irregular, with 60 days or more between them. This entire process impacts more than just your period; it can affect everything from your mood to your sexual and urinary tract health, making expert guidance essential.
+Perimenopause can last several years, but its duration varies from one woman to another. Menstrual cycles often become less predictable as the transition progresses. Some women experience longer gaps between periods, while others notice changes in bleeding frequency or flow.
 
-## Physical Signs Perimenopause Is Ending
+Going 60 days or more without a period can be a sign of late perimenopause, but it does not confirm that menopause has occurred. The clinical definition of natural menopause is 12 consecutive months without a menstrual period, provided there is no other explanation for the absence of bleeding.
 
-As you near the end of perimenopause, your body starts sending some pretty clear signals that a new phase is on the horizon. While the experience is different for everyone, certain physical changes are common markers that you’re approaching menopause. Think of it less as an abrupt stop and more as a gradual winding down. The hormonal fluctuations that defined perimenopause begin to level out, and your body starts to adjust to a new normal. Recognizing these signs can help you understand what’s happening and feel more in control of your health. From significant shifts in your menstrual cycle to changes in classic symptoms like hot flashes, these are the key physical indicators that the transition is almost complete.
+After that milestone, the stage is called postmenopause. Symptoms such as hot flashes, vaginal dryness, sleep disturbance, and urinary changes may still need attention.
 
-### Your Menstrual Cycle Changes for Good
+For a broader explanation of the stages, symptoms, and treatment options, read [Understanding Menopause](/understanding-menopause/).
 
-The most reliable sign that perimenopause is ending is a dramatic change in your menstrual cycle. If you’ve been tracking your periods, you’ll notice they become much more infrequent. It’s common to start skipping periods for 60 days or more at a time. When you do get a period, it will likely be different—perhaps much lighter and shorter than you’re used to. This pattern of increasingly sporadic cycles is a clear indication that your ovaries are producing less estrogen and ovulation is winding down. Eventually, your periods will stop altogether, marking the final step in this transition.
+According to the World Health Organization, natural menopause is identified after 12 consecutive months without menstruation when there is no other physiological or pathological cause. Read the [WHO menopause fact sheet](https://www.who.int/news-room/fact-sheets/detail/menopause).
 
-### Hot Flashes and Night Sweats Hit Their Peak
+## What Physical Signs Suggest Perimenopause Is Ending?
 
-For many women, hot flashes and night sweats can feel like they get worse before they get better. As your body makes its final descent to a lower estrogen level, these symptoms can become more frequent and intense. This late-perimenopause peak can be challenging, but it’s often a sign that your hormones are on the verge of stabilizing. Once your body adjusts to its new hormonal baseline in postmenopause, these episodes typically become less severe. If intense hot flashes are disrupting your life, exploring options like Bioidentical Hormone Replacement Therapy can provide significant relief and help you feel more comfortable.
+Physical signs that you may be approaching the end of perimenopause include longer gaps between periods, increasingly unpredictable menstrual cycles, and changes in symptoms such as hot flashes or night sweats. However, no single symptom can confirm that menopause is near. The only clinical marker of natural menopause is 12 consecutive months without a menstrual period when another cause does not explain the absence of bleeding.
 
-### Your Sleep and Energy Levels Shift
+### Your Menstrual Cycle Changes
 
-The hormonal chaos of perimenopause can do a number on your sleep and energy. The good news is that as you approach menopause, many women find relief. With fewer hormonal ups and downs, you might notice that you’re sleeping more soundly and waking up with more energy. The constant fatigue that may have plagued you can start to lift as your body finds its new rhythm. While not everyone’s sleep problems disappear completely, this stabilization is a welcome change. Restoring hormonal balance through treatments like Biote Hormone Therapy can also play a huge role in improving your overall energy and well-being.
+One of the clearest signs of the later stages of perimenopause is a change in menstrual cycle patterns. You may begin skipping periods, experience longer gaps between cycles, or notice changes in menstrual flow.
 
-### Other Physical Symptoms Start to Fade
+Some women go 60 days or longer without a period during late perimenopause. This can indicate that the transition is progressing, but it does not mean that menopause has already occurred. Menopause is confirmed only after 12 consecutive months without a period, provided there is no other explanation.
 
-Along with the major signs, you may notice that other nagging perimenopausal symptoms begin to fade away. Things like cyclical breast tenderness, bloating, and hormone-related headaches often become less of an issue as your menstrual cycle ceases. The wild hormonal swings were often the culprit behind these discomforts, so as your hormones settle into a new, stable pattern, these symptoms tend to resolve. This can bring a sense of physical relief and predictability that may have been missing for years. Understanding the full range of available treatments can help you manage any lingering symptoms and feel your best as you move into the next phase.
+Tracking your menstrual dates and changes in bleeding can help you and your healthcare professional understand your pattern. If bleeding becomes unusually heavy, prolonged, or concerning, seek medical advice rather than assuming it is simply another stage of perimenopause.
+
+### Hot Flashes and Night Sweats May Change
+
+Hot flashes and night sweats can change in frequency and intensity as you move through perimenopause and into postmenopause. Some women experience improvement over time, while others continue to have disruptive episodes for years after their periods stop.
+
+These symptoms are associated with changes in the body's temperature regulation during the menopause transition. Their presence or disappearance cannot reliably tell you whether you are close to your final menstrual period.
+
+If hot flashes or night sweats interfere with sleep or daily activities, treatment options are available. Menopausal hormone therapy is one option for eligible women, while non-hormonal approaches may be appropriate for others. A clinician can help assess the potential benefits and risks based on your health history.
+
+### Your Sleep and Energy Levels May Shift
+
+Sleep and energy levels do not follow one predictable pattern at the end of perimenopause. Some women sleep better as certain symptoms become less disruptive, while others continue to experience insomnia, night waking, or fatigue after menopause.
+
+Hot flashes and night sweats can interrupt sleep, but they are not the only possible causes of sleep problems. Stress, mood changes, medications, and other health conditions can also contribute.
+
+If ongoing sleep disruption affects your energy or concentration, discuss it with a healthcare professional. Addressing the cause may be more helpful than assuming the problem will disappear once menopause is reached.
+
+### Other Physical Symptoms May Change
+
+Some symptoms associated with menstrual cycles, such as cyclical breast tenderness or hormone-related headaches, may change as periods become less frequent and eventually stop. However, other symptoms can continue after menopause.
+
+Vaginal dryness, urinary symptoms, joint discomfort, and changes in sexual desire may persist or become more noticeable. These experiences vary, so it is important not to assume that every physical symptom will resolve when menstruation ends.
+
+The NHS explains that menopause-related symptoms can vary in duration and may continue after menopause, including vaginal dryness and joint pain. Read the [NHS guide to menopause and perimenopause symptoms](https://www.nhs.uk/conditions/menopause-and-perimenopause/symptoms/).
+
+For a more detailed overview of the changes that can occur during this stage, see [Common Symptoms to Look for During Perimenopause](/symptoms-perimenopause-at-44/).
+
 
 ## Emotional and Mental Shifts to Expect
 
@@ -92,7 +126,38 @@ It’s common for your sex drive to change as you move into menopause. This isn�
 
 ### Managing New Urinary and Incontinence Issues
 
-Have you started leaking a little when you laugh or sneeze? Or maybe you’re getting urinary tract infections (UTIs) more often than ever before. These issues are directly linked to the same hormonal changes affecting your vaginal health. The tissues in your urethra and bladder are also supported by estrogen. When levels drop, these tissues can weaken, leading to problems with bladder control. Symptoms like discomfort, more frequent UTIs, and bladder leaks often persist into menopause. This can manifest as stress incontinence (leaks with physical pressure) or urge incontinence (a sudden, intense need to urinate). While it can feel embarrassing, it’s a medical issue with effective solutions. Non-invasive treatments like Emsella Incontinence Therapy can strengthen your [pelvic floor](/services/pelvic-urinary/) muscles and give you back control.
+Have you started leaking a little when you laugh or sneeze? Or maybe you’re getting urinary tract infections (UTIs) more often than ever before. These issues are directly linked to the same hormonal changes affecting your vaginal health. The tissues in your urethra and bladder are also supported by estrogen. When levels drop, these tissues can weaken, leading to problems with bladder control. Symptoms like discomfort, more frequent UTIs, and bladder leaks often persist into menopause. This can manifest as stress incontinence (leaks with physical pressure) or urge incontinence (a sudden, intense need to urinate). While it can feel embarrassing, it’s a medical issue with effective solutions. Non-invasive treatments like Emsella Incontinence Therapy can strengthen your [pelvic floor](/services/pelvic-urinary/) muscles and give you back control.## How Can Sexual and Urinary Health Change After Perimenopause?
+
+Sexual and urinary symptoms can continue or become more noticeable after perimenopause because estrogen levels remain lower after menopause. Some women experience vaginal dryness, irritation, discomfort during sex, changes in sexual desire, urinary urgency, or recurrent urinary tract infections. These symptoms are not inevitable, and they should not be dismissed as something you simply have to accept.
+
+### Dealing With Vaginal Dryness and Discomfort
+
+Vaginal dryness can persist or become more noticeable after menopause because lower estrogen levels affect the tissues of the vagina and vulva. The tissue may become thinner, less elastic, and more easily irritated. This can cause dryness, itching, burning, and discomfort during sexual activity.
+
+These changes are commonly included under the term genitourinary syndrome of menopause (GSM). Symptoms can affect daily comfort as well as sexual health.
+
+Treatment depends on symptom severity and medical history. Options may include vaginal moisturizers, lubricants, low-dose vaginal estrogen, or other clinician-recommended treatments. Not every treatment is appropriate for every person, and procedures marketed for vaginal rejuvenation should not be assumed to be established treatments for GSM.
+
+### Understanding Shifts in Your Libido
+
+Sexual desire can change during perimenopause and postmenopause. Vaginal dryness, pain during sex, sleep disruption, mood changes, relationship factors, medications, and other health conditions may all influence desire.
+
+Lower estrogen can contribute to vaginal dryness and discomfort, but libido is affected by more than one hormone. It is therefore inaccurate to assume that every woman with low desire has an estrogen or testosterone deficiency.
+
+If reduced desire is persistent and distressing, a healthcare professional can help explore possible physical, hormonal, psychological, and relationship-related factors. Treatment should be matched to the underlying concern rather than assuming that one procedure or hormone will restore desire for everyone.
+
+### Managing Urinary and Incontinence Issues
+
+Some women notice urinary changes during and after menopause, including urgency, frequency, discomfort with urination, recurrent urinary tract infections, or urine leakage.
+
+Stress urinary incontinence refers to leakage during activities such as coughing, sneezing, laughing, or exercise. Urge incontinence involves leakage associated with a sudden, difficult-to-control need to urinate. These symptoms can have several contributing factors, including pelvic floor changes and genitourinary changes associated with lower estrogen.
+
+A proper assessment can help distinguish urinary tract infections, overactive bladder, stress incontinence, and other conditions. Treatment may include pelvic floor muscle training, behavioral strategies, medication, vaginal estrogen in appropriate cases, or other options based on diagnosis.
+
+The Menopause Society explains that genitourinary symptoms, including vaginal dryness, may require treatment even when other menopausal symptoms have improved. Read its [patient information on hormone therapy](https://menopause.org/patient-education/menopause-topics/hormone-therapy).
+
+For additional information about treatment options for menopausal symptoms, visit the [Menopause & Hormone Therapy program](/services/menopause-hormones/).
+
 
 ## Why Your Experience Is Unique
 
@@ -154,19 +219,38 @@ Medical treatments are powerful, but so are the daily choices you make. Integrat
 
 ## When Is Perimenopause Officially Over?
 
-Figuring out when perimenopause ends can feel like trying to find a finish line in the fog. You know you’re getting close, but the exact moment of arrival is unclear. The good news is that there is a clear, clinical definition for when this transition officially ends and the next chapter, menopause, begins. It’s not about a specific feeling or the disappearance of a single symptom, but rather a concrete milestone in your menstrual cycle. Understanding this marker, what comes after, and how to care for yourself moving forward can help you feel more in control of your health journey.
+Perimenopause is officially over when you have reached menopause, which is identified after 12 consecutive months without a menstrual period when no other medical or physiological cause explains the absence of bleeding. There is no specific symptom, hormone level, or feeling that confirms the transition has ended. After menopause is reached, the next stage is called postmenopause.
 
 ### Hitting the 12-Month Milestone
 
-The official sign that perimenopause has ended is straightforward: you’ve gone 12 consecutive months without a menstrual period. Once you hit that one-year mark, you have officially entered menopause. This isn’t a gradual fade-out but a specific point in time that doctors use to define the transition. It’s important to track your cycle during this time, as even a single period resets the clock. Reaching this milestone means your ovaries have stopped releasing eggs, and your estrogen production has dropped significantly. This is the definitive end of your reproductive years and the start of a new phase called postmenopause.
+The clinical milestone for natural menopause is 12 consecutive months without a menstrual period. Once this has occurred, you are considered postmenopausal.
+
+This definition applies when the absence of periods is not explained by another cause, such as pregnancy, certain medications, hormonal contraception, or medical treatment. It can be more difficult to identify menopause in women whose menstrual patterns are affected by hormonal medication or who have had a hysterectomy.
+
+Keeping a record of your menstrual cycle can help you understand changes during perimenopause. However, the absence of periods for a few months does not confirm that menopause has occurred.
+
+It is also important to understand that menopause is a point in time, while postmenopause is the stage that follows it and continues for the rest of life.
 
 ### What to Expect in Early Postmenopause
 
-Once you’ve passed the 12-month mark, you enter postmenopause, a phase that lasts for the rest of your life. Your body continues to adjust to a new normal with very low hormone levels. For many women, some of the most challenging perimenopausal symptoms, like erratic periods and intense mood swings, begin to ease. However, other symptoms related to low estrogen may persist or even become more noticeable. Issues like vaginal dryness, changes in libido, and urinary incontinence can continue. It’s also a critical time to pay attention to long-term health, as bone loss can accelerate.
+Postmenopause begins after the 12-month milestone. Some symptoms may gradually improve, while others can continue or become more noticeable.
+
+Hot flashes and night sweats may become less frequent over time, but they do not necessarily stop immediately after menopause. Vaginal dryness, discomfort during sex, urinary symptoms, and other changes associated with lower estrogen may also persist.
+
+Postmenopause is also a time to pay attention to long-term health, including bone health. Your individual health history, lifestyle, and risk factors can help determine which preventive care and screening discussions are appropriate.
+
+The Office on Women's Health explains that some menopause symptoms improve over time, while others, including vaginal and urinary symptoms, may persist or worsen after menopause. Read [Menopause Basics from the Office on Women's Health](https://womenshealth.gov/menopause/menopause-basics).
 
 ### Creating a Long-Term Wellness Plan
 
-Entering postmenopause is the perfect time to create a proactive, long-term wellness plan. With your hormones stabilizing at a new low, you can focus on sustainable habits that support your health for years to come. This includes a balanced diet, regular physical activity, and strength training to protect your bone density. It’s also a time to address your emotional and sexual health. Giving yourself space to understand what this change means for your identity and relationships is crucial. Working with a specialist can help you manage any lingering symptoms and explore options like Bioidentical Hormone Replacement Therapy to feel your best.
+A long-term wellness plan after menopause should address your current symptoms, overall health, and individual risk factors. Regular physical activity, strength training, balanced nutrition, adequate sleep, and recommended health screenings can all form part of that plan.
+
+If symptoms are affecting your quality of life, discuss available treatment options with a healthcare professional. Depending on your circumstances, these may include menopausal hormone therapy, non-hormonal medication, vaginal treatments, or other targeted approaches.
+
+Hormone therapy is not automatically necessary for every postmenopausal woman. The decision should take into account your symptoms, age, time since menopause, medical history, and the potential benefits and risks of treatment.
+
+[Dr. Jennifer R. Berman(/) can help women discuss menopause-related symptoms and consider treatment options based on their individual health needs.
+
 
 ## When to See a Doctor
 
@@ -194,12 +278,44 @@ You don’t have to simply endure uncomfortable symptoms. Working with a special
 
 ## Frequently Asked Questions
 
-**How can I tell if I’m in perimenopause or if my irregular periods are just from stress?** This is a great question because the early signs can be subtle. While stress can certainly affect your cycle, perimenopause usually brings a cluster of changes. Along with irregular periods, you might notice new sleep problems, mood shifts that feel out of character, or changes in body temperature. The most reliable way to know for sure is to talk with a specialist who can look at your complete symptom picture and rule out other potential causes, like a thyroid issue.
+### How Can I Tell If I'm in Perimenopause or If My Irregular Periods Are Just From Stress?
 
-**Do I have to wait until my periods stop completely to get help for my symptoms?** Absolutely not. You don’t need to wait until you’ve hit the 12-month mark to find relief. In fact, seeking support during perimenopause can make the entire transition much smoother. Treatments like Bioidentical Hormone Replacement Therapy are designed to help manage the hormonal fluctuations that cause symptoms like hot flashes, night sweats, and mood swings while they’re happening, helping you feel better now.
+Irregular periods can occur during perimenopause, but stress and other health conditions can also affect menstrual cycles. Perimenopause may involve additional changes, such as hot flashes, night sweats, sleep problems, mood changes, and vaginal symptoms. A healthcare professional can review your age, menstrual history, symptoms, and medical background to help identify the likely cause. Other conditions, including thyroid disorders, may need to be considered.
 
-**My hot flashes are finally gone, but now I’m dealing with vaginal dryness. Is this normal?** Yes, this is a very common experience. Symptoms like hot flashes are often tied to the wild hormonal fluctuations of perimenopause and can fade as your hormones stabilize. However, symptoms related to low estrogen, like vaginal dryness and urinary changes, can persist or even become more noticeable after your period stops for good. The great news is that there are targeted, effective treatments that can restore comfort and health to these tissues.
+### Do I Have to Wait Until My Periods Stop Completely to Get Help for My Symptoms?
 
-**Will I ever feel like myself again emotionally? The mood swings and brain fog are exhausting.** It’s completely understandable to feel this way, and you are not alone. The emotional rollercoaster is a direct result of your fluctuating hormones. As you move through the transition and your hormones settle into a new, stable baseline, many women report a significant improvement in their mood and mental clarity. That feeling of being more grounded and less foggy is something you can look forward to.
+No. You do not have to wait until you have gone 12 months without a period to seek treatment for bothersome symptoms. Symptoms such as hot flashes, night sweats, sleep problems, and vaginal discomfort can be addressed during perimenopause. A healthcare professional can discuss appropriate hormonal and non-hormonal options based on your symptoms and medical history.
 
-**Is it true that hormone therapy is dangerous?** There’s a lot of outdated information out there that can be scary. Modern hormone therapy, especially when prescribed by a specialist who understands your personal health history, is a very different story. Bioidentical hormones are structurally the same as what your body produces, and a personalized plan ensures you get the precise support you need. When managed by an expert, it’s a safe and highly effective way to manage your symptoms.
+### My Hot Flashes Are Finally Gone, but Now I'm Dealing With Vaginal Dryness. Is This Normal?
+
+Yes. Vaginal dryness can continue or become more noticeable after menopause, even if hot flashes have improved. Lower estrogen can affect vaginal tissue and contribute to dryness, irritation, and discomfort during sex. Treatment options may include vaginal moisturizers, lubricants, or prescription treatments, depending on the symptoms and individual medical history.
+
+### Will I Ever Feel Like Myself Again Emotionally? The Mood Swings and Brain Fog Are Exhausting.
+
+Many women notice changes in mood and concentration as they move through the menopause transition, and some experience improvement over time. However, emotional symptoms and brain fog do not automatically disappear after menopause. Sleep problems, stress, depression, thyroid conditions, and other health factors can also affect mood and concentration. If these symptoms are persistent or interfere with daily life, discuss them with a healthcare professional.
+
+### Is It True That Hormone Therapy Is Dangerous?
+
+Hormone therapy is not automatically dangerous or appropriate for everyone. Its benefits and risks depend on factors such as age, time since menopause, medical history, type of hormone, dose, and route of administration. It can be an effective treatment for bothersome menopausal symptoms in appropriately selected women, but it requires an individualized discussion with a qualified healthcare professional.
+
+It is also important to distinguish regulated, approved hormone products from custom-compounded bioidentical hormone preparations. The term "bioidentical" does not automatically mean a product is safer or more effective. Discuss the specific treatment and its evidence with your clinician.
+
+### Can Hot Flashes Continue After Perimenopause Ends?
+
+Yes. Hot flashes and night sweats can continue after menopause. Their frequency and intensity may decrease over time, but some women experience them for several years after their final menstrual period. If they interfere with sleep or daily activities, discuss available hormonal and non-hormonal treatments with a healthcare professional.
+
+### What Happens If I Have Bleeding After Menopause?
+
+Any vaginal bleeding after 12 consecutive months without a menstrual period should be evaluated by a healthcare professional. Even light spotting should not automatically be considered a normal return of menstruation. Although there can be several possible causes, medical assessment is important to identify the reason.
+
+## Conclusion
+
+The end of perimenopause marks an important transition, but it does not mean every symptom disappears. Menopause is identified after 12 consecutive months without a menstrual period, and the stage that follows is called postmenopause.
+
+Some women notice that irregular periods, mood fluctuations, or other symptoms become less disruptive over time. Others continue to experience hot flashes, sleep difficulties, vaginal dryness, changes in libido, or urinary symptoms. These differences are a normal part of how individual experiences can vary, but persistent or disruptive symptoms deserve attention.
+
+Understanding what is happening in your body can help you make informed decisions about your health. Lifestyle habits, non-hormonal treatments, and hormone therapy may all have a role, depending on your symptoms and medical history.
+
+Dr. Jennifer R. Berman can help you evaluate menopause-related concerns and discuss appropriate options for hormone, sexual, and urinary health.
+
+If you are experiencing symptoms that affect your comfort or quality of life, [schedule a consultation with Dr. Berman](https://bermansexualhealth.com/contact/) or explore the [Menopause & Hormone Therapy program](https://bermansexualhealth.com/services/menopause-hormones/).
