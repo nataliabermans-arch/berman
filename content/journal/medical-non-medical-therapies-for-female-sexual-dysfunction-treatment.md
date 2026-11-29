@@ -13,16 +13,6 @@ originalUrl: >-
 author: "Dr. Jennifer Berman, MD"
 ---
 
-## Quick Summary
-
-- **Female sexual dysfunction can involve changes in sexual desire, arousal, genital sensation, lubrication, orgasm, or pain during intercourse. Because these concerns can have different causes, treatment should be based on an individual's symptoms, medical history, and overall health.
-- Hormonal therapies: Local vaginal estrogen may help relieve vaginal dryness, irritation, and painful intercourse associated with menopause. Systemic hormone therapy may be considered for appropriate menopausal symptoms after reviewing individual risks and benefits.
-- Testosterone therapy: May be considered for selected women with diagnosed hypoactive sexual desire disorder (HSDD), particularly after menopause. It requires an appropriate assessment, informed discussion, and monitoring.
-- Non-hormonal medications: Certain prescription medications may be appropriate for specific sexual health concerns, including acquired, generalized HSDD. Their indications, contraindications, and potential side effects should be reviewed with a clinician.
-- Medical devices: Selected devices may be used for specific conditions, but their evidence, regulatory status, and intended uses differ. A device used for urinary symptoms should not automatically be considered a treatment for sexual dysfunction.
-- Psychological and behavioral therapies: Counseling, sex therapy, relationship support, and pelvic floor physical therapy may help when psychological, interpersonal, or muscular factors contribute to symptoms.
-- Supplements and herbal products: Over-the-counter products are not automatically safe or clinically effective. Evidence and quality vary, and some products may interact with medications.
-
 Women experiencing low desire, difficulty with arousal or orgasm, or pain during intercourse can explore the [female sexual health and intimacy services](/services/sexual-health/) at Berman Women's Wellness to understand the evaluation and treatment options available.
 
 Aside from relieving hot flashes and preventing osteoporosis, estrogen can improve genital Sensation and decrease pain and burning during intercourse. It is recommended that the lowest dosage of estrogen necessary for control of symptoms should be used.
@@ -30,6 +20,16 @@ Aside from relieving hot flashes and preventing osteoporosis, estrogen can impro
 With oral estradiol, the usual initial dosage is 0.05-2.0 mg/d, which is then adjusted as needed. Transdermal estrogen is available in patches (0.025 mg-0.1 mg), and the usual initial dosage is 0.0375 mg twice a week, also adjusted as needed.
 
 While the Women’s Health Initiative clinical trial stated that the overall health risks exceeded the benefits from use of combined estrogen plus progestin in healthy postmenopausal women, each woman must be assessed for risks versus benefits of HRT and the appropriate regimen prescribed for her needs.
+
+## Quick Summary
+
+- Female sexual dysfunction can involve changes in sexual desire, arousal, genital sensation, lubrication, orgasm, or pain during intercourse. Because these concerns can have different causes, treatment should be based on an individual's symptoms, medical history, and overall health.
+- Hormonal therapies: Local vaginal estrogen may help relieve vaginal dryness, irritation, and painful intercourse associated with menopause. Systemic hormone therapy may be considered for appropriate menopausal symptoms after reviewing individual risks and benefits.
+- Testosterone therapy: May be considered for selected women with diagnosed hypoactive sexual desire disorder (HSDD), particularly after menopause. It requires an appropriate assessment, informed discussion, and monitoring.
+- Non-hormonal medications: Certain prescription medications may be appropriate for specific sexual health concerns, including acquired, generalized HSDD. Their indications, contraindications, and potential side effects should be reviewed with a clinician.
+- Medical devices: Selected devices may be used for specific conditions, but their evidence, regulatory status, and intended uses differ. A device used for urinary symptoms should not automatically be considered a treatment for sexual dysfunction.
+- Psychological and behavioral therapies: Counseling, sex therapy, relationship support, and pelvic floor physical therapy may help when psychological, interpersonal, or muscular factors contribute to symptoms.
+- Supplements and herbal products: Over-the-counter products are not automatically safe or clinically effective. Evidence and quality vary, and some products may interact with medications.
 
 In response to the Women’s Health Initiative study, the American College of Obstetricians and Gynecologists (ACOG) commented on several points of concern regarding the study, including these: First, while the risk of breast cancer and cardiovascular disease increased, the magnitude of actual risk was small, less than one-tenth of a percent per year. Second, no increased risk of breast cancer was reported with estrogen-only use. Finally, the study tested only one drug regimen (conjugated equine estrogen0.625 mg/d and medroxyprogesterone acetate (Prempro) 2.5 mg/d).
 
