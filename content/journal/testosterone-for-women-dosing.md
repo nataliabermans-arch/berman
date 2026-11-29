@@ -20,21 +20,37 @@ If your energy has flatlined and your sex drive has gone missing, you’re not j
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Your dose is unique to you**: Effective testosterone therapy is not a one-size-fits-all solution; it’s a carefully personalized process that starts with a low dose and is adjusted based on your body’s response and health goals.
-- **Work closely with your specialist**: Your treatment requires ongoing collaboration with your doctor, using regular blood tests and your personal feedback to fine-tune your dosage for the best and safest results.
-- **The aim is balance, not masculinization**: Testosterone therapy for women uses very small, precise doses to restore your natural hormonal equilibrium, helping to improve energy and libido without causing unwanted masculine traits.
+- Testosterone is an important hormone in women's health, but testosterone therapy is not appropriate for every woman experiencing hormonal changes.
+- The strongest clinical evidence supports testosterone therapy for appropriately diagnosed postmenopausal women with hypoactive sexual desire disorder (HSDD).
+- There is no universal testosterone dose for women. Treatment requires individualized prescribing and careful monitoring.
+Transdermal testosterone is the preferred treatment approach in relevant international clinical guidance when therapy is appropriate.
+- Regular blood tests and clinical follow-ups help monitor testosterone concentrations and identify signs of excessive androgen exposure.
+- Possible side effects include acne and increased facial or body hair, while long-term safety remains insufficiently established.
+- Women should discuss treatment eligibility, potential risks, and available alternatives with a qualified healthcare professional before starting therapy.
 
 ## What Is Testosterone Therapy for Women?
 
-When you hear the word “testosterone,” your mind probably jumps to men. But this hormone is a crucial part of women’s health, too. When your levels are out of balance, it can affect everything from your energy to your sex drive. That’s where testosterone therapy can help. For women, this treatment involves using low, carefully managed doses of testosterone to restore your body’s natural equilibrium. It’s often administered through simple methods like topical gels or creams, making it a straightforward part of your wellness routine. The goal isn’t to introduce something foreign but to replenish what your body is missing so you can feel like yourself again.
+Testosterone therapy for women involves the medically supervised use of testosterone to address specific sexual health concerns, particularly hypoactive sexual desire disorder (HSDD) in appropriately evaluated postmenopausal women. Treatment generally uses carefully measured doses intended to maintain testosterone concentrations within the normal physiological range for women.
 
-This therapy is a personalized process. A specialist will work with you to find the precise dose that brings your levels back to an optimal range, helping to address specific concerns like a lagging libido or persistent fatigue. It’s a way to proactively manage your health, particularly as you move through different life stages like perimenopause and menopause, when hormone fluctuations are common. By restoring this key hormone, you can regain a sense of vitality and well-being that may have been missing.
+Although testosterone is often associated with male health, women naturally produce this hormone in their ovaries and adrenal glands. It contributes to several physiological processes, including sexual function and other aspects of reproductive and general health.
+
+However, testosterone therapy is not an established treatment for every symptom associated with menopause. Current clinical evidence primarily supports its use for postmenopausal women with diagnosed HSDD after a comprehensive clinical assessment. Evidence is insufficient to establish testosterone as a treatment for isolated fatigue, low energy, brain fog, or mood changes.
+
+Treatment may involve an appropriately adjusted transdermal testosterone formulation. Because testosterone products specifically approved for women are generally unavailable in the United States, prescribing an approved male formulation at a lower dose may be considered off-label under medical supervision.
+
+The decision to begin treatment should involve an assessment of symptoms, medical history, potential contributing factors, and the available clinical evidence.
+
+Women interested in understanding the broader role of testosterone can also read our article on [Testosterone for Women: A Guide to Benefits and Risks](/testosterone-for-women/).
+
+According to the [Global Consensus Position Statement](https://academic.oup.com/jcem/article/104/10/4660/5556103) on Testosterone Therapy for Women, the only evidence-based indication supported by sufficient clinical evidence is testosterone treatment for postmenopausal women diagnosed with HSDD. Evidence does not currently establish its effectiveness for other symptoms or conditions.
 
 ### Why Your Body Needs Testosterone
 
 Testosterone is a multitasking hormone in the female body. It plays a vital role in maintaining your overall well-being, contributing to muscle strength, bone health, stable moods, and consistent energy levels. Most notably, it’s a key factor in your sexual health. Healthy testosterone for women is directly linked to a healthy libido, affecting both your desire for intimacy and your physical arousal. When your testosterone levels are where they should be, it helps keep your body and mind feeling vibrant and responsive, supporting everything from your physical strength to your interest in sex.
+
+For a broader understanding of testosterone's role in female physiology, sexual health, and hormonal function, read our article on [Women & Testosterone: Its Secret Role in Women](/testosterone-for-women/).
 
 ### Signs Your Testosterone Might Be Low
 
@@ -42,19 +58,44 @@ One of the most common signs of low testosterone is a noticeable drop in your se
 
 ## What’s the Right Testosterone Dose for You?
 
-Finding the right testosterone dose isn’t about following a generic chart. It’s a highly personalized process that depends entirely on your body, your symptoms, and your health goals. The aim is to restore your hormone levels to a healthy, youthful balance, not to follow a one-size-fits-all formula. Working with a specialist is key to creating a treatment plan that’s tailored specifically for you, ensuring you get the best results safely and effectively.
+There is no single testosterone dose that is appropriate for every woman. The amount prescribed depends on the treatment formulation, the clinical reason for treatment, baseline hormone measurements, and the patient's response. For women with an appropriate diagnosis of HSDD, the goal is to maintain testosterone concentrations within the physiological range for premenopausal women rather than achieve a specific high blood level.
 
 ### Typical Starting Doses
 
-Your doctor will likely start you on a very low dose of testosterone. This “start low and go slow” approach is the safest way to introduce the hormone, allowing your body to adjust gradually while minimizing the chance of side effects. It’s a careful process of finding the minimum effective dose that helps you feel your best. For weekly injections, a common starting point is between 2 and 4 milligrams. If you’re using a cream or gel, the dose is often about one-tenth of what’s prescribed for men. This small amount is designed to gently guide your hormone levels back into a healthy range. The right testosterone for women is always a custom-fit solution.
+When testosterone therapy is considered appropriate, clinicians generally use a cautious dosing approach. Clinical guidance supports the use of appropriately adjusted transdermal formulations, with doses substantially lower than those prescribed for men.
+
+For example, the ISSWSH clinical practice guideline discusses using approximately one-tenth of a standard male dose of 1% transdermal testosterone, or around 300 micrograms daily, when an appropriate approved female formulation is unavailable.
+
+This is a clinical reference, not a personal prescription. The correct amount depends on the specific product, its concentration, absorption, and the patient's clinical circumstances.
+
+A universal weekly injection dose should not be presented as a standard recommendation for women. Injectable preparations can produce unpredictable or excessive testosterone concentrations and are not recommended in the relevant international guidance.
 
 ### Healthy Testosterone Levels for Women
 
-The goal of testosterone therapy is to bring your levels into the optimal range for a woman, not to push them beyond that. For women, a normal testosterone level typically falls between 15 and 70 nanograms per deciliter (ng/dL). Your doctor will likely aim to get your levels into the upper end of that normal range, somewhere around 40 to 70 ng/dL, where many women report feeling their best. Regular blood tests are essential to monitor these levels and ensure your dose is just right. This data-driven approach helps your doctor make precise adjustments, ensuring your [Bioidentical Hormone](/services/menopause-hormones/) Replacement Therapy is both safe and effective for your unique physiology.
+Testosterone blood levels should be interpreted according to the laboratory method, the patient's age, and the clinical context. There is no universally accepted testosterone blood level that independently establishes a diagnosis of HSDD or guarantees a particular treatment response.
 
-### Why Women’s Dosing Is Different
+Before treatment, clinicians should measure total testosterone to establish a baseline. The objective during therapy is to avoid testosterone concentrations above the normal physiological range for premenopausal women.
 
-There is no single, universal testosterone dose that works for every woman. Your ideal dosage depends on a combination of factors, including your age, weight, specific symptoms, and your baseline hormone levels before starting treatment. This is why a personalized medical approach is so important. The dose you need is a fraction of what a man would take, usually only about 10%. The objective is to restore your natural hormonal balance, not to create male-level hormones. Because using testosterone to treat conditions like low libido in women is often considered “off-label,” it’s crucial to work with a doctor who specializes in female endocrinology and sexual health. An expert can provide the nuanced care required to tailor your services and find the perfect dose for you.
+A clinician should not automatically aim for a fixed target such as 40-70 ng/dL for every patient. Instead, laboratory results should be considered alongside clinical response and signs of excessive androgen exposure.
+
+### Why Women's Dosing Is Different
+
+Women naturally have substantially lower circulating testosterone concentrations than men. Consequently, doses intended for male treatment cannot simply be applied to women without careful adjustment.
+
+Several factors influence the clinical dosing decision:
+
+- The formulation and concentration of the testosterone product.
+- Baseline total testosterone levels.
+- Sex hormone-binding globulin (SHBG) levels.
+- The patient's medical history and treatment goals.
+- Clinical response and any signs of androgen excess.
+
+The ISSWSH guideline recommends checking total testosterone before treatment and reassessing it approximately 3-6 weeks after treatment begins. Further testing is required when the dose changes, and ongoing monitoring helps identify excessive exposure.
+
+For additional information about [testosterone therapy](/testosterone-therapy-menopausal-women/) during the menopause transition, see our article on Testosterone Therapy for Perimenopausal and Menopausal Women.
+
+Research from the [International Society for the Study of Women's Sexual Health (ISSWSH)](https://pubmed.ncbi.nlm.nih.gov/33792440/) explains that testosterone treatment should be individualized, use appropriate transdermal dosing, and include regular monitoring to maintain physiological testosterone concentrations.
+
 
 ## Your Testosterone Therapy Options
 
@@ -108,35 +149,60 @@ Regular blood tests are a crucial part of safely managing your testosterone ther
 
 Your long-term health is the ultimate goal. While testosterone therapy has been used for years, research on its effects beyond two years is still growing. This is why having an ongoing relationship with a specialist is so important for your care. Your doctor stays on top of the latest science and will continue to monitor your health to address any changes. If you notice common side effects like oily skin, it usually just means your dose needs a small tweak. Open communication with your doctor ensures any adjustments are made quickly, keeping you on track and feeling great.
 
-## Is Testosterone Therapy Right for You?
+## Is Testosterone Right or You?
 
-Deciding to start testosterone therapy is a personal choice, and it’s one you should make with a trusted medical professional. While it can be a life-changing treatment for many women, it isn’t the right fit for everyone. Your health history, current symptoms, and wellness goals all play a role in determining if this is the best path for you. Understanding who benefits most and who should avoid this therapy is the first step toward making an informed decision about your health.
+Testosterone therapy may be appropriate for some postmenopausal women who have persistent, distressing low sexual desire diagnosed as hypoactive sexual desire disorder (HSDD) after a comprehensive medical and biopsychosocial assessment. It is not a general treatment for fatigue, low motivation, brain fog, or ordinary changes in sexual desire.
 
-### Who Benefits Most from Treatment
+### Who May Benefit From Treatment?
 
-You might be a great candidate for testosterone therapy if you’re a postmenopausal woman struggling with a low sex drive that’s causing you distress. This condition is clinically known as Hypoactive Sexual Desire Disorder (HSDD), and it’s one of the primary reasons women seek treatment. Studies show that for these women, testosterone can significantly improve sexual desire, arousal, and orgasm, helping to reduce the frustration that often accompanies a low libido. Women in their late reproductive years experiencing similar symptoms may also find relief. Ultimately, this therapy is for women who want to restore their sexual vitality and feel more like themselves again.
+The strongest clinical evidence supports testosterone therapy for postmenopausal women with acquired, generalized HSDD when the condition is not primarily explained by untreated medical conditions, medication effects, relationship difficulties, or other modifiable factors.
 
-### When Testosterone Therapy Isn’t Recommended
+A proper assessment considers:
 
-Safety is always the top priority, and there are certain situations where testosterone therapy is not advised. This treatment is not for women who are pregnant, trying to become pregnant, or breastfeeding. It’s also not recommended if you have a history of certain cancers (like breast cancer), heart disease, or liver disease. Additionally, if you already show signs of high androgen levels, such as severe acne or excessive body hair, testosterone therapy may not be for you. A thorough medical evaluation is essential to ensure you can safely move forward with a personalized treatment plan.
+- Whether reduced sexual desire is persistent and personally distressing.
+- Whether the change in desire is acquired rather than lifelong.
+- Whether other physical, psychological, medication-related, or relationship factors contribute to the symptoms.
+- Whether the potential benefits and risks of treatment are appropriate for the individual.
+- A low testosterone blood result alone does not establish HSDD or determine whether treatment is necessary.
+
+### When Testosterone Therapy May Not Be Appropriate
+
+Testosterone therapy requires careful medical consideration, particularly when pregnancy is possible or when there are existing health concerns.
+
+Women who are pregnant, breastfeeding, or trying to conceive should not use testosterone therapy for this purpose. A clinician should also evaluate conditions that may increase treatment risks, including significant liver disease, cardiovascular risk factors, and a history of hormone-sensitive cancers.
+
+Existing signs of androgen excess, such as excessive facial hair or severe acne, also require evaluation before treatment is considered.
+
+Women should discuss their complete medical history, medications, and health concerns with their clinician before making a treatment decision.
+
+Women considering hormonal treatment options can also explore our guide to [Bioidentical Hormone Therapy for Women](/bioidentical-hormones-pros-cons/), which discusses different approaches to hormone-related care.
+
 
 ## When Will You Start to Feel a Difference?
 
-Once you begin testosterone therapy, one of the first questions you’ll have is, “How long will this take?” It’s completely normal to be eager for change. While everyone’s body responds on its own schedule, there is a general timeline you can expect.
+Women who respond to testosterone therapy for HSDD may begin noticing changes in sexual desire and related sexual function over several weeks. However, the response varies, and treatment should be evaluated over time rather than judged by a specific early deadline.
 
-The key is to remember that this is a process of fine-tuning. Your results depend on finding the precise dosage that works for your unique physiology and goals. This isn’t a one-size-fits-all treatment, so consistent communication with your doctor is essential for getting the best outcome. Think of it as a partnership where your feedback helps guide the way.
+Clinical evidence does not establish a reliable timeline for improvements in energy, mood, or mental clarity because testosterone therapy has not been sufficiently proven as a treatment for those symptoms.
 
 ### A Typical Timeline for Results
 
-While patience is important, you won’t be left waiting for months on end to see progress. Many women start to notice small, subtle shifts within the first few weeks of treatment. These might be slight upticks in your mood or a little more gas in your tank.
+The response to testosterone therapy is gradual. Clinical studies of women treated for HSDD have evaluated changes in sexual desire and related outcomes over periods of several weeks to months.
 
-The more significant improvements, like a renewed sense of energy, sharper mental focus, and a noticeable increase in your sex drive, typically become more apparent after about two to three months. This is when the therapy has had enough time to create a meaningful and consistent change in your body.
+The treatment process generally involves:
 
-### What Can Affect How Quickly You See Changes
+- Initial assessment: The clinician evaluates symptoms, medical history, and baseline testosterone measurements.
+- Early follow-up: Testosterone levels are commonly reassessed approximately 3-6 weeks after treatment begins.
+- Ongoing assessment: The clinician evaluates sexual desire, personal distress, treatment response, and possible side effects.
+- Treatment review: If there is no meaningful clinical improvement after six months, international guidance recommends discontinuing treatment.
+- The timeline should not be interpreted as a guarantee that every woman will experience improvement.
 
-Your journey with testosterone therapy is yours alone, and several factors can influence how quickly you feel a difference. Finding the perfect dose is a collaborative process that goes beyond just looking at numbers on a lab report. While your doctor will monitor your hormone levels, your personal experience is the most important guide.
+### What Can Affect How Quickly You See Changes?
 
-Your feedback on your energy, mood, and libido helps your doctor make precise adjustments. If you experience minor side effects like oily skin, it’s often just a sign that your dose needs a small tweak. This is why regular follow-ups and open communication are so critical to your success with testosterone therapy for women.
+Several factors can influence treatment response, including the underlying reason for reduced sexual desire, the formulation used, absorption, baseline hormone measurements, and other health or psychological factors.
+
+Your clinician should consider both laboratory results and your experience during treatment. A testosterone level alone cannot establish whether the therapy is providing meaningful benefits.
+
+If unwanted effects develop, the clinician should evaluate whether testosterone exposure is excessive rather than automatically assuming that your body simply needs more time to adjust.
 
 ## Busting Common Myths About Testosterone for Women
 
@@ -164,27 +230,70 @@ Adjusting your testosterone dose is something you should only do with your docto
 
 ## How to Find the Right Doctor for You
 
-Finding the right doctor is arguably the most important step in your testosterone therapy journey. This isn’t just about getting a prescription; it’s about finding a partner who will listen to your concerns, understand your goals, and work with you to create a personalized treatment plan. The right specialist will guide you through the process safely and effectively, ensuring your treatment is tailored specifically to your body and your needs. They will take the time to understand your full health picture, from your symptoms to your lifestyle, before recommending a course of action. When you feel heard and supported, you’re in a much better position to achieve the results you’re looking for. This collaborative relationship is the foundation of successful hormone therapy, so it’s worth taking the time to find a professional you trust completely. Think of it this way: you wouldn’t hire a general contractor to do intricate electrical work. The same principle applies to your health. A general practitioner might have a basic understanding, but a specialist lives and breathes women’s hormonal health. They are familiar with the subtle signs, the latest research, and the most effective treatment protocols. This expertise makes all the difference in not only your results but also your safety and peace of mind throughout the process.
+The right doctor for testosterone therapy should have experience evaluating women's sexual health, diagnosing HSDD, discussing off-label treatment, and monitoring hormone levels and potential side effects. A qualified clinician should assess the underlying causes of reduced sexual desire before deciding whether testosterone therapy is appropriate.
 
 ### What to Look for in a Specialist
 
-When it comes to hormone health, working with a specialist is non-negotiable. You need a doctor who truly understands the nuances of women’s hormones and has extensive experience with testosterone therapy for women. Look for a medical professional who is open-minded and committed to staying current with the latest research, rather than relying on outdated guidelines. Your doctor should see you as a whole person, listen carefully to your experiences, and be dedicated to finding a solution that works for you. This partnership is crucial for safe, effective treatment and for making you feel confident in your care.
+A suitable healthcare professional should:
+
+- Have experience evaluating sexual health concerns in women.
+- Understand the clinical criteria used to assess HSDD.
+- Review medical history, current medications, and other possible causes of low sexual desire.
+- Explain the evidence supporting testosterone treatment and its limitations.
+- Discuss off-label prescribing, possible risks, and alternative treatment approaches.
+- Arrange appropriate laboratory testing and follow-up appointments.
+- Monitor for signs of excessive androgen exposure.
+
+[Dr. Jennifer R. Berman](/) is a U.S. urologist whose clinical work includes women's sexual health and hormone-related concerns. Women considering testosterone treatment can discuss their symptoms and medical history with a qualified clinician before deciding whether this approach is appropriate.
 
 ### How to Prepare for Your First Appointment
 
-To make the most of your first consultation, a little preparation goes a long way. Before you even book, it’s a good idea to have a full health check-up to rule out other potential causes for your symptoms, like thyroid issues or anemia, which can also contribute to low libido and fatigue. For your appointment, come prepared with a written list of your medical history, any medications or supplements you take, and a clear idea of your health goals. Being ready to discuss your symptoms and what you hope to achieve will help your doctor create the most effective and personalized plan for you from day one.
+Preparing for a consultation can help make the medical assessment more useful. Before the appointment, consider writing down:
+
+- Your main symptoms and when they began.
+- Whether reduced sexual desire is persistent and personally distressing.
+- Any relevant medical conditions or previous diagnoses.
+- All medications and supplements you currently use.
+- Previous hormone treatments and their effects, if applicable.
+- Questions about potential benefits, risks, dosage, and monitoring.
+
+Your clinician may recommend laboratory testing, including total testosterone and SHBG measurements, as part of the evaluation. These tests help establish a baseline and support treatment monitoring, but testosterone levels alone cannot diagnose HSDD.
 
 
 [SCHEDULE A CONSULTATION](/contact/)
 
 ## Frequently Asked Questions
 
-**What is the main reason women consider testosterone therapy?** The most common reason women explore testosterone therapy is to address a persistent and distressing low sex drive, a condition known as Hypoactive Sexual Desire Disorder (HSDD). While the therapy can also help with energy levels, mood, and mental clarity, its most significant and well-studied benefit for women is restoring sexual desire, arousal, and overall satisfaction. It’s for women who feel their lack of interest in sex is affecting their quality of life and want to feel more like themselves again.
+### Q: 1. What is the recommended testosterone dose for women?
 
-**Will taking testosterone make me look or sound masculine?** This is a very common and understandable concern, but the short answer is no. The goal of medically supervised testosterone therapy for women is to restore your hormone levels to a healthy, youthful range, not to push them to male levels. The doses used are a small fraction of what men receive and are carefully managed by a specialist. When dosed correctly, the therapy helps you feel better without causing unwanted masculine traits like a deeper voice or facial hair.
+There is no universal testosterone dose for women. For appropriately selected women with HSDD, clinical guidance supports carefully adjusted transdermal treatment intended to maintain testosterone concentrations within the physiological premenopausal range. The appropriate amount depends on the formulation, concentration, and individual clinical circumstances.
 
-**How do I know if I need testosterone therapy?** The first step is a conversation with a doctor who specializes in women’s hormonal health. While symptoms like chronic fatigue, moodiness, and a lagging libido can be indicators, they can also be caused by other health issues. A specialist will discuss your symptoms, review your health history, and perform blood tests to get a clear picture of your hormone levels. This comprehensive evaluation is the only way to determine if testosterone therapy is the right solution for you.
+### Q: 2. Can women take testosterone every week?
 
-**Which treatment method is the best one: creams, pellets, or injections?** There isn’t a single “best” method for everyone; the right choice depends on your lifestyle, preferences, and how your body responds. Creams are common but can have inconsistent absorption, while injections and pellets often provide more stable dosing. However, the most important factor isn’t the delivery method itself, but the precision of the dose. Working with an expert who can tailor the right amount of testosterone for your specific needs is far more critical than how you receive it.
+Testosterone treatment schedules depend on the prescribed formulation. However, weekly injections should not be treated as a standard dosing recommendation for women. International guidance favors appropriately dosed transdermal formulations because injections can produce excessive testosterone concentrations.
 
-**How long will it be before I start to feel a difference?** Every woman’s body is different, but you can generally expect to notice subtle improvements in your mood and energy within the first few weeks. More significant changes, especially a noticeable increase in your sex drive and overall vitality, typically become apparent after about two to three months of consistent treatment. The timeline depends on finding the ideal dose for you, which is a collaborative process with your doctor.
+### Q: 3. What testosterone level should a woman have during therapy?
+
+The treatment goal is to keep testosterone concentrations within the normal physiological range for premenopausal women. There is no single blood level that guarantees symptom improvement or serves as a universal treatment target. Laboratory results must be interpreted alongside clinical symptoms and potential side effects.
+
+### Q: 4. What are the signs that a woman's testosterone dose is too high?
+
+Possible signs of excessive testosterone exposure include acne, oily skin, increased facial or body hair, and scalp hair thinning. More significant androgenic effects can include voice deepening and clitoral enlargement. Women experiencing these changes should contact their healthcare professional for assessment.
+
+### Q: 5. How long does testosterone therapy take to work in women?
+
+Women who respond to testosterone therapy for HSDD may notice changes in sexual desire over several weeks, with further improvement assessed over the following months. If there is no meaningful benefit after six months, clinical guidance recommends discontinuing treatment.
+
+### Q: 6. Is testosterone therapy FDA-approved for women in the United States?
+
+There are no FDA-approved testosterone products specifically indicated for women in the United States. When treatment is considered appropriate, clinicians may prescribe an approved male transdermal formulation at a carefully adjusted female dose as an off-label treatment. Patients should understand the benefits, limitations, and potential risks before proceeding.
+
+## Conclusion
+
+Testosterone for women dosing requires an individualized medical approach rather than following a universal dosage chart. Although testosterone plays an important role in women's physiology, current clinical evidence primarily supports testosterone therapy for appropriately diagnosed postmenopausal women with hypoactive sexual desire disorder (HSDD).
+
+Finding an appropriate treatment approach involves a comprehensive medical assessment, careful consideration of the available formulations, and regular monitoring of testosterone levels. Transdermal treatment is the preferred approach in international clinical guidance, while preparations that may produce excessive testosterone concentrations require particular caution.
+
+Women considering testosterone therapy should understand its potential benefits, limitations, and possible side effects before beginning treatment. Working with a qualified healthcare professional helps ensure that treatment decisions are based on individual medical circumstances and current clinical evidence.
+
+If you are considering hormone-related care, you can explore the [Menopause & Hormone Therapy](/services/menopause-hormones/) Service and arrange a consultation with Dr. Jennifer R. Berman to discuss your individual concerns and available treatment options.
