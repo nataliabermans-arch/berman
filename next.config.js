@@ -6,6 +6,155 @@ const legacyPageAliases = require("./lib/legacy-page-aliases.json");
 // These rules run first so specific Search Console targets take precedence over broad legacy rules.
 const spreadsheetRedirects = [
   {
+    source:
+      "/research-provides-new-insights-into-decreases-in-sexual-activity-after-menopause/",
+    destination:
+      "https://bermansexualhealth.com/new-study-shows-how-womens-sex-life-declines-post-menopause/",
+    permanent: true,
+  },
+  {
+    source: "/perimenopause-and-weight-gain/",
+    destination:
+      "https://bermansexualhealth.com/perimenopause-weight-loss-beverly-hills/",
+    permanent: true,
+  },
+  {
+    source:
+      "/whos-a-good-fit-for-bioidentical-hormone-replacement-therapy-bhrt-exploring-your-options/",
+    destination: "https://bermansexualhealth.com/hormone-therapy/",
+    permanent: true,
+  },
+  {
+    source: "/menopause-relief-hormone-replacement-therapy-pros-cons/",
+    destination: "https://bermansexualhealth.com/hormone-therapy/",
+    permanent: true,
+  },
+  {
+    source: "/prescription-drug-treatment-for-female-sexual-dysfunction/",
+    destination: "https://bermansexualhealth.com/services/sexual-health/",
+    permanent: true,
+  },
+  {
+    source: "/bioidentical-hormone-replacement-beverly-hills/",
+    destination: "https://bermansexualhealth.com/hormone-therapy/",
+    permanent: true,
+  },
+  {
+    source: "/benefits-bioidentical-hormones-women/",
+    destination:
+      "https://bermansexualhealth.com/bioidentical-hormones-pros-cons/",
+    permanent: true,
+  },
+  {
+    source: "/bioidentical-hormone-therapy-women/",
+    destination:
+      "https://bermansexualhealth.com/bioidentical-hormones-pros-cons/",
+    permanent: true,
+  },
+  {
+    source: "/full-body-sculpting-pros-cons/",
+    destination: "https://bermansexualhealth.com/body-sculpting-before-after/",
+    permanent: true,
+  },
+  {
+    source: "/menopause-treatment/",
+    destination:
+      "https://bermansexualhealth.com/everything-you-need-to-know-about-menopause/",
+    permanent: true,
+  },
+  {
+    source: "/dr-jennifer-bermans-approach-to-menopause/",
+    destination:
+      "https://bermansexualhealth.com/top-menopause-expert-beverly-hills/",
+    permanent: true,
+  },
+  {
+    source: "/lifestyle-strategies-for-managing-menopause-symptoms/",
+    destination:
+      "https://bermansexualhealth.com/thriving-in-menopause-and-beyond/",
+    permanent: true,
+  },
+  {
+    source:
+      "/the-body-in-transition-understanding-what-happens-during-menopause/",
+    destination:
+      "https://bermansexualhealth.com/perimenopause-age-stages-signs-symptoms-treatment/",
+    permanent: true,
+  },
+  {
+    source: "/what-happened-to-my-body-the-symptoms-of-menopause/",
+    destination:
+      "https://bermansexualhealth.com/perimenopause-age-stages-signs-symptoms-treatment/",
+    permanent: true,
+  },
+  {
+    source: "/preparing-for-perimenopause-menopause-symptoms/",
+    destination:
+      "https://bermansexualhealth.com/perimenopause-age-stages-signs-symptoms-treatment/",
+    permanent: true,
+  },
+  {
+    source: "/hot-flashes-treatment-guide/",
+    destination:
+      "https://bermansexualhealth.com/hot-flashes-treatment-over-counter/",
+    permanent: true,
+  },
+  {
+    source: "/hot-flashes-treatment-los-angeles/",
+    destination:
+      "https://bermansexualhealth.com/hot-flashes-treatment-over-counter/",
+    permanent: true,
+  },
+  {
+    source: "/hormone-pellet-therapy-los-angeles/",
+    destination:
+      "https://bermansexualhealth.com/hormone-pellet-therapy-benefits/",
+    permanent: true,
+  },
+  {
+    source: "/the-benefits-of-bioidentical-hormone-pellet-therapy-ec/",
+    destination:
+      "https://bermansexualhealth.com/the-benefits-of-biote-bioidentical-hormone-pellet-therapy/",
+    permanent: true,
+  },
+  {
+    source: "/vaginal-dryness-and-its-impact-on-everyday-life/",
+    destination:
+      "https://bermansexualhealth.com/best-vaginal-dryness-treatment/",
+    permanent: true,
+  },
+  {
+    source: "/natural-treatments-for-vaginal-dryness-and-atrophy/",
+    destination:
+      "https://bermansexualhealth.com/best-vaginal-dryness-treatment/",
+    permanent: true,
+  },
+  {
+    source: "/expert-treating-women-testosterone/",
+    destination:
+      "https://bermansexualhealth.com/benefits-of-testosterone-for-women/",
+    permanent: true,
+  },
+  {
+    source: "/low-dose-testosterone-for-females/",
+    destination:
+      "https://bermansexualhealth.com/benefits-of-testosterone-for-women/",
+    permanent: true,
+  },
+  {
+    source:
+      "/use-of-testosterone-in-woman-to-enhance-sex-drive-is-questioned-in-jama-article/",
+    destination:
+      "https://bermansexualhealth.com/benefits-of-testosterone-for-women/",
+    permanent: true,
+  },
+  {
+    source: "/non-surgical-vaginal-rejuvenation-guide/",
+    destination:
+      "https://bermansexualhealth.com/how-much-does-non-surgical-vaginal-rejuvenation-cost/",
+    permanent: true,
+  },
+  {
     source: "/vaginal-rejuvenation-it-may-not-be-what-you-think/",
     destination:
       "https://bermansexualhealth.com/how-much-does-non-surgical-vaginal-rejuvenation-cost/",

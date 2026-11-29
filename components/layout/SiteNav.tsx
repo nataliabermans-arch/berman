@@ -1,10 +1,12 @@
 "use client";
 
-import dynamic from "next/dynamic";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { BorderBeam } from "@/components/ui/border-beam";
 import type { NavChild, NavItem } from "@/lib/nav";
 import { NAV_ITEMS } from "@/lib/nav";
+import dynamic from "next/dynamic";
+import Image from "next/image";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import Logo from "/public/images/jb-logo.webp";
 
 const CartIcon = dynamic(() => import("@/components/commerce/CartIcon"), {
   ssr: false,
@@ -153,12 +155,13 @@ export default function SiteNav({
         </div>
         <div className="center">
           <a href="/" aria-label="Berman Women's Wellness — go to homepage">
-            <img
-              src="/images/jb-logo.webp"
+            <Image
+              src={Logo}
               alt="Jennifer Berman MD"
               width={213}
               height={96}
               fetchPriority="high"
+              className="w-[213px] h-24 object-fill"
             />
           </a>
         </div>

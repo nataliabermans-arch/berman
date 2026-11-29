@@ -19,8 +19,10 @@ import {
   useScroll,
   useTransform,
 } from "motion/react";
+import Image from "next/image";
 import type { CSSProperties, ReactNode } from "react";
 import React, { useCallback, useEffect, useRef, useState } from "react";
+import Logo from "/public/images/jb-logo.webp";
 // CursorLight import removed — manifesto was the only consumer; other dark sections use the cursor-light injection effect (see useEffect below)
 
 // Hero headline font, set inline so the CSS optimizer can't strip it: the
@@ -811,7 +813,7 @@ function HomeClient({ bottomSlot }: { bottomSlot?: ReactNode } = {}) {
           <b></b>
         </div>
         <div className="e-grain"></div>
-        <div className="e-hero-nav e-nav-on-dark">
+        <div className="e-hero-nav e-nav-on-dark top-0!">
           <div className="left">
             <button
               ref={menuBtnRef}
@@ -831,12 +833,13 @@ function HomeClient({ bottomSlot }: { bottomSlot?: ReactNode } = {}) {
           </div>
           <div className="center">
             <a href="/" aria-label="Berman Women's Wellness — go to homepage">
-              <img
-                src="/images/jb-logo.webp"
+              <Image
+                src={Logo}
                 alt="Jennifer Berman MD"
                 width={213}
                 height={96}
                 fetchPriority="high"
+                className="w-53.25! h-24! object-contain!"
               />
             </a>
           </div>
@@ -948,7 +951,7 @@ function HomeClient({ bottomSlot }: { bottomSlot?: ReactNode } = {}) {
               className="e-hero-rise"
               style={{
                 display: "block",
-                marginTop: "0.3em",
+                marginTop: "2em",
                 fontFamily:
                   "var(--font-cormorant), 'Cormorant Garamond', serif",
                 fontStyle: "italic",
