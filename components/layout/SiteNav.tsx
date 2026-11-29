@@ -133,7 +133,7 @@ export default function SiteNav({
   return (
     <>
       <div
-        className={`e-hero-nav${onDark ? " e-nav-on-dark" : ""}`}
+        className={`e-hero-nav${onDark ? " e-nav-on-dark" : ""} top-0!`}
         style={{ zIndex: 60 }}
       >
         <div className="left">
@@ -161,7 +161,7 @@ export default function SiteNav({
               width={213}
               height={96}
               fetchPriority="high"
-              className="w-[213px] h-24 object-fill"
+              className="w-53.25! h-24! object-contain!"
             />
           </a>
         </div>
