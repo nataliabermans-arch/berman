@@ -19,6 +19,15 @@ If you’ve ever felt like your body isn’t quite the same after having kids or
 
 Written by Risachi Ogan from Saji Sol Med
 
+## Quick Summary
+
+- Vaginal changes can occur naturally after childbirth, during menopause, and with aging.
+- Pelvic floor muscle weakness and hormonal changes may contribute to concerns about vaginal laxity, dryness, and sexual comfort.
+- Pelvic floor exercises, including properly performed Kegels, may help improve muscle strength and bladder control.
+- Herbal vaginal tightening products, vaginal steaming, and detox methods lack reliable evidence of effectiveness and may carry health risks.
+- Professional treatment options should be discussed with a qualified healthcare provider, with attention to the available evidence, potential benefits, and risks.
+- Understanding the cause of your concerns is the first step toward choosing an appropriate approach to pelvic and vaginal health.
+
 ### Why Your Sex Drive Changes (And What to Do About It)
 
 Science might just have the answer. In the early 20s, you may find yourself feeling ‘hot-and-bothered’ as an elevated basal body temperature and breast tenderness signal that you are attractive and fertile. As you reach your 30s and early 40s, you will hit the peak of your sex drive. A 2010 study by Dr. Buss at the University of Texas found that women from 27 through 45 demonstrated the most frequent and intense erotic fantasies! \[source\] However, once you have kids, your body and hormones begin to change to meet its new demands. At some points, your libido might sky-rocket making you uncontrollably craving your partner, other times you might find yourself with a complete disinterest in sensual activities due to a lack of energy, time, or engagement. As women enter their 50s, the body once again undergoes changes like menopause and decreasing levels of estrogen. Think of your vagina as an elastic muscle, the natural changes that occur with age usually reduce the strength of the muscle and its surrounding connective tissues. Anyone experiencing [perimenopause](/services/menopause-hormones/) knows that these changes can lead to a noticeable drop in your libido usually followed by vaginal dryness, hot flashes, weight gain, and sleep issues. We often believe that the younger you are, the better your sex life must be – FALSE! Sex, especially for women, is largely mental. That is why is prioritizing your sexual health should be on your to-do list.
@@ -109,6 +118,8 @@ Let’s clear the air on a common misconception you might see online. While many
 
 For women who want noticeable results without undergoing surgery, several innovative, non-invasive treatments are available. These procedures use advanced technology to stimulate your body’s natural healing processes, helping to restore tone, improve lubrication, and enhance sensation from the inside out. They are typically performed in a doctor’s office with minimal to no downtime, making them a convenient and effective way to address common concerns that arise from childbirth and aging. These options focus on rebuilding collagen and strengthening the pelvic floor for lasting benefits that support your overall sexual health.
 
+Women interested in understanding the available professional approaches can explore this complete guide to [non-surgical vaginal rejuvenation](how-much-does-non-surgical-vaginal-rejuvenation-cost), which discusses treatment approaches, potential benefits, and important considerations.
+
 #### The O-Shot
 
 One of the most popular non-surgical treatments is the O-Shot, a procedure that uses your body’s own healing power. It involves drawing a small amount of your blood and processing it to create platelet-rich plasma (PRP), which is full of growth factors. This PRP is then carefully injected into the clitoral and vaginal areas to help your body generate new tissue, including collagen, blood vessels, and nerve endings. Many women find that this treatment leads to increased sensitivity, stronger orgasms, better natural lubrication, and even a reduction in urinary incontinence.
@@ -129,25 +140,41 @@ For women experiencing significant laxity that impacts sexual satisfaction, vagi
 
 Many non-surgical treatments use energy-based devices, like radiofrequency or lasers, to promote collagen production and rejuvenate vaginal tissue. While many of these are safe, the FDA has warned about the “unknown risks and side effects like scarring, burns, painful sex, and long-lasting pain” associated with some devices. This makes it crucial to choose a provider who uses proven, FDA-cleared technology and has extensive experience in women’s sexual health. A knowledgeable expert like Dr. Berman can guide you toward safe and effective treatments, such as Votiva, which uses uniform radiofrequency heat to safely remodel tissue and address your concerns.
 
+According to the [Cleveland Clinic's guidance](https://health.clevelandclinic.org/vaginal-steaming) on vaginal steaming, there is no scientific evidence supporting its claimed benefits, and the practice may expose delicate vulvar tissue to burns or disrupt the natural vaginal bacterial balance.
+
 ## What to Expect From Your Votiva Treatment
 
-Every strong woman knows that investing in yourself is always the best investment. Just as regularly engaging in sexual activities keeps the sensitive vaginal tissue healthy and durable, Votiva treatments can support improvement of the ‘muscle memory’ of your yoni. Too often, society conditions us to see reproduction as the main purpose of the vagina. However, a consistent reminder of its value beyond reproduction acts as a powerful positive cue for your confidence and your sex drive. For menopausal women, when Votiva is paired with medically prescribed bio-identical hormones, the result combats the usual decrease in estrogen, serotonin and norepinephrine that causes irritability, forgetfulness, fatigue and depression. Although Votiva is a quick and easy solution to boost your sex life, quality results from the treatment usually requires at least three sessions and takes 2-to-3 weeks to notice a visible difference in restoring external tissues and vaginal tightness. Interested in learning more about this procedure? Reach out to Dr. Berman’s office to schedule your consultation at administrator@drjennberman.com.
+Every strong woman knows that investing in yourself is always the best investment. Just as regularly engaging in sexual activities keeps the sensitive vaginal tissue healthy and durable, Votiva treatments can support improvement of the ‘muscle memory’ of your yoni. Too often, society conditions us to see reproduction as the main purpose of the vagina. However, a consistent reminder of its value beyond reproduction acts as a powerful positive cue for your confidence and your sex drive. For menopausal women, when Votiva is paired with medically prescribed bio-identical hormones, the result combats the usual decrease in estrogen, serotonin and norepinephrine that causes irritability, forgetfulness, fatigue and depression. Although Votiva is a quick and easy solution to boost your sex life, quality results from the treatment usually requires at least three sessions and takes 2-to-3 weeks to notice a visible difference in restoring external tissues and vaginal tightness.
+
+Women interested in discussing vaginal dryness, postpartum laxity, or other vaginal health concerns can explore [vaginal rejuvenation services](/services/vaginal-rejuvenation/) at Berman Women's Wellness to learn about available care options and consultation with Dr. Jennifer Berman.
 
 ## Frequently Asked Questions
 
-**I’ve started doing Kegels and other pelvic floor exercises. How long will it take to notice a difference?** Consistency is everything when it comes to pelvic floor exercises. If you’re doing them correctly and regularly, you might start to feel a change in muscle control and strength within a few weeks to a few months. Think of it like any other workout routine—results don’t happen overnight. The goal is to build a strong foundation for your pelvic health, which can improve bladder control and sensation over time.
+### Q: 1. I've started doing Kegels and other pelvic floor exercises. How long will it take to notice a difference?
 
-**There are a few professional treatments mentioned, like Votiva and the O-Shot. How do I know which one is right for me?** That’s a great question, and the answer is truly personal. Each treatment targets slightly different concerns. For example, Votiva is excellent for addressing tissue laxity and dryness by stimulating collagen, while the Emsella chair focuses entirely on strengthening the pelvic floor muscles to help with incontinence. The best first step is to have an open conversation with a specialist who can listen to your specific concerns and guide you toward the treatment that aligns with your body and your goals.
+The time needed to notice changes from pelvic floor exercises varies from person to person. Consistent, correctly performed exercises may gradually improve pelvic floor muscle control and strength over several weeks or months. The results depend on your starting muscle function, exercise technique, and consistency. If you are unsure whether you are performing Kegels correctly, a pelvic floor physical therapist can help assess your technique.
 
-**You mentioned Votiva is a non-invasive treatment. What does it actually feel like, and is there any downtime?** Most women describe the Votiva treatment as a comfortable, gentle warming sensation. It’s designed to be a painless procedure performed right in the doctor’s office. One of the best parts is that there is typically no downtime required. You can usually return to your normal daily activities, including intercourse, on the same day. It’s a straightforward way to address internal and external tissue health without a long recovery period.
+### Q: 2. There are a few professional treatments mentioned, like Votiva and the O-Shot. How do I know which one is right for me?
 
-**With so many products and treatments out there, how can I be sure I’m choosing a safe option?** It’s smart to be cautious. The safest path is always to work with a qualified medical professional who specializes in women’s sexual health. They will only use clinically-proven, FDA-cleared technologies and can explain the science behind how they work. Steer clear of online “quick fixes” like herbal pearls or creams that make big promises without scientific backing, as these can often cause irritation or infection.
+The most appropriate treatment depends on your symptoms, medical history, and individual goals. Votiva uses radiofrequency energy, while the O-Shot involves platelet-rich plasma (PRP). These approaches are different, and their effectiveness and evidence should be considered separately. A qualified healthcare professional can discuss the available options, their limitations, and potential risks before you make a decision.
 
-**My main concern is my low sex drive. Can physical treatments really help if the issue feels more mental or emotional?** This is such an important point because sexual wellness is about both mind and body. While a low libido can have deep emotional roots, physical discomfort can absolutely contribute to a lack of desire. When issues like dryness, pain, or a change in sensation make intimacy unpleasant, your brain naturally starts to lose interest. By addressing the physical side with treatments that restore tissue health and improve comfort, you can remove those barriers, which often helps you feel more confident, relaxed, and receptive to intimacy again.
+### Q: 3. You mentioned Votiva is a non-invasive treatment. What does it actually feel like, and is there any downtime?
 
-## Key Takeaways
+Votiva treatment is generally described as producing a warming sensation during the procedure. However, individual experiences can vary depending on the treatment area and personal sensitivity. Your provider should explain what to expect, possible discomfort, aftercare instructions, and any recommended temporary activity restrictions before treatment.
 
-- **Pelvic floor exercises are your first step**: You can improve vaginal tone and bladder control right at home. A consistent routine of Kegels, glute bridges, and squats strengthens the foundational muscles supporting your pelvic organs, which can also lead to better sensation.
-- **Skip the internet fads and quick fixes**: Be wary of unproven remedies like vaginal steaming or “detox” products. These can disrupt your body’s natural balance and cause harm. Lasting vaginal health comes from supporting your body, not experimenting with risky trends.
-- **Modern treatments offer science-backed results**: When at-home methods aren’t enough, non-invasive procedures like Votiva, the O-Shot, and Emsella can help. They work by stimulating your body’s natural collagen and strengthening muscles to effectively address concerns like laxity, dryness, and incontinence.
+### Q: 4. With so many products and treatments out there, how can I be sure I'm choosing a safe option?
+
+The safest starting point is to discuss your concerns with a qualified healthcare professional who can evaluate your individual needs. Be cautious about herbal vaginal tightening products, vaginal steaming, and detox products that promise results without reliable scientific evidence. For medical procedures, ask about the device's regulatory status, supporting clinical evidence, possible complications, and whether the proposed use is within its cleared or approved indications.
+
+### Q: 5. My main concern is my low sex drive. Can physical treatments really help if the issue feels more mental or emotional?
+
+Physical discomfort can sometimes contribute to reduced sexual desire, particularly when vaginal dryness, pain, or other symptoms make intimacy uncomfortable. However, low libido can also involve hormonal, psychological, emotional, relationship, or medication-related factors. Physical treatments may address certain contributing symptoms, but they do not automatically resolve every cause of low sexual desire. A personalized evaluation can help identify which factors may be involved.
+
+## Conclusion
+
+Concerns about vaginal laxity, dryness, and changes in sexual comfort can arise at different stages of life, particularly after childbirth and during menopause. Although many herbal products and natural tightening remedies are promoted online, there is no reliable evidence that these products can permanently tighten vaginal tissue. Some practices, including vaginal steaming and inserting unverified products into the vagina, may also create unnecessary health risks.
+
+Supporting pelvic health can begin with appropriate pelvic floor exercises, healthy lifestyle habits, and professional guidance when needed. For women considering medical treatments, understanding the available evidence, potential benefits, limitations, and safety considerations is essential before making a decision.
+
+Every woman's body and health needs are different. Rather than relying on quick fixes or unsupported promises, focus on understanding your symptoms and choosing an approach that supports your long-term pelvic and sexual well-being.
 
