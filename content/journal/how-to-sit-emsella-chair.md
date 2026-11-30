@@ -21,11 +21,13 @@ One of the best parts of Emsella is how simple it feels. You just sit back while
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Prioritize a non-invasive solution**: Emsella strengthens your pelvic floor without any downtime. You can head right back to your day after each quick, fully-clothed session, making it easy to fit into your schedule.
-- **Maximize your results with proper positioning**: How you sit on the chair directly impacts the treatment’s effectiveness. Sit up straight with your feet flat on the floor and wear thin, comfortable clothing to ensure the energy fully targets your pelvic floor muscles.
-- **Commit to the full treatment plan for lasting change**: While you may feel improvements early on, completing the recommended six sessions is essential for achieving durable, long-term bladder control and pelvic strength.
+- Sit in the correct position: Center yourself on the Emsella chair, keep your pelvis aligned, sit upright, and place both feet comfortably on the floor.
+- Wear comfortable clothing: Choose lightweight clothing and remove metal accessories and other items from your pockets before treatment.
+- Stay relaxed and communicate: You should feel pelvic floor muscle contractions during the session. Tell your provider if you experience pain or significant discomfort so they can assess your position and treatment intensity.
+- Follow your recommended treatment schedule: The article describes a typical course of six sessions over three weeks, although your provider should determine the appropriate plan for your needs.
+- Understand what results to expect: Emsella may help improve urinary incontinence symptoms, but individual responses vary. Proper positioning and completing a treatment plan do not guarantee a particular outcome.
 
 ## So, What Exactly Is the Emsella Chair?
 
@@ -88,6 +90,10 @@ Staying hydrated is a simple but powerful way to support your Emsella treatment.
 You’ve made a fantastic decision to try Emsella Incontinence Therapy, and I want to make sure you get every possible benefit from your sessions. The beauty of this treatment is its simplicity—you just sit down, fully clothed, and let the technology do the work. But _how_ you sit is key to achieving the best outcome. Proper positioning ensures the high-intensity focused electromagnetic (HIFEM) energy directly targets and stimulates your pelvic floor muscles for maximum strengthening.
 
 Think of it like this: for a workout to be effective, your form has to be correct. The same principle applies here. By positioning yourself correctly on the Emsella chair, you’re setting yourself up for success. It helps the device deliver thousands of Kegel-like contractions precisely where they’re needed most, helping to address issues from bladder leaks to general pelvic floor weakness. Don’t worry, it’s not complicated at all. We’ll walk through a few simple guidelines to help you feel confident and comfortable during every single session.
+
+A systematic review published in PubMed examined HIFEM treatment for female urinary incontinence. Although the included studies reported potential improvements, the researchers noted that larger, higher-quality studies are still needed. Read the systematic review on [HIFEM and urinary incontinence](https://pubmed.ncbi.nlm.nih.gov/39760417/).
+
+If you are exploring treatment for bladder leakage or pelvic floor concerns, read about [Pelvic Floor and Urinary Health at Berman Women's Wellness](/services/pelvic-urinary/).
 
 ### Your Step-by-Step Guide to the Perfect Position
 
@@ -215,6 +221,8 @@ To ensure your treatment is a success, it’s helpful to know what not to do. On
 
 I get it—a 28-minute session feels like the perfect time to catch up on emails or scroll through Instagram. But this is one time when multitasking can actually work against you. When you look down at your phone, your posture naturally suffers. You start to slouch, which tilts your pelvis and shifts your pelvic floor muscles out of the ideal treatment zone. Good posture is about more than just looking poised; it’s essential for properly aligning your pelvis, which is crucial for the effectiveness of your Emsella Incontinence Therapy. To get the most out of your investment, use this time to read a book (one you can hold up!), listen to a podcast, or simply relax. Putting your phone away is a small adjustment that makes a huge difference in your results.
 
+Research [published in PubMed](https://pubmed.ncbi.nlm.nih.gov/39640007/) has evaluated Emsella HIFEM treatment in women with stress and mixed urinary incontinence. The study used six 28-minute sessions, but its findings should not be interpreted as a guarantee that every patient will experience the same results. Read the clinical study on HIFEM treatment for urinary incontinence.
+
 ## Your Guide to a Successful Emsella Treatment
 
 You’ve made a great decision to strengthen your pelvic floor, and a little prep can make a huge difference in your results. Think of your Emsella Incontinence Therapy session as 30 minutes dedicated just to you. To ensure you get the best possible outcome from each appointment, here are a few simple tips to keep in mind.
@@ -230,12 +238,42 @@ Finally, always communicate with us. The sensation is unique—like intense ting
 
 ## Frequently Asked Questions
 
-**Is the Emsella treatment painful?** Not at all. The sensation is unique, but it definitely isn’t painful. You’ll feel a tingling in your pelvic floor area, along with strong muscle contractions. It’s a clear sign that the chair is working to strengthen your muscles. The intensity is completely adjustable, so we can make sure the setting is effective yet comfortable for you throughout the entire session.
+### Q: How should I sit on the Emsella chair for the best results?
 
-**How is this different from just doing Kegels at home?** While Kegels are great, Emsella takes pelvic floor strengthening to a completely different level. The chair uses technology to create supramaximal contractions, which are far more powerful and deeper than what you can achieve on your own. A single 28-minute session is equivalent to doing about 11,000 Kegels perfectly, ensuring your entire pelvic floor gets a comprehensive workout.
+Sit comfortably in the center of the Emsella chair with your pelvis properly positioned over the treatment area. Keep your back upright, relax your shoulders, and place both feet flat on the floor. Avoid slouching, leaning to one side, or crossing your legs. Your provider can help you find a comfortable position before starting the session.
 
-**How soon will I notice a difference, and how long do the results last?** Many women report feeling a change after just two or three sessions, but completing the full treatment plan of six sessions is what delivers the most significant and lasting improvement. Once you’ve completed the course, you can expect the results to last for up to a year. We can also create a simple maintenance plan to help you preserve that strength and confidence long-term.
+### Q: Should I sit upright or lean back on the Emsella chair?
 
-**Is there anything I need to do to prepare for my appointment?** Preparation is incredibly simple. The most important thing is to wear comfortable, lightweight clothing like leggings or yoga pants and avoid anything with metal zippers or buttons near your waist. You’ll also need to remove any metal accessories and your phone from your pockets before you sit down. Other than that, just come ready to sit back and relax for about 30 minutes.
+You should generally maintain an upright, comfortable posture rather than slouching or leaning excessively backward or forward. Keeping your pelvis centered and your back supported helps you maintain a stable position throughout the treatment. Follow your provider's positioning instructions if adjustments are needed.
 
-**Are there any side effects or downtime after a session?** One of the best things about Emsella is that there is absolutely no downtime. Your pelvic floor muscles get an intense workout, but you won’t feel any soreness. You can get up from the chair and immediately go back to your daily routine, whether that’s heading back to work, running errands, or even going to the gym.
+### Q: What should I wear to an Emsella appointment?
+
+Wear comfortable, lightweight clothing that allows you to sit comfortably during the session. Leggings, yoga pants, and other thin fabrics are examples mentioned in this guide. Remove metal accessories and avoid clothing with metal components around the treatment area. Your provider can explain any additional preparation requirements before your appointment.
+
+### Q: Can I use my phone during an Emsella session?
+
+You may prefer to avoid activities that encourage you to bend forward or slouch while using your phone. Looking down for an extended period can make it harder to maintain an upright posture. Instead, you can relax, listen to a podcast, or read a book while remaining comfortably positioned.
+
+### Q: Is the Emsella treatment painful?
+
+Emsella treatment is generally described as a sensation of muscle contractions, tapping, or tingling in the pelvic floor area. The intensity may feel unusual, but it should not cause significant pain. Tell your provider if you experience pain or discomfort so they can assess your position and adjust the treatment as appropriate.
+
+### Q: How many Emsella sessions do I need?
+
+The article describes a typical treatment course of six sessions, commonly scheduled twice a week over three weeks. However, the appropriate number and timing of sessions depend on your individual symptoms and treatment plan. Your provider can discuss whether this schedule is suitable for you.
+
+### Q: Can I return to normal activities after an Emsella session?
+
+The article describes Emsella as a non-invasive treatment that generally requires no downtime. Many patients can return to their usual daily activities after a session. Follow any specific instructions provided by your clinician.
+
+### Q: Does sitting incorrectly affect Emsella treatment?
+
+Maintaining the recommended position helps you remain properly aligned on the treatment chair. Slouching, leaning to one side, or sitting off-center may make it harder to maintain the intended treatment position. Ask your provider to check your posture and positioning before the session begins.
+
+## Conclusion
+
+Knowing how to sit on the Emsella chair can help you feel more comfortable and prepared for each treatment session. Focus on sitting in the center of the chair, keeping your pelvis aligned, maintaining an upright posture, and placing your feet comfortably on the floor. Wearing lightweight clothing and removing metal accessories before treatment can also help you prepare for your appointment.
+
+Remember that Emsella treatment is not simply about sitting in the chair. Your positioning, comfort, communication with your provider, and individual treatment plan all matter. Although research suggests that HIFEM technology may help improve urinary incontinence symptoms, results can vary, and further high-quality research is needed.
+
+If you are considering Emsella for bladder leakage or pelvic floor weakness, a professional evaluation can help determine whether it is appropriate for your needs. You can schedule a consultation with [Dr. Berman at Berman Women's Wellness](/) to discuss your symptoms and explore available pelvic floor and urinary health treatments.
