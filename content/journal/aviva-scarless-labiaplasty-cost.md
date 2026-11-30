@@ -20,17 +20,25 @@ If you’ve ever felt physical discomfort or self-consciousness from enlarged la
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Get surgical-like results without the surgery**: Aviva uses advanced radiofrequency energy to address both the appearance and physical discomfort of enlarged labia, all without the scars or long downtime of a traditional labiaplasty.
-- **Plan for a transparent, out-of-pocket cost**: As a cosmetic procedure, Aviva is not covered by insurance, with prices generally ranging from $2,000 to $5,000. Ask about personalized quotes and flexible payment plans to make the investment manageable.
-- **Make your consultation count**: To decide if Aviva is right for you, ask your provider specific questions about their experience, the results you can realistically expect for your body, and the total, all-inclusive cost.
+- Aviva Labiaplasty Cost: Aviva treatment generally costs between $2,000 and $5,000, with an average price of approximately $2,950. The final amount depends on the provider, location, and individual treatment plan.
+- Insurance Coverage: Aviva is generally considered a cosmetic procedure and is not covered by insurance. Traditional surgical labiaplasty may receive coverage consideration in limited circumstances when documented medical necessity is established.
+- Medical Necessity: Persistent physical discomfort, severe chafing, pain during daily activities, and recurrent infections associated with enlarged labia may warrant a medical evaluation.
+- Payment Options: Some practices offer flexible payment plans. Patients can also ask about HSA or FSA eligibility and available financing options.
+- Making an Informed Decision: Before choosing Aviva or surgical labiaplasty, discuss the procedure, expected results, potential risks, recovery, and complete treatment cost with a qualified healthcare provider.
 
-## What is Aviva Scarless Labiaplasty?
+## What Is Aviva Scarless Labiaplasty?
 
-Let’s talk about a treatment that’s getting a lot of attention for its modern approach to a common concern: Aviva Scarless Labiaplasty. In simple terms, Aviva is a non-surgical procedure designed to reduce the size and improve the appearance of the labia. If you’ve ever felt self-conscious or experienced physical discomfort from enlarged labia—whether during exercise, intimacy, or just wearing your favorite pair of jeans—this is a solution created with you in mind.
+Aviva Scarless Labiaplasty is a minimally invasive labial treatment that uses radiofrequency (RF) energy to tighten tissue and improve the appearance of the labia without the surgical cutting and stitches involved in traditional labiaplasty.
 
-Unlike traditional labiaplasty, which involves surgical cutting and stitches, Aviva uses advanced radiofrequency (RF) energy to achieve its results. This is why it’s often called a “scarless” labiaplasty; there are no incisions, which means no visible scarring. The entire procedure is minimally invasive and performed right in the office, making it a convenient and discreet option for women seeking to feel more comfortable and confident in their bodies. It’s a powerful choice for anyone looking for effective results without the downtime and risks associated with surgery.
+Unlike conventional labiaplasty, which removes excess tissue through surgery, Aviva uses a specialized probe to deliver controlled radiofrequency energy beneath the skin. The treatment is designed to encourage tissue contraction and collagen production, helping improve tissue firmness and appearance.
+
+Women who experience discomfort from enlarged labia during exercise, intimacy, or everyday activities may consider discussing this procedure with a qualified provider. However, whether Aviva is appropriate depends on individual anatomy, concerns, and treatment goals.
+
+Aviva is different from traditional surgical labiaplasty in its treatment method, recovery process, and associated risks. A consultation can help determine which approach is appropriate for an individual's needs.
+
+Women considering treatment can schedule a consultation with [Dr. Berman](/) to discuss their concerns and available options.
 
 ### The Science Behind the Scarless Technique
 
@@ -56,25 +64,33 @@ When you look at prices across the country, you’ll see a bit of a range. The a
 
 Here in our practice, we believe in a completely transparent and personalized approach. Your journey starts with a one-on-one consultation with Dr. Berman, where she will listen to your goals and determine the best course of action for you. During this visit, you’ll receive a detailed and precise quote tailored to your unique needs—no surprises. We understand that this is a significant investment in your well-being, which is why we are committed to making our services accessible. Our team can help you explore flexible payment plans that break down the cost into manageable monthly payments, allowing you to focus on what truly matters: your health and happiness.
 
-## What Factors Influence the Price of Aviva?
+## What Factors Influence the Price of Aviva Labiaplasty?
 
-When you’re considering a procedure like Aviva, one of the first questions is usually about the cost. The truth is, there isn’t a single, fixed price. The final number on your quote depends on a few key variables that reflect the personalized nature of the treatment. Understanding these factors will help you see the full picture and make an informed decision that feels right for you. From the surgeon’s background to your specific treatment plan, let’s break down what goes into the cost of Aviva.
+The cost of Aviva Labiaplasty depends on several factors, including the provider's experience, geographic location, individual treatment requirements, and whether additional sessions or services are needed. Because treatment plans are personalized, there is no single fixed price for every patient.
 
-### Your Doctor’s Experience and Skill
+The following factors can influence the final treatment quote.
 
-The experience and skill of your provider are probably the biggest factors in the cost of your treatment. A highly respected specialist with years of experience in women’s sexual health and cosmetic procedures will naturally have a different price point than a general practitioner. You’re not just paying for the procedure itself; you’re investing in their artistry, deep understanding of female anatomy, and commitment to safety and beautiful, natural-looking results. When you choose an expert like Dr. Jennifer Berman, you’re paying for peace of mind and the highest standard of care.
+**Your Doctor's Experience and Skill**
 
-### How Your Location Impacts the Price
+A provider's experience in women's sexual health and cosmetic procedures can influence the price of Aviva treatment. Patients should consider the provider's training, experience, understanding of female anatomy, and approach to achieving appropriate treatment outcomes when comparing costs.
 
-Just like the cost of living varies from city to city, so does the price of medical and cosmetic procedures. A treatment in a major metropolitan area like Beverly Hills will likely have a different cost than one in a smaller town. This difference reflects higher operational costs, such as rent and staff salaries, as well as the demand for specialized services in that region. While the national average for a single Aviva treatment can range from $2,000 to $5,000, your specific location plays a significant role in where your quote will fall within that spectrum.
+**How Your Location Impacts the Price**
 
-### The Number of Treatments You’ll Need
+Geographic location can affect treatment pricing. For example, a procedure performed in a major metropolitan area such as Beverly Hills may cost more than one performed in a smaller town. Differences in operating expenses, staff costs, and demand for specialized services can contribute to these price variations.
 
-For most women, Aviva is a one-and-done procedure that delivers long-lasting, often permanent, results. However, everyone’s body is unique. In some cases, a follow-up session might be recommended to achieve your desired outcome. Additionally, major life events like future pregnancies or significant hormonal shifts could potentially alter the tissue over time, making a touch-up treatment an option you might consider down the road. During your consultation, your provider will discuss your personal goals and anatomy to create a realistic treatment plan and clarify if more than one session might be necessary for you.
+**The Number of Treatments You Need**
 
-### Understanding Potential Additional Fees
+Many women may achieve their desired results with one Aviva treatment. However, individual treatment requirements can differ. Some patients may need a follow-up session depending on their anatomy and desired outcome. A consultation helps clarify whether additional treatment may be necessary.
 
-It’s important to have a clear understanding of the total investment. Because Aviva is considered a cosmetic procedure, it is not covered by insurance, so you should plan for the full out-of-pocket cost. When you receive a price quote, ask for a detailed breakdown. Does it include the initial consultation, anesthesia fees, and any follow-up appointments? Knowing exactly what’s covered helps you avoid surprises. Many clinics offer payment plans or financing options to make the procedure more accessible, which is always a great question to ask during your initial visit for any [vaginal rejuvenation](/services/vaginal-rejuvenation/) service.
+Patients exploring other women's wellness treatments can also review [Berman Women's Wellness services](/services/vaginal-rejuvenation/) to understand the available consultation and treatment options.
+
+**Understanding Potential Additional Fees**
+
+The quoted price may not include every expense associated with treatment. Before proceeding, ask whether the total includes the consultation, anesthesia, procedure, and follow-up appointments.
+
+Since Aviva is generally considered a cosmetic treatment, patients should plan for out-of-pocket expenses rather than assume insurance will cover the procedure. Understanding the complete price beforehand can help prevent unexpected costs.
+
+Many clinics offer payment plans or financing options to make the procedure more accessible, which is always a great question to ask during your initial visit for any [vaginal rejuvenation](/services/vaginal-rejuvenation/) service.
 
 ## Comparing Aviva to Traditional Surgical Labiaplasty
 
@@ -126,15 +142,39 @@ You don’t have to pay for the entire procedure upfront. Most clinics understan
 
 ### Does Insurance Cover Aviva Labiaplasty?
 
-This is one of the most common questions, and it’s best to be direct: insurance almost never covers Aviva. Because it’s classified as a cosmetic procedure—meaning it’s done to improve appearance rather than address a medical necessity—it’s considered an elective treatment. Insurance companies typically only cover procedures that are deemed medically essential. While it’s always a good idea to check with your specific provider, you should plan for the procedure to be an out-of-pocket expense. Knowing this ahead of time helps you set realistic expectations and focus on other payment solutions, like the financing options we just discussed.
+No, Aviva Labiaplasty is generally considered a cosmetic procedure and is typically not covered by health insurance. Patients should expect to pay out of pocket unless their individual insurance provider confirms otherwise under the specific terms of their plan.
+
+Aviva uses radiofrequency energy to address the appearance and tissue firmness of the labia without traditional surgical removal of tissue. Because it is generally offered as an elective cosmetic treatment, insurance coverage should not be assumed.
+
+Before scheduling treatment, contact your insurance provider and ask whether the specific procedure is covered under your policy. Request information about exclusions, documentation requirements, and any applicable out-of-pocket expenses.
+
+It is also important to distinguish between Aviva and traditional surgical labiaplasty. Although both procedures address concerns involving the labia, insurance coverage considerations may differ depending on the procedure and whether a documented medical necessity exists.
+
+According to the [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/), cosmetic surgery performed solely to improve appearance is generally excluded from Medicare coverage. This Medicare policy should not be treated as a universal rule for every private insurance plan.
 
 #### Understanding Insurance Coverage for Surgical Labiaplasty
 
 While Aviva is a non-surgical procedure, it’s helpful to understand how insurance views its surgical counterpart, the traditional labiaplasty, as the logic is similar. The straightforward answer is that insurance rarely covers a surgical labiaplasty. Most insurance companies classify the procedure as cosmetic, viewing it as a choice to change appearance rather than a medical requirement. This can feel frustrating, especially if you’re experiencing physical discomfort, but it’s the standard across the industry. Because of this classification, you should anticipate that any labiaplasty, whether surgical or a non-invasive alternative like Aviva, will be an out-of-pocket expense. This allows you to plan accordingly without expecting a contribution from your insurance provider for these specialized services.
 
-#### When is Surgery Considered Medically Necessary?
+### When Is Surgical Labiaplasty Considered Medically Necessary?
 
-In very rare instances, a surgical labiaplasty might be considered medically necessary, but the criteria are strict. For insurance to even consider coverage, you must have well-documented proof that enlarged labia are causing significant and persistent physical problems. This isn’t about minor irritation; it refers to chronic issues like severe chafing that leads to skin breakdown, ongoing pain during daily activities like exercise, or recurrent infections directly caused by the labial tissue. The discomfort must be substantial enough to interfere with your health and quality of life. A doctor would need to thoroughly document these symptoms as part of any claim for a pelvic pain treatment plan.
+Surgical labiaplasty may be considered for insurance coverage in limited circumstances when enlarged labia cause significant, persistent physical problems that are medically documented. However, coverage is not guaranteed, and the final decision depends on the insurance provider's medical necessity criteria and policy requirements.
+
+Cosmetic concerns alone generally do not establish medical necessity. Instead, the medical evaluation may consider whether enlarged labia are contributing to ongoing physical symptoms that interfere with daily activities and quality of life.
+
+Examples of concerns that may require medical evaluation include:
+
+- Severe and persistent chafing that causes skin breakdown.
+- Ongoing pain during everyday activities, including exercise.
+- Recurrent infections directly associated with the labial tissue.
+- Physical discomfort that significantly interferes with normal activities.
+
+A healthcare provider must evaluate the symptoms and document the medical findings. If surgical treatment is being considered, the documentation may help support a request for insurance review.
+
+However, even when symptoms are significant, insurance approval is not automatic. Each insurance company follows its own coverage requirements, and patients should confirm the specific criteria with their provider before scheduling surgery.
+
+According to the [Centers for Medicare & Medicaid Services](https://www.cms.gov/), reconstructive procedures intended to restore function may be considered differently from procedures performed solely to improve appearance. Individual coverage requirements still apply.
+
 
 #### The Approval Process for Medically Necessary Procedures
 
@@ -172,9 +212,17 @@ The biggest draw for many women is that Aviva delivers results without the need 
 
 One of the most significant benefits of Aviva is the minimal downtime. Most patients can go home the same day and are often able to return to work and their usual routines within 24 hours. You might experience some mild redness, tenderness, or swelling in the treatment area, but this typically subsides within a week. To ensure a smooth recovery, you’ll need to follow a few simple aftercare guidelines. It’s important to avoid sexual intercourse for at least two weeks and steer clear of hot tubs, baths, and swimming pools for about one week. This allows the area to heal properly and helps you get the best results from your vaginal rejuvenation treatment.
 
-### Is Aviva a Safe Procedure?
+### Is Aviva Labiaplasty Safe?
 
-Aviva is an FDA-approved treatment and is considered very safe, especially when performed by an experienced provider. The risks are low, and the most common side effects are the temporary pain, redness, and swelling we just discussed. Unlike surgery, it doesn’t carry the risks associated with general anesthesia or incisions. Choosing a qualified and skilled physician is the most important step you can take to ensure a safe procedure and beautiful results. An expert like Dr. Berman will conduct a thorough consultation to confirm you’re a good candidate and will tailor the treatment to your specific anatomy and goals, minimizing risks and maximizing your outcome.
+Aviva Labiaplasty is a minimally invasive procedure, but it should not be considered risk-free. Potential side effects described in this article include temporary pain, redness, swelling, bruising, and tenderness. Patients should discuss the procedure's safety, possible complications, and suitability with a qualified healthcare provider before making a decision.
+
+Aviva uses radiofrequency energy to heat targeted tissue beneath the skin. Although it does not involve the traditional surgical incisions and stitches used in surgical labiaplasty, the use of energy-based technology does not automatically mean that a treatment is risk-free.
+
+It is also important to understand the difference between FDA clearance for a medical device's general uses and FDA authorization for a specific cosmetic procedure. The FDA has warned against the use of energy-based devices for vaginal rejuvenation and vaginal cosmetic procedures because their safety and effectiveness for those uses have not been established.
+
+According to the [FDA's safety communication](https://www.fda.gov/MedicalDevices/), energy-based devices used for vaginal cosmetic procedures may be associated with complications such as burns, scarring, and persistent pain.
+
+Before considering Aviva, patients should discuss their individual anatomy, medical history, treatment expectations, alternatives, and potential risks with their healthcare provider. A consultation should provide an opportunity to understand whether the proposed treatment is appropriate for their particular concerns.
 
 ## Common Myths About Aviva: Busted
 
@@ -231,12 +279,38 @@ Let’s talk about what really matters: are women who get this procedure happy w
 
 ## Frequently Asked Questions
 
-**How painful is the Aviva procedure, really?** This is a completely fair question, and your comfort is the number one priority. Before the treatment even starts, the area is numbed with a strong topical cream and a local anesthetic. This ensures that you won’t feel pain during the procedure itself. Most women describe the sensation as a feeling of warmth or light pressure, but not pain. If you’re feeling anxious, we can also discuss options to help you relax and make the entire experience as comfortable as possible.
+How much does Aviva Labiaplasty cost?
 
-**How long will my results from Aviva last?** The results from Aviva are impressively long-lasting. Because the treatment works by remodeling your body’s own tissue and stimulating new collagen growth, the changes are very durable. For most women, a single treatment provides a lasting improvement for many years. While no procedure can stop the natural aging process entirely, the structural improvements you get from Aviva are considered a long-term solution.
+Aviva Labiaplasty generally costs between $2,000 and $5,000, with an average price of approximately $2,950. The final amount depends on the provider's experience, geographic location, and individual treatment requirements.
 
-**When will I see the final results after my treatment?** You’ll likely notice some immediate tightening right after the procedure, which is very encouraging. However, the best results develop over time. The radiofrequency energy stimulates your body to produce new collagen, and this process takes a few months. Most patients see their final, optimal results emerge about three to six months after their treatment as the skin becomes firmer and smoother.
+### Q: Does insurance cover Aviva Labiaplasty?
 
-**Is Aviva just for appearance, or are there other benefits?** While many women seek Aviva for its aesthetic improvements, the benefits often go much deeper. The procedure is incredibly effective at resolving physical discomfort caused by enlarged labia, such as chafing during exercise or irritation from certain clothing. By addressing these functional issues, Aviva can have a profound impact on your daily comfort and confidence, improving your overall quality of life.
+No, Aviva is generally considered an elective cosmetic procedure and is not covered by health insurance. Patients should confirm their individual policy details with their insurance provider before proceeding.
 
-**Am I a good candidate for Aviva?** You are likely a great candidate for Aviva if you experience physical or emotional discomfort due to the size, shape, or asymmetry of your labia. This includes feeling self-conscious or experiencing issues like twisting, pulling, or irritation during exercise, intimacy, or while wearing fitted clothing. The best way to know for sure is to schedule a private consultation where we can discuss your specific concerns and goals.
+### Q: Can traditional labiaplasty be covered by insurance?
+
+Yes, surgical labiaplasty may be considered for coverage in limited cases when significant medical necessity is documented. Persistent physical discomfort, severe chafing, and recurrent infections associated with enlarged labia may require medical evaluation. However, coverage depends on the insurer's specific requirements and approval.
+
+### Q: What is the average cost of surgical labiaplasty?
+
+Traditional surgical labiaplasty generally costs between $3,000 and $9,000 in the United States, although prices may be higher. The total expense can include the surgeon's fee, surgical facility, anesthesia, and other related costs.
+
+### Q: Can I finance Aviva Labiaplasty?
+
+Yes, some clinics offer financing options and flexible payment plans that allow patients to divide the treatment cost into monthly installments. Ask the practice about available financing partners, interest rates, and payment terms during your consultation.
+
+### Q: How long is the recovery after Aviva?
+
+Most women can return to work and light activities within one to three days after Aviva. Mild swelling, bruising, or tenderness may occur and generally improves over the following week or two. The provider's aftercare instructions should be followed throughout recovery.
+
+### Q: What should I ask before accepting an Aviva cost estimate?
+
+Ask for the complete treatment price, including the consultation, anesthesia, procedure, and follow-up appointments. You should also discuss your provider's experience, expected results, potential side effects, and available payment options before making a decision.
+
+## Conclusion
+
+Understanding how much labiaplasty costs with insurance starts with knowing the difference between Aviva and traditional surgical labiaplasty. Aviva generally costs between $2,000 and $5,000 and is usually an out-of-pocket cosmetic treatment. Traditional surgical labiaplasty may be considered for insurance coverage in limited situations when significant physical symptoms establish medical necessity, but approval is never guaranteed.
+
+Before choosing either procedure, consider the treatment cost, provider experience, recovery requirements, potential risks, and your individual goals. A detailed consultation can help clarify which approach may be appropriate and what the complete financial commitment will involve.
+
+If you are considering labiaplasty or have concerns about physical discomfort involving the labia, scheduling a consultation with [Dr. Jennifer R. Berman at Berman Women's Wellness](/) can be a starting point for discussing your concerns and available options.
