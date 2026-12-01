@@ -2317,16 +2317,6 @@ const legacyRedirects = [
     permanent: true,
   },
   {
-    source: "/media",
-    destination: "/blog/",
-    permanent: true,
-  },
-  {
-    source: "/media/",
-    destination: "/blog/",
-    permanent: true,
-  },
-  {
     source: "/menopause-biotype/",
     destination: "/biotype/",
     permanent: true,
