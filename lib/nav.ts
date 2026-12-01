@@ -52,6 +52,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: "Books", href: "/books/" },
   { label: "Biotype", href: "/biotype/" },
   { label: "Stories", href: "/stories/" },
+  { label: "Media", href: "/media/" },
   { label: "Blog", href: "/womens-health-blog/" },
   { label: "Contact", href: "/contact/" },
 ];
@@ -61,6 +62,7 @@ export const FOOTER_QUICK_LINKS: NavChild[] = [
   { label: "Biotype", href: "/biotype/" },
   { label: "Books", href: "/books/" },
   { label: "Stories", href: "/stories/" },
+  { label: "Media", href: "/media/" },
   { label: "Blog", href: "/womens-health-blog/" },
   { label: "Contact", href: "/contact/" },
 ];

@@ -22,7 +22,7 @@ type SiteNavProps = {
 };
 
 const ABOUT_ORDER = ["About", "Books", "Biotype"] as const;
-const PATIENT_ORDER = ["Stories", "Blog", "Contact"] as const;
+const PATIENT_ORDER = ["Stories", "Media", "Blog", "Contact"] as const;
 const SERVICE_LINK_ORDER: string[] = [
   "/services/aesthetic-regenerative/",
   "/services/sexual-health/",
