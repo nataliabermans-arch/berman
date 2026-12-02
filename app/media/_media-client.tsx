@@ -3,8 +3,11 @@
 import { GrainGradient, MeshGradient } from "@/components/ambient/shaders";
 import SiteFooter from "@/components/layout/SiteFooter";
 import SiteNav from "@/components/layout/SiteNav";
+import { useState } from "react";
 
 import styles from "./page.module.css";
+
+const INITIAL_CARD_COUNT = 4;
 
 const youtubeVideos = [
   {
@@ -27,6 +30,26 @@ const youtubeVideos = [
     description: "Meet Dr. Jennifer Berman and learn about the Beverly Hills practice.",
     href: "https://www.youtube.com/watch?v=berman-media-4",
   },
+  {
+    title: "Understanding Pelvic Wellness",
+    description: "A conversation about pelvic and urinary health at every stage of life.",
+    href: "https://www.youtube.com/watch?v=berman-media-5",
+  },
+  {
+    title: "A Physician's Perspective on Intimacy",
+    description: "Dr. Berman shares a thoughtful, medical perspective on sexual health.",
+    href: "https://www.youtube.com/watch?v=berman-media-6",
+  },
+  {
+    title: "Aesthetic & Regenerative Care",
+    description: "Learn about the practice's approach to regenerative wellness.",
+    href: "https://www.youtube.com/watch?v=berman-media-7",
+  },
+  {
+    title: "Questions About Women's Health",
+    description: "Answers to questions women often hesitate to ask.",
+    href: "https://www.youtube.com/watch?v=berman-media-8",
+  },
 ];
 
 const instagramPosts = [
@@ -34,9 +57,16 @@ const instagramPosts = [
   { title: "Women's wellness", caption: "A closer look at whole-person, physician-led women's care.", href: "https://www.instagram.com/p/berman-dummy-2/" },
   { title: "Pelvic health", caption: "Education about pelvic and urinary concerns, with compassionate support.", href: "https://www.instagram.com/p/berman-dummy-3/" },
   { title: "From the practice", caption: "Practice updates and wellness resources from Dr. Jennifer Berman.", href: "https://www.instagram.com/p/berman-dummy-4/" },
+  { title: "Menopause support", caption: "Personalized care and support through the menopause transition.", href: "https://www.instagram.com/p/berman-dummy-5/" },
+  { title: "Everyday wellbeing", caption: "Small steps and thoughtful guidance for feeling your best.", href: "https://www.instagram.com/p/berman-dummy-6/" },
+  { title: "A closer look at care", caption: "What physician-led, compassionate women's care can look like.", href: "https://www.instagram.com/p/berman-dummy-7/" },
+  { title: "Your questions answered", caption: "A welcoming space for conversations about women's health.", href: "https://www.instagram.com/p/berman-dummy-8/" },
 ];
 
 export default function MediaClient() {
+  const [visibleVideos, setVisibleVideos] = useState(INITIAL_CARD_COUNT);
+  const [visiblePosts, setVisiblePosts] = useState(INITIAL_CARD_COUNT);
+
   return (
     <section className="wf" data-id="E">
       <MeshGradient
@@ -94,8 +124,8 @@ export default function MediaClient() {
             </div>
             <a className={styles.viewAll} href="https://www.youtube.com/" target="_blank" rel="noreferrer">View YouTube</a>
           </div>
-          <div className={styles.videoGrid}>
-            {youtubeVideos.map((video, index) => (
+          <div className={styles.videoGrid} id="youtube-videos">
+            {youtubeVideos.slice(0, visibleVideos).map((video, index) => (
               <a className={styles.videoCard} href={video.href} target="_blank" rel="noreferrer" key={video.title}>
                 <div className={styles.videoPreview}>
                   <span className={styles.videoNumber}>0{index + 1}</span>
@@ -109,6 +139,21 @@ export default function MediaClient() {
               </a>
             ))}
           </div>
+          {visibleVideos < youtubeVideos.length ? (
+            <button
+              className={styles.loadMore}
+              type="button"
+              aria-controls="youtube-videos"
+              onClick={() =>
+                setVisibleVideos((count) =>
+                  Math.min(count + INITIAL_CARD_COUNT, youtubeVideos.length),
+                )
+              }
+            >
+              View more videos
+              <span aria-hidden="true">↓</span>
+            </button>
+          ) : null}
         </section>
 
         <section className={styles.section} aria-labelledby="instagram-heading">
@@ -119,8 +164,8 @@ export default function MediaClient() {
             </div>
             <a className={styles.viewAll} href="https://www.instagram.com/jenbermanmd/" target="_blank" rel="noreferrer">Follow @jenbermanmd</a>
           </div>
-          <div className={styles.instagramGrid}>
-            {instagramPosts.map((post, index) => (
+          <div className={styles.instagramGrid} id="instagram-posts">
+            {instagramPosts.slice(0, visiblePosts).map((post, index) => (
               <a className={styles.instagramCard} href={post.href} target="_blank" rel="noreferrer" key={post.title}>
                 <div className={styles.instagramPreview}>
                   <div className={styles.instagramMeta}>
@@ -141,6 +186,21 @@ export default function MediaClient() {
               </a>
             ))}
           </div>
+          {visiblePosts < instagramPosts.length ? (
+            <button
+              className={styles.loadMore}
+              type="button"
+              aria-controls="instagram-posts"
+              onClick={() =>
+                setVisiblePosts((count) =>
+                  Math.min(count + INITIAL_CARD_COUNT, instagramPosts.length),
+                )
+              }
+            >
+              View more posts
+              <span aria-hidden="true">↓</span>
+            </button>
+          ) : null}
         </section>
       </div>
 
