@@ -323,7 +323,7 @@ function RelatedCard({
             borderTop: "1px solid rgba(217,155,161,0.3)",
           }}
         >
-          {article.readTime} min · {formatDate(article.publishedAt)}
+          {article.readTime} min · {formatDate(article.updatedAt || article.publishedAt)}
         </span>
       </div>
     </motion.article>
@@ -1537,8 +1537,8 @@ export default function ArticleClient({
 
             <motion.div {...fadeUp(0.28, 16)} className="article-hero-meta">
               <ArticleByline
-                publishedAt={article.publishedAt}
-                dateLabel={formatDate(article.publishedAt)}
+                dateTime={article.updatedAt || article.publishedAt}
+                dateLabel={formatDate(article.updatedAt || article.publishedAt)}
                 readTime={article.readTime}
               />
             </motion.div>

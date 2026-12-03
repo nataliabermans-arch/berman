@@ -200,7 +200,7 @@ function ArticleCard({
           }}
         >
           <span style={{ ...monoLabel, color: "#8a3a44", fontSize: 10 }}>
-            {article.readTime} min · {formatDate(article.publishedAt)}
+            {article.readTime} min · {formatDate(article.updatedAt || article.publishedAt)}
           </span>
           <span
             style={{
@@ -320,7 +320,7 @@ function FeatureCard({ article }: { article: CardArticle }) {
           }}
         >
           <span style={{ ...monoLabel, color: "#8a3a44" }}>
-            {article.readTime} min read · {formatDate(article.publishedAt)}
+            {article.readTime} min read · {formatDate(article.updatedAt || article.publishedAt)}
           </span>
           <span
             style={{
@@ -432,7 +432,7 @@ function MiniFeatureCard({
             marginTop: 6,
           }}
         >
-          {article.readTime} min · {formatDate(article.publishedAt)}
+          {article.readTime} min · {formatDate(article.updatedAt || article.publishedAt)}
         </span>
       </div>
     </motion.article>

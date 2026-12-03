@@ -12,6 +12,7 @@ export type JournalArticleSummary = Pick<
   | "excerpt"
   | "category"
   | "publishedAt"
+  | "updatedAt"
   | "readTime"
   | "featuredImage"
 >;

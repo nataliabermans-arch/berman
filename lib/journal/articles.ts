@@ -106,6 +106,7 @@ export function getAllArticleSummaries(): JournalArticleSummary[] {
     excerpt: a.excerpt,
     category: a.category,
     publishedAt: a.publishedAt,
+    updatedAt: a.updatedAt,
     readTime: a.readTime,
     featuredImage: a.featuredImage,
   }));

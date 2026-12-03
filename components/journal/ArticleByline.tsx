@@ -57,11 +57,11 @@ function PersonIcon() {
  * The author button opens a short About popup linking to the full bio.
  */
 export default function ArticleByline({
-  publishedAt,
+  dateTime,
   dateLabel,
   readTime,
 }: {
-  publishedAt: string;
+  dateTime: string;
   dateLabel: string;
   readTime: number;
 }) {
@@ -100,7 +100,7 @@ export default function ArticleByline({
       >
         <span style={pill}>
           <CalendarIcon />
-          <time dateTime={publishedAt}>{dateLabel}</time>
+          <time dateTime={dateTime}>{dateLabel}</time>
         </span>
         <span style={pill}>
           <ClockIcon />
