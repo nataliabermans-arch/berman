@@ -7,7 +7,7 @@ excerpt: >-
   for, and what to expect from this non-hormonal treatment option.
 category: Sexual Health
 publishedAt: "2026-02-16T23:20:28Z"
-updatedAt: "2026-02-16T23:20:28Z"
+updatedAt: "2026-12-04T23:20:28Z"
 readTime: 17
 wordCount: 4001
 featuredImage: >-
@@ -20,23 +20,35 @@ Let’s clear up some of the confusion surrounding treatments for low libido. It
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Targets Desire at Its Neurological Source**: PT-141 is a non-hormonal peptide that works directly with your brain’s chemistry to increase sexual arousal, making it different from treatments that focus on hormones or blood flow.
-- **Designed for a Specific Type of Low Libido**: This therapy is specifically for premenopausal women diagnosed with Hypoactive Sexual Desire Disorder (HSDD), where the lack of desire is a source of personal distress and not caused by other medical or relationship issues.
-- **A Collaborative and Medically Supervised Journey**: Your treatment plan, from the initial dose to ongoing adjustments, must be managed by a healthcare professional to ensure safety and effectiveness. Open communication with your doctor is the key to achieving your personal health goals.
+- **PT-141**, also known by its generic name **bremelanotide**, is a synthetic peptide and melanocortin receptor agonist. It is not a hormone replacement treatment.
+- The FDA-approved product, **Vyleesi (bremelanotide)**, is indicated for certain premenopausal women with acquired, generalized hypoactive sexual desire disorder (HSDD) that causes significant personal distress.
+- Bremelanotide acts on melanocortin receptors, including receptors in the central nervous system. However, the exact mechanism by which it improves HSDD is not fully understood.
+- Vyleesi is administered as a subcutaneous injection. It can cause nausea, flushing, headache, and temporary increases in blood pressure.
+- It is not suitable for everyone. Women with uncontrolled high blood pressure or known cardiovascular disease should not use it.
+- A healthcare professional should assess the causes of low sexual desire and determine whether an approved treatment is appropriate.
 
-## What is PT-141 and How Does It Work?
+## What Is PT-141 and How Does It Work?
 
-If you’re exploring treatments for low libido, you’ve likely come across a lot of information, and it can be hard to sort through. One option you may have heard of is PT-141, a unique and effective treatment that works very differently from traditional therapies. Instead of focusing on hormones, PT-141 targets the source of desire directly in your brain, helping to re-establish that crucial connection between your mind and body.
+PT-141, also known by its generic name **bremelanotide**, is a synthetic peptide that acts on melanocortin receptors. Unlike estrogen or testosterone therapy, it does not work by replacing or supplementing sex hormones. The FDA-approved bremelanotide product, Vyleesi, is used to treat a specific form of low sexual desire disorder in certain premenopausal women.
 
-Also known by its clinical name, bremelanotide, PT-141 is a synthetic peptide specifically designed to address hypoactive sexual desire disorder (HSDD). Think of it as a key that fits a specific lock in your central nervous system—one that’s responsible for sexual arousal. By activating these pathways, it can help restore desire naturally and spontaneously. This approach is a significant shift from other treatments, offering a solution that focuses on the neurological roots of sexual response rather than just the hormonal or physical ones. It’s about working with your body’s own systems to bring back a feeling that may have faded. Understanding how it works is the first step in deciding if it’s the right path for your personal health goals.
+Bremelanotide is not intended for every woman experiencing low libido. Its approved use is limited to women with **acquired, generalized hypoactive sexual desire disorder (HSDD)** when low sexual desire causes significant personal distress and is not primarily explained by another medical or psychiatric condition, relationship difficulties, or medication effects.
 
 ### The Science of Bremelanotide
 
-So, what’s happening on a biological level? Bremelanotide is a melanocortin receptor agonist. In simpler terms, it’s a compound that activates specific receptors in your brain that play a crucial role in sexual function. When PT-141 therapy is administered, it travels to the brain and stimulates the melanocortin system, which helps generate feelings of sexual arousal and desire.
+Bremelanotide is classified as a **melanocortin receptor agonist**. This means it activates melanocortin receptors, including MC1R and MC4R. Some neurons that express these receptors are found in the central nervous system, which is involved in several processes, including sexual response.
 
-This process is entirely neurological. It doesn’t introduce new hormones into your body or alter your existing levels. Instead, it works with your brain’s existing chemistry to enhance its natural response. This direct action on the central nervous system is what makes bremelanotide an effective treatment for women experiencing a frustrating disconnect between their mind and their libido.
+However, an important scientific distinction is that the exact mechanism by which bremelanotide improves HSDD in women is still unknown. Therefore, it is more accurate to say that the medication acts on melanocortin receptors involved in central nervous system signaling than to claim that it directly switches on sexual desire or restores a specific brain pathway.
+
+According to the [FDA prescribing information for Vyleesi](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210557s005lbl.pdf), bremelanotide is a melanocortin receptor agonist approved for a defined HSDD population, not a general treatment for sexual performance or all forms of low libido.
+
+### Is PT-141 a Hormone?
+
+No. Bremelanotide is a synthetic peptide, not estrogen or testosterone. It does not function as hormone replacement therapy. This distinction may matter when a clinician is evaluating whether low sexual desire is associated with menopause-related symptoms, another health condition, medication use, or HSDD.
+
+If you want to understand how hormone-related care differs from non-hormonal sexual health treatment, you can read about [Menopause and Hormone Therapy](/services/menopause-hormones/). A clinician can help determine which concerns require hormonal evaluation and which may need a different approach.
+
 
 ### PT-141 vs. Hormone Therapy: What’s the Difference?
 
@@ -44,69 +56,115 @@ It’s easy to group all sexual health treatments together, but PT-141 stands in
 
 PT-141 bypasses the endocrine system entirely. It works directly on your brain to increase sexual desire, making it an excellent alternative for women who are not candidates for hormone therapy or prefer a non-hormonal approach. By targeting the central nervous system, it addresses the core issue of low desire without altering your body’s delicate hormonal balance.
 
-### Who is an Ideal Candidate for PT-141?
+### Who Is an Ideal Candidate for PT-141?
 
-The best candidate for PT-141 is typically a premenopausal woman diagnosed with Hypoactive Sexual Desire Disorder (HSDD). This clinical term describes a situation where you have a consistently low or absent desire for sexual activity, and it genuinely bothers you. It’s more than just a temporary dip in interest; it’s a persistent issue that affects your quality of life. If your low libido isn’t caused by a medical or psychiatric condition, relationship problems, or medication side effects, PT-141 might be an effective option. It’s specifically for reigniting that internal spark when the cause is linked to brain chemistry, not external circumstances.
+The FDA-approved bremelanotide injection, Vyleesi, is intended for **premenopausal women with acquired, generalized HSDD**. This diagnosis involves a persistent decrease or absence of sexual desire that causes significant personal distress or interpersonal difficulty.
+
+The condition must not be primarily caused by another medical or psychiatric condition, relationship problems, or the effects of medication or other substances. Acquired HSDD means the person previously did not experience the same difficulty with sexual desire. Generalized HSDD means the low desire occurs across situations, types of stimulation, or partners.
+
+Having a low sex drive does not automatically mean you have HSDD or qualify for bremelanotide treatment. Sexual desire can be affected by stress, depression, relationship concerns, pain during sex, certain medications, hormonal changes, and other health factors. A clinical assessment is important before considering medication.
 
 ### Understanding Its Specific Use for Women
 
-For women, the most compelling aspect of PT-141 is its unique mechanism. It’s not a hormone. Instead, this synthetic peptide works on the central nervous system by activating melanocortin receptors in the brain, which play a key role in sexual arousal. This means PT-141 therapy can help increase sexual desire without altering your hormone levels. This is a significant advantage for women who can’t or prefer not to use hormonal treatments. By targeting the brain’s pathways for desire, it addresses the root cause of HSDD for many women, offering a solution that works in harmony with your body’s natural systems to restore arousal and satisfaction.
+Vyleesi is not approved for postmenopausal women, men, or people seeking to improve sexual performance. It is also not a general treatment for temporary changes in libido.
+
+The FDA indication is specifically for premenopausal women with acquired, generalized HSDD. This does not mean every woman with that diagnosis will benefit or that the medication is appropriate for every health profile.
+
+According to the [FDA-approved Vyleesi prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210557s005lbl.pdf), clinicians should assess whether the symptoms meet the approved indication and review relevant medical conditions before treatment.
+
+If low desire is affecting your well-being, a consultation through the [Sexual Health & Intimacy program](/services/sexual-health/) can be a starting point for discussing symptoms and possible causes. The appropriate treatment depends on the clinical assessment, not simply on the presence of low libido.
 
 ## How to Use PT-141: Administration and Dosage
 
-If you and your doctor decide that PT-141 is a good fit for you, the next step is understanding how to use it correctly and safely. Getting the administration, timing, and storage right is key to making your experience as smooth and effective as possible. Think of this as your personal guide to confidently managing your treatment. We’ll walk through exactly what to expect, from the injection itself to finding the perfect dose for your body and lifestyle.
+The FDA-approved bremelanotide product, Vyleesi, is supplied as a single-dose prefilled autoinjector for subcutaneous injection. It is administered under the skin of the abdomen or thigh. Patients should use it only as prescribed and follow the product's official instructions for use.
+
+It is important to distinguish FDA-approved Vyleesi from other products marketed online as PT-141. The approved dosing and storage instructions below apply to Vyleesi, not automatically to compounded or unapproved peptide products.
 
 ### The Injection Process: What to Expect
 
-First things first: PT-141 is given as a subcutaneous injection, which means it goes just under the skin, usually in the abdomen or thigh. While the word “injection” can sound a little intimidating, the process is quick and uses a very fine needle. It’s essential that a trained healthcare professional administers the injection, or that you receive thorough training to do it yourself at home. We will ensure you feel completely comfortable and confident before you begin. Each injection pen is designed for a single use, so you’ll always be working with a fresh, sterile dose.
+Vyleesi is administered by subcutaneous injection using a prefilled, single-dose autoinjector. The injection is given in the abdomen or thigh. Patients should read the official instructions and receive guidance from their healthcare professional or pharmacist before using the device at home.
+
+Do not use an injection if the solution appears cloudy, discolored, or contains visible particles. The autoinjector is designed for one use only and should not be reused.
 
 ### Finding Your Correct Dose and Timing
 
-The goal of PT-141 therapy is to align with your life, not control it. The recommended starting dose is typically 1.75 milligrams, taken at least 45 minutes before you anticipate sexual activity. This gives the treatment time to work with your brain’s natural chemistry. It’s crucial to follow safety guidelines: never use more than one dose in a 24-hour period and limit your use to eight doses per month. Working with your doctor is the best way to fine-tune the timing and dosage that helps you achieve your personal health goals.
+The FDA-approved Vyleesi dose is **1.75 mg**, administered as needed at least 45 minutes before anticipated sexual activity. It should not be used more than once within 24 hours, and more than eight doses per month is not recommended.
+
+These are the labeled instructions for Vyleesi, not a personalized dosing recommendation. Do not increase the dose, change the timing, or use a different PT-141 product without medical guidance. The FDA label also advises discontinuing treatment after eight weeks if there is no improvement in HSDD symptoms.
 
 ### How to Store Your PT-141 Safely
 
-Proper storage is simple but important for keeping your medication effective. You’ll want to store your PT-141 at room temperature, keeping it away from direct light, heat, and moisture—so the bathroom medicine cabinet isn’t the best spot. Make sure it’s never frozen. As with any medication, keep it safely out of the reach of children. When you’re finished with an injection, dispose of the used needle in a hard, closed container designed for sharps to ensure safety for you and your family.
+The FDA label instructs users to store Vyleesi at or below 25°C (77°F), protect it from light, and not freeze it. Keep the medication out of children's reach and follow the product instructions for disposal of the used autoinjector.
+
+Storage directions can differ between products. Do not assume that an online PT-141 powder, compounded preparation, or other formulation has the same storage requirements as the FDA-approved Vyleesi autoinjector.
+
+For the complete directions, see the [FDA prescribing information for Vyleesi](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210557s005lbl.pdf).
+
 
 ## Understanding the Potential Side Effects
 
-Like any effective medical treatment, PT-141 comes with potential side effects. The good news is that for most women, they are mild and manageable. Being informed about what you might experience is the first step toward a comfortable and successful treatment journey. It’s all about knowing what’s normal and when to reach out for guidance.
+Bremelanotide (Vyleesi) can cause side effects, and some may require medical attention. The most frequently reported reactions include nausea, flushing, injection-site reactions, headache, and vomiting. It can also temporarily increase blood pressure and lower heart rate.
 
-At our practice, we prioritize your safety and comfort, ensuring you have a direct line of communication with our team. We’ll walk you through everything you need to know before your first dose, but here’s a general overview of what to expect so you can feel prepared and confident.
+Before treatment, a healthcare professional should review your medical history, current medications, and cardiovascular risk. Understanding these precautions can help you make an informed decision about whether the medication is appropriate.
 
-### Common (and Manageable) Side Effects
+### Common Side Effects
 
-Most side effects associated with PT-141 are temporary and tend to resolve on their own. The most frequently reported ones include nausea, flushing (a feeling of warmth or redness in the face and neck), and mild headaches. You might also notice some temporary reactions at the injection site, like redness, swelling, or itching.
+The most common adverse reactions reported in clinical trials included:
 
-These reactions are typically your body’s initial response to the peptide and often lessen with subsequent doses as your system adjusts. We can also discuss strategies to minimize these effects, such as adjusting the timing of your dose or having a small snack beforehand to help with nausea. The goal is to make your PT-141 therapy experience as smooth as possible.
+- **Nausea:** The most frequently reported side effect. It occurred in approximately 40% of patients receiving Vyleesi in the pivotal trials.
+- **Flushing:** A temporary feeling of warmth or redness, reported in approximately 20% of patients.
+- **Injection-site reactions:** These can include pain, redness, bruising, itching, or swelling.
+- **Headache:** Reported more often in patients receiving Vyleesi than in those receiving placebo.
+- **Vomiting:** This was also reported in clinical trials.
+
+Nausea can be significant for some patients and may lead them to stop treatment. Contact your healthcare professional if nausea is persistent or severe rather than trying to manage it by changing the dose yourself.
 
 ### When to Call Your Doctor
 
-Open communication with your healthcare provider is essential. You should always feel comfortable reaching out with any questions or concerns. We recommend getting in touch if any side effect feels particularly severe or doesn’t subside after a few hours. It’s also important to let us know if your condition doesn’t improve after about eight weeks of treatment.
+Contact your healthcare professional if you experience severe or persistent nausea, repeated vomiting, concerning skin changes, or other symptoms that worry you. Seek urgent medical attention for symptoms that could indicate a serious cardiovascular problem.
 
-Your feedback helps us tailor the treatment to your specific needs, ensuring you get the best possible results. Think of us as your partners in this process. Our comprehensive sexual health services are designed around your well-being, and that includes ongoing support and adjustments to your care plan whenever necessary.
+Vyleesi can temporarily raise blood pressure and reduce heart rate after each dose. These changes usually resolve within 12 hours, but cardiovascular risk should be assessed before treatment and periodically during use. The medication is not recommended for people at high risk of cardiovascular disease.
+
+The FDA label also reports **focal hyperpigmentation**, or darkening of the skin, which can affect the face, gums, and breasts. It may not completely resolve after stopping treatment. People with darker skin and those using the medication more frequently may have a greater risk.
 
 ### Safety First: Who Should Avoid PT-141?
 
-PT-141 is a powerful treatment, but it isn’t the right fit for everyone. Your safety is our top priority, so a thorough medical evaluation is always the first step. You should not use PT-141 if you have uncontrolled high blood pressure or a history of heart or blood vessel disease.
+Vyleesi is contraindicated in people with uncontrolled hypertension or known cardiovascular disease. It is not indicated for postmenopausal women, men, or use to improve sexual performance.
 
-It’s also important to understand that this therapy is specifically designed for premenopausal women experiencing Hypoactive Sexual Desire Disorder (HSDD). It is not intended for postmenopausal women or for treating low libido that stems from relationship problems, other medical conditions, or psychiatric issues. A proper diagnosis ensures we’re targeting the root cause of your concerns effectively and safely.
+Pregnancy is another important consideration. The FDA advises effective contraception for women who could become pregnant while using Vyleesi and discontinuation if pregnancy is suspected. Patients should also discuss breastfeeding, other health conditions, and all current medications with their healthcare professional.
+
+Bremelanotide can slow gastric emptying and may affect the absorption of some oral medications. It can also significantly reduce exposure to oral naltrexone, so the FDA label advises avoiding the combination with oral naltrexone products used for alcohol or opioid addiction.
+
+For a complete list of warnings and precautions, read the [FDA's Vyleesi prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210557s005lbl.pdf). For help discussing your symptoms and treatment options, you can [contact Berman Sexual Health](/contact/).
 
 ## PT-141 vs. Other Libido Treatments
 
-When you’re exploring options for low libido, it’s easy to feel overwhelmed by the different approaches. What makes PT-141 stand out is its unique mechanism. Unlike many treatments that focus solely on hormonal balance or physical stimulation, PT-141 works directly with your brain’s chemistry to rekindle desire from its source. This distinction is crucial because it addresses the psychological and neurological aspects of arousal, which are often the missing pieces in solving the low libido puzzle. Understanding how it differs from other therapies can help you and your doctor decide if it’s the right fit for your personalized wellness plan.
+Treatments for low sexual desire work in different ways, and the most appropriate option depends on why a person is experiencing symptoms. Bremelanotide is a non-hormonal prescription medication that acts on melanocortin receptors. Hormone therapy, psychological or relationship-based care, and treatments for pain or other physical concerns address different possible contributors to sexual difficulties.
+
+PT-141 should not be considered a universal solution or automatically combined with other sexual health treatments. A clinician should first identify the likely causes of the symptoms and review the benefits, limitations, and risks of each option.
 
 ### Comparing PT-141 to Traditional Therapies
 
-Many common libido treatments, like Viagra or Cialis, work by increasing blood flow to the genitals. While helpful for physical arousal, they don’t directly impact the feeling of _desire_. PT-141 is different. It’s not a hormone therapy and it doesn’t just target blood flow; it works on a neurological level to activate the pathways in your brain responsible for sexual desire. This makes it a powerful option for women whose low libido stems from a lack of interest rather than a purely physical issue. Think of it as addressing the “want to” instead of just the “can.” This approach offers a new path for women who haven’t found success with other methods.
+Bremelanotide and medications commonly used for erectile dysfunction are not interchangeable. Drugs such as sildenafil (Viagra) primarily affect blood-flow pathways and are not FDA-approved treatments for HSDD in women. Vyleesi is approved for a specific HSDD population and acts as a melanocortin receptor agonist.
 
-### Why Targeting the Brain’s Desire Pathways Matters
+Hormone therapy is different again. It may be considered when a woman has a diagnosed hormone-related condition or symptoms for which a particular hormone treatment is appropriate. However, hormone therapy and bremelanotide have different indications and should not be presented as equivalent treatments.
 
-For many women, sexual response begins in the brain. Stress, fatigue, and relationship dynamics can all dampen desire long before physical factors come into play. PT-141 works by stimulating the melanocortin system, a key player in your brain that influences everything from metabolism to sexual arousal. By targeting these specific neural pathways, the treatment helps re-establish the connection between your mind and body. This brain-first approach is what makes it so effective for Hypoactive Sexual Desire Disorder (HSDD), a condition characterized by a persistent lack of sexual thoughts and interest. It acknowledges that true arousal is a complex interplay of both mental and physical cues.
+You can learn more about the clinic's [Menopause and Hormone Therapy services](https://bermansexualhealth.com/services/menopause-hormones/) to understand how hormone-related care differs from non-hormonal treatment options.
+
+### Why Targeting the Brain's Desire Pathways Matters
+
+Sexual desire is influenced by a combination of biological, psychological, interpersonal, and social factors. Bremelanotide activates melanocortin receptors, including receptors found in the central nervous system. However, the exact mechanism through which it improves HSDD remains unknown.
+
+This is why it is important not to describe PT-141 as a guaranteed way to switch on desire, correct brain chemistry, or resolve every cause of low libido. Its FDA-approved use is based on clinical studies in a defined group of premenopausal women with acquired, generalized HSDD.
 
 ### Combining PT-141 with Other Treatments
 
-One of the great things about PT-141 is that it doesn’t have to be a standalone solution. It can be safely integrated into a broader treatment plan to address multiple aspects of your sexual health. For instance, you might use PT-141 to enhance desire while also using a treatment like the O-Shot to improve physical sensitivity and orgasm. If hormonal imbalances are also a concern, it can complement Bioidentical Hormone Replacement Therapy. This versatility allows for a truly customized approach, ensuring all your unique needs are met. The FDA has approved PT-141 for premenopausal women with HSDD, solidifying its place as a legitimate and effective medical treatment.
+Whether bremelanotide can be used alongside another treatment depends on the specific medications, procedures, and health conditions involved. It should not be described as automatically safe to combine with hormone therapy, the O-Shot, or other interventions.
+
+Before combining treatments, discuss all prescription medications, supplements, and planned procedures with your healthcare professional. This is particularly important because bremelanotide can affect blood pressure and the absorption of some oral medications.
+
+For an individualized discussion of low desire and possible treatment approaches, you can explore the [Sexual Health & Intimacy program](/services/sexual-health/) or [schedule a consultation](/contact/).
+
 
 ## Your PT-141 Treatment Journey: What to Expect
 
@@ -161,12 +219,40 @@ Your initial consultation is the perfect time to get all your questions answered
 
 ## Frequently Asked Questions
 
-**Is PT-141 basically a “female Viagra?”** That’s a common question, but they actually work in completely different ways. Treatments like Viagra are designed to increase blood flow to address the physical mechanics of arousal. PT-141, on the other hand, works directly with your brain’s chemistry. It targets the specific neural pathways that create feelings of sexual desire, addressing the “want to” rather than just the physical ability.
+### Is PT-141 basically a “female Viagra”?
 
-**How will I know if this treatment is working for me?** Success with PT-141 is less like flipping a switch and more like a gradual return to feeling like yourself. You might notice a natural increase in sexual thoughts or a renewed interest in intimacy. The goal is an authentic restoration of desire, not an overwhelming or artificial feeling. We’ll work together during follow-up appointments to track your progress and discuss how you’re feeling.
+No. PT-141 (bremelanotide) and Viagra work differently. Viagra primarily affects blood-flow pathways, while bremelanotide is a melanocortin receptor agonist approved for certain premenopausal women with acquired, generalized HSDD. Vyleesi is not intended to improve sexual performance.
 
-**I’m nervous about giving myself an injection. Is it difficult?** It’s completely understandable to feel hesitant about injections. The process uses a very fine needle, similar to those used for insulin, and it’s a quick injection just under the skin. We will provide thorough training and support to ensure you feel completely comfortable and confident with the process before you ever have to do it on your own.
+### How will I know if this treatment is working for me?
 
-**Since PT-141 isn’t a hormone therapy, can I use it alongside other treatments?** Yes, and this is one of its key advantages. Because PT-141 works on the central nervous system, it can be safely integrated into a more comprehensive wellness plan. For example, it can complement hormone replacement therapy that addresses other symptoms or be used with treatments like the O-Shot that enhance physical sensation. This allows us to create a truly personalized approach to your sexual health.
+You and your healthcare professional should evaluate whether your low-desire symptoms and related distress improve during treatment. Individual responses vary, and improvement is not guaranteed. The FDA prescribing information advises discontinuing Vyleesi after eight weeks if symptoms have not improved.
 
-**What’s the difference between having low libido and having HSDD?** Think of low libido as a symptom that can be caused by many things, like stress, fatigue, or relationship issues. Hypoactive Sexual Desire Disorder (HSDD) is a specific medical diagnosis for when that low desire is persistent, causes you personal distress, and isn’t explained by another medical condition or life situation. A consultation is the best way to understand the root cause of your concerns and determine the right path forward.
+### I’m nervous about giving myself an injection. Is it difficult?
+
+Vyleesi is supplied in a single-dose prefilled autoinjector for subcutaneous injection into the abdomen or thigh. Your healthcare professional or pharmacist should explain how to use the device and review the official instructions before your first dose. Do not use an injection device if you are unsure how to operate it.
+
+### Since PT-141 isn’t a hormone therapy, can I use it alongside other treatments?
+
+Not automatically. Whether bremelanotide can be used with another medication, hormone treatment, supplement, or procedure depends on the specific combination and your medical history. It can affect blood pressure and may change the absorption of some oral medicines. Tell your healthcare professional about everything you take before starting treatment.
+
+### What’s the difference between having low libido and having HSDD?
+
+Low libido is a general description of reduced sexual desire and can have many possible causes, including stress, health conditions, medication effects, pain, and relationship concerns. HSDD is a clinical diagnosis involving acquired, generalized low sexual desire that causes significant personal distress and is not primarily explained by another medical or psychiatric condition, relationship problem, or medication effect. A healthcare professional can assess the symptoms and possible causes.
+
+### Is PT-141 FDA-approved?
+
+The FDA-approved product is Vyleesi (bremelanotide) injection. It is approved for premenopausal women with acquired, generalized HSDD. It is not approved for postmenopausal women, men, or improving sexual performance. Products marketed as PT-141 or bremelanotide that are not the FDA-approved Vyleesi product should not be assumed to have the same approval, quality, safety, or dosing instructions.
+
+### Can PT-141 be used after menopause?
+
+Vyleesi is not FDA-indicated for the treatment of HSDD in postmenopausal women. Women experiencing low desire after menopause should discuss their symptoms and possible contributing factors with a qualified healthcare professional to identify appropriate options.
+
+## Conclusion
+
+PT-141, also known as bremelanotide, is a non-hormonal peptide medication that acts on melanocortin receptors. Its FDA-approved form, Vyleesi, is indicated for certain premenopausal women with acquired, generalized hypoactive sexual desire disorder (HSDD). It is not a general treatment for low libido, sexual performance, or every type of sexual difficulty.
+
+Although bremelanotide offers a different approach from hormone therapy, it has important limitations and potential side effects. Nausea, flushing, headache, injection-site reactions, temporary blood pressure increases, and skin pigmentation changes are among the concerns that should be discussed before treatment. It is contraindicated in people with uncontrolled hypertension or known cardiovascular disease.
+
+The most important first step is understanding why sexual desire has changed. A qualified healthcare professional can review your symptoms, medical history, medications, and treatment goals to determine whether bremelanotide or another approach is appropriate.
+
+To discuss your concerns and available options, [schedule a consultation with Berman Sexual Health](/contact/).
