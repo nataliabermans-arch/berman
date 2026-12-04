@@ -20,7 +20,7 @@ Let’s get straight to the point: estradiol is always bioidentical. Its chemica
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## ## Quick Summary
+## Quick Summary
 
 - **Estradiol is bioidentical:** 17β-estradiol has the same molecular structure as the estradiol naturally produced by the human body.
 - **Bioidentical does not automatically mean safer:** The term describes a hormone’s chemical structure, not its quality, regulation, or safety.
