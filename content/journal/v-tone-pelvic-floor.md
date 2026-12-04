@@ -8,7 +8,7 @@ excerpt: >-
   you.
 category: Pelvic & Urinary
 publishedAt: "2025-12-08T12:15:39Z"
-updatedAt: "2026-02-21T06:36:46Z"
+updatedAt: "2026-12-05T06:36:46Z"
 readTime: 20
 wordCount: 4627
 featuredImage: >-
@@ -21,11 +21,14 @@ If you’ve ever been told to “just do more Kegels” to fix bladder leaks, yo
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **It’s a Workout, Not Guesswork**: V-Tone uses targeted technology to ensure your pelvic floor muscles get a perfect, powerful workout every time, rehabilitating them to improve bladder control and sexual sensation far more effectively than manual Kegels.
-- **Expect a Simple and Comfortable Process**: V-Tone sessions are quick (about 30 minutes), comfortable, and require no downtime, making it easy to invest in your pelvic health without disrupting your life.
-- **Your First Step Is a Conversation**: The best way to know if V-Tone is right for you is through a personal consultation where a specialist can understand your needs, confirm your candidacy, and create a treatment plan designed just for you.
+- **V-Tone** is a pelvic floor treatment that uses electrical muscle stimulation (EMS) through a vaginal applicator to stimulate pelvic floor muscle contractions.
+- The InMode System with vTone Applicator received FDA 510(k) clearance for electrical stimulation and neuromuscular re-education of weak pelvic floor muscles in women with stress, urge, and mixed urinary incontinence.
+- FDA clearance is not the same as FDA approval, and it does not establish that V-Tone is more effective than supervised pelvic floor muscle training.
+- Pelvic floor muscle training (PFMT) remains an important first-line treatment for stress and mixed urinary incontinence. Electrical stimulation may be considered in selected cases, such as when a woman cannot voluntarily contract her pelvic floor muscles.
+- Evidence does not establish V-Tone as a treatment for vaginal tightening, improved sexual sensation, painful intercourse, or pelvic organ prolapse.
+- A clinician should assess the cause of urinary symptoms and review the device's instructions and safety precautions before treatment.
 
 ## How Does V-Tone and How Does It Work?
 
@@ -35,41 +38,64 @@ Think of it as a highly effective, targeted workout for the muscles that support
 
 ### What’s the Science Behind V-Tone?
 
-So, how does V-Tone actually work? The technology behind it is called Electrical Muscle Stimulation, or EMS. During a session, V-Tone uses gentle electromagnetic energy to stimulate your pelvic floor muscles, causing them to contract thousands of times. This process is like doing a series of perfect Kegels, but far more powerful and effective than you could ever achieve on your own.
+V-Tone uses **electrical muscle stimulation (EMS)** to activate pelvic floor muscles. During treatment, a vaginal applicator delivers controlled electrical pulses that stimulate the muscles to contract. The goal is to support neuromuscular re-education and help improve the function of weak pelvic floor muscles.
 
-These deep, involuntary contractions rehabilitate your weakened muscles, making them stronger and more supportive. It’s a passive process for you—you just relax while the device does the work. This targeted “workout” helps re-educate your muscles, restoring their strength and function over a series of short, comfortable sessions.
+This is different from electromagnetic muscle stimulation. The FDA 510(k) documentation for the InMode System with vTone Applicator describes it as a non-implanted electrical continence device. Its stated intended use is electrical stimulation and neuromuscular re-education of weak pelvic floor muscles in women with stress, urge, and mixed urinary incontinence.
 
-### Is V-Tone Therapy Safe? A Look at FDA Approval
+The contractions produced by electrical stimulation are not proof that V-Tone is more powerful or more effective than correctly performed pelvic floor exercises. Treatment response depends on the individual's pelvic floor condition, symptoms, and ability to voluntarily contract and relax the muscles.
 
-When considering any medical treatment, safety is always the top priority. You can feel confident knowing that V-Tone is an FDA-cleared technology specifically for strengthening the pelvic floor muscles and treating various types of urinary incontinence. This includes stress incontinence (leaking when you cough or jump), urge incontinence (that sudden, gotta-go feeling), and mixed incontinence.
+According to the [FDA's 510(k) documentation for the InMode System with vTone Applicator](https://www.accessdata.fda.gov/cdrh_docs/pdf20/K200293.pdf), the device's intended use is limited to rehabilitation of weak pelvic floor muscles for specified types of urinary incontinence. It should not be described as a proven treatment for every pelvic health concern.
 
-FDA clearance means the technology has been reviewed for safety and effectiveness. Choosing a treatment with this level of validation ensures you’re receiving care that meets high standards. At our practice, we prioritize treatments that are not only effective but also backed by science and proven to be safe for our patients.
+You can also explore [Berman Sexual Health's Pelvic Floor & Urinary Health services](/services/pelvic-urinary/) to learn about care options for urinary and pelvic floor concerns.
+
+
+### Is V-Tone Therapy Safe? A Look at FDA Clearance
+
+The InMode System with vTone Applicator received **FDA 510(k) clearance** for electrical stimulation and neuromuscular re-education of weak pelvic floor muscles in women with stress, urge, and mixed urinary incontinence. This is a specific intended use; it does not mean the FDA has approved V-Tone for every condition involving the vagina or pelvic floor.
+
+It is also important to understand the difference between FDA clearance and FDA approval. A 510(k) clearance means the FDA determined that the device is substantially equivalent to a legally marketed device for the stated intended use. It should not be described as proof that the treatment is superior to pelvic floor physical therapy or that it is effective for every patient.
+
+Safety depends on appropriate patient selection, correct use of the device, and following the manufacturer's instructions. Before treatment, tell your provider about your medical history, pregnancy status, pelvic or vaginal symptoms, previous surgeries, and any implanted medical devices. The provider should review the specific device's current instructions for use to determine whether any contraindications or precautions apply.
+
+The [FDA's 510(k) clearance document](https://www.accessdata.fda.gov/cdrh_docs/pdf20/K200293.pdf) identifies the device and its intended use. For urinary incontinence, treatment decisions should also consider established clinical guidance. The [NICE guideline on urinary incontinence and pelvic organ prolapse](https://www.nice.org.uk/guidance/ng123/chapter/Recommendations) recommends supervised pelvic floor muscle training as a first-line option for women with stress or mixed urinary incontinence. It advises against routinely using electrical stimulation for overactive bladder, while allowing it to be considered for women who cannot actively contract their pelvic floor muscles.
 
 ### V-Tone vs. Kegels: What’s the Real Difference?
 
-Many of us have been told to “just do your Kegels.” While Kegel exercises are certainly beneficial, they have their limits. It can be difficult to isolate the correct muscles, and it’s nearly impossible to create the intensity needed for significant change. That’s where V-Tone comes in. It creates deep, powerful muscle contractions that are simply not possible with manual Kegels alone.
+Kegel exercises and V-Tone both aim to activate pelvic floor muscles, but they do so in different ways. Kegels involve voluntarily tightening and relaxing the pelvic floor muscles. V-Tone uses electrical stimulation through an applicator to produce muscle contractions.
 
-V-Tone ensures that 100% of your pelvic floor muscles are contracting correctly and optimally every time. It takes the guesswork out of the equation and delivers a much more intense, rehabilitative workout. While continuing with Kegels at home is a great way to maintain your results, V-Tone provides the foundational strengthening needed to truly restore your pelvic floor.
+**Pelvic floor muscle training (PFMT)** is an established treatment for women with stress and mixed urinary incontinence. A supervised programme can help women identify the correct muscles, learn how to contract and relax them, and build strength over time. The NICE guideline recommends a supervised programme lasting at least three months as a first-line treatment for stress or mixed urinary incontinence.
 
-## What Can V-Tone for Your Pelvic Health
+V-Tone may be considered in selected situations, including when a woman has difficulty voluntarily contracting her pelvic floor muscles. However, it should not be presented as automatically more effective than Kegels or as a replacement for supervised pelvic floor rehabilitation.
 
-Strengthening your pelvic floor goes far beyond doing a few Kegels and hoping for the best. V-Tone offers a targeted approach that delivers real, noticeable results for your health and quality of life. By rehabilitating weak pelvic floor muscles, this gentle treatment can help you feel more in control, confident, and connected to your body. From addressing frustrating bladder leaks to enhancing your sexual wellness, the benefits are designed to help you live more freely. Let’s look at what V-Tone can do for you.
+According to the [NHS guidance on non-surgical urinary incontinence treatment](https://www.nhs.uk/conditions/urinary-incontinence/treatment/), electrical stimulation may be recommended when a person cannot contract their pelvic floor muscles effectively. The appropriate approach depends on the assessment and the type of urinary symptoms.
 
-### Regain Bladder Control and Confidence
+A pelvic floor physical therapist or qualified clinician can help determine whether supervised exercises, electrical stimulation, bladder training, or a combination of approaches is appropriate. You can find more information about [Pelvic Floor & Urinary Health services](/services/pelvic-urinary/).
 
-If you’ve ever adjusted your plans or held back from a good laugh because of a potential bladder leak, you know how frustrating it can be. V-Tone is an effective, FDA-cleared treatment for various types of urinary incontinence, including the stress-induced leaks that happen when you cough or exercise. The treatment uses gentle electrical muscle stimulation (EMS) to re-educate and strengthen your pelvic floor muscles, giving you back the control and confidence you deserve. Instead of just managing symptoms, V-Tone addresses the root cause by restoring the muscular support your bladder needs to function properly.
+## What Can V-Tone Do for Your Pelvic Health?
 
-#### Understanding the Prevalence of Incontinence
+V-Tone is intended to stimulate weak pelvic floor muscles and support neuromuscular re-education in women with certain types of urinary incontinence. Its FDA-cleared intended use covers stress, urge, and mixed urinary incontinence. However, the evidence and clearance for this device should not be extended to unrelated claims about vaginal tightening, sexual sensation, or treating pelvic pain.
 
-If you’re dealing with bladder leaks, it’s easy to feel isolated, but the reality is you’re in very good company. Up to 55% of all women will experience some amount of leaking pee in their lives, and more than 25 million Americans—mostly women—deal with this issue. It’s not a personal failing; it’s a common physiological change. Weakened pelvic floor muscles, often caused by things like childbirth, getting older, or [menopause](/services/menopause-hormones/), are a main reason for urine leakage. These muscles are the foundation of your core, and when they lose strength, they can’t provide the support your bladder needs, leading to those unwelcome leaks.
+### May Help Address Certain Types of Urinary Incontinence
 
-#### Managing Overactive Bladder Symptoms
+Stress urinary incontinence involves urine leakage during activities that increase pressure on the bladder, such as coughing, sneezing, laughing, or exercising. Urge urinary incontinence involves leakage associated with a sudden, difficult-to-control need to urinate. Mixed urinary incontinence includes symptoms of both.
 
-For those sudden, urgent needs to go, V-Tone offers a way to manage overactive bladder symptoms by getting to the source of the problem. Instead of just coping with the symptoms, this treatment directly addresses the weakened muscles that contribute to that lack of control. The gentle electrical muscle stimulation (EMS) essentially re-educates your pelvic floor, strengthening the muscles and restoring the support your bladder needs to function properly. By tackling the root cause, V-Tone helps you regain control, reduce urgency, and feel more secure in your day-to-day life, allowing you to focus on living fully without constantly worrying about the nearest restroom.
+The InMode vTone Applicator's FDA-cleared intended use includes rehabilitation of weak pelvic floor muscles in women with these types of urinary incontinence. Whether the treatment is appropriate depends on the cause and severity of symptoms, the patient's ability to contract the pelvic floor, and the clinician's assessment.
 
-### Improve Your Sexual Health and Sensation
+It is important not to promise that V-Tone will eliminate leakage or address the underlying cause in every patient. A clinician may recommend supervised pelvic floor muscle training, bladder training, lifestyle measures, electrical stimulation, medication, or other options depending on the diagnosis.
 
-A strong pelvic floor is directly linked to better sexual health. When these muscles are toned, it can lead to increased sensation, stronger orgasms, and a greater sense of connection during intimacy. V-Tone works to restore that tone, effectively tightening the vaginal canal and improving muscle strength. This can make a significant difference in your sexual satisfaction and can also help with issues like vaginal dryness. It’s a proactive way to invest in your pleasure and overall sexual wellness, helping you feel more present and confident in your intimate life.
+### Is V-Tone an Established Treatment for Overactive Bladder?
+
+Overactive bladder involves urinary urgency, often with increased frequency and nighttime urination, with or without urge incontinence. Electrical stimulation is not routinely recommended for every woman with overactive bladder.
+
+The [NICE guideline](https://www.nice.org.uk/guidance/ng123/chapter/Recommendations) advises against routine electrical stimulation for overactive bladder. It says electrical stimulation and/or biofeedback may be considered for women who cannot actively contract their pelvic floor muscles to support learning and participation in pelvic floor training.
+
+### Does V-Tone Improve Sexual Sensation or Tighten the Vagina?
+
+V-Tone's FDA-cleared intended use concerns rehabilitation of weak pelvic floor muscles for specified types of urinary incontinence. This clearance does not establish that it tightens the vaginal canal, improves orgasm intensity, treats vaginal dryness, or increases sexual satisfaction.
+
+Pelvic floor muscle health can be relevant to sexual function, but that does not prove that this specific device produces those outcomes. Women experiencing sexual discomfort, reduced sensation, or vaginal dryness should receive an assessment to identify the underlying cause and discuss appropriate treatment options.
+
+For concerns involving both urinary symptoms and sexual health, you can explore [Sexual Health & Intimacy services](/services/sexual-health/).
 
 #### Addressing Pain During Intercourse
 
@@ -188,12 +214,32 @@ Think of your V-Tone results like a fitness achievement—you worked to get ther
 
 ## Frequently Asked Questions
 
-**Does the V-Tone treatment hurt?** Not at all. V-Tone is designed to be a comfortable and gentle experience. Most women describe the feeling as a light tingling or a series of involuntary muscle pulses, similar to doing a Kegel but without any effort on your part. Your provider can adjust the intensity throughout the session to ensure you remain comfortable the entire time.
+### Does the V-Tone treatment hurt?
 
-**How soon can I expect to notice a change?** While every woman’s body responds differently, many start to feel a difference after just a few sessions. The most significant and lasting improvements in bladder control and muscle tone are typically noticeable about one to two weeks after you complete your full series of treatments.
+V-Tone uses electrical stimulation to produce pelvic floor muscle contractions. Sensations can vary between individuals. Some people may experience tingling or muscle contractions, while others may find the treatment uncomfortable. The provider should adjust the treatment according to the device instructions and the patient's comfort. Treatment should not be continued through significant pain.
 
-**Is V-Tone only for women who have given birth?** While V-Tone is an excellent treatment for postpartum recovery, it’s definitely not just for mothers. The pelvic floor can weaken for many reasons, including the natural aging process and hormonal shifts during menopause. This treatment is for any woman who is experiencing issues like urinary leakage or a loss of vaginal tone and wants a non-surgical solution.
+### How soon can I expect to notice a change?
 
-**How long do the results from V-Tone last?** The muscle strength you build is long-lasting. However, just like any other muscle in your body, the pelvic floor is still subject to the effects of aging. To maintain your results and keep your pelvic floor strong, most specialists recommend a simple maintenance session once or twice a year.
+There is no guaranteed timeline for improvement with V-Tone. Results can vary depending on pelvic floor muscle function, the type of urinary incontinence, and the treatment plan. Ask your provider what outcome is realistic for your particular condition and how progress will be assessed.
 
-**Is there any downtime after a session?** There is absolutely no downtime required after a V-Tone treatment. Each session is quick, usually lasting around 30 minutes, and you can immediately return to your normal daily activities, whether that’s heading back to work, running errands, or going to the gym.
+### Is V-Tone only for women who have given birth?
+
+No. Pelvic floor weakness and urinary incontinence can affect women who have and have not given birth. Pregnancy and childbirth are possible contributing factors, but age, pelvic health conditions, and other factors may also affect pelvic floor function. A clinical assessment helps determine whether V-Tone is appropriate.
+
+### How long do the results from V-Tone last?
+
+The duration of any benefit is not established as a fixed period for every patient. Outcomes may depend on the underlying cause of urinary symptoms, pelvic floor function, and whether the patient continues an appropriate rehabilitation programme. There is no universal evidence-based maintenance schedule that applies to everyone.
+
+### Is there any downtime after a session?
+
+V-Tone is a non-surgical electrical stimulation treatment, but the provider should explain the expected aftercare and any activity restrictions based on the device instructions and your health assessment. Do not assume that every patient will have no discomfort or require no aftercare.
+
+## Conclusion
+
+V-Tone is an electrical muscle stimulation treatment designed to activate weak pelvic floor muscles and support neuromuscular re-education. The InMode System with vTone Applicator received FDA 510(k) clearance for its specified use in women with stress, urge, and mixed urinary incontinence.
+
+However, V-Tone is not a guaranteed solution for bladder leakage, and it should not be described as more effective than supervised pelvic floor muscle training. Evidence also does not establish it as a treatment for vaginal tightening, improved sexual sensation, painful intercourse, or pelvic organ prolapse.
+
+The right treatment depends on the type of urinary symptoms, pelvic floor muscle function, medical history, and individual needs. A qualified healthcare professional can help determine whether supervised pelvic floor exercises, electrical stimulation, bladder training, or another treatment is appropriate.
+
+If you are experiencing urinary leakage or other pelvic floor concerns, [schedule a consultation with Berman Sexual Health](/contact/) to discuss your symptoms and possible treatment options.
