@@ -5,7 +5,7 @@ italicWord: Anatomy
 excerpt: >-
   Explore after birth vagina rejuvenation timelines, postpartum healing, safety guidance, and post-baby advice from Dr. Jennifer R. Berman, MD.
 publishedAt: "2026-11-03T00:00:00Z"
-updatedAt: "2026-11-03T16:22:10Z"
+updatedAt: "2026-12-04T16:22:10Z"
 readTime: 23
 wordCount: 5210
 featuredImage: >-
