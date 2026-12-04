@@ -7,7 +7,7 @@ excerpt: >-
   recovery, and get clear answers to your most common questions.
 category: Vaginal Rejuvenation
 publishedAt: "2025-12-17T10:35:23Z"
-updatedAt: "2026-01-29T05:54:33Z"
+updatedAt: "2026-12-05T05:54:33Z"
 readTime: 28
 wordCount: 6507
 featuredImage: >-
@@ -20,11 +20,14 @@ When you hear “labiaplasty,” it’s easy to picture a long, painful recovery
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Achieve surgical-style results without the scars**: Aviva uses internal radiofrequency energy to remodel and tighten labial tissue, addressing both physical discomfort and aesthetic goals for a completely natural-looking outcome.
-- **Prioritize your comfort with a faster recovery**: The entire treatment is performed with local anesthesia in under an hour, and because it’s minimally invasive, you can return to most daily activities the very next day.
-- **A thorough consultation is your most important step**: Finding an experienced specialist is key to a successful procedure. Use your consultation to ask direct questions about their experience, review their past work, and ensure you feel completely comfortable and understood.
+- Non-surgical labiaplasty is a broad term used for procedures intended to change the appearance or contour of the labia without traditional tissue-removal surgery.
+- Aviva uses radiofrequency-assisted technology to heat and remodel targeted tissue. The degree of visible change can vary from person to person.
+- Before-and-after photographs may help illustrate individual outcomes, but they do not guarantee that another patient will achieve the same result.
+- Temporary swelling, redness, tenderness, or changes in sensation may occur after treatment. Recovery instructions depend on the procedure and the treating clinician.
+- There is limited high-quality independent evidence establishing the long-term effectiveness and safety of Aviva specifically for labial reshaping.
+- A consultation should cover the exact device and treatment area, expected benefits, potential risks, alternatives, and realistic recovery expectations.
 
 ## How Does the Aviva Treatment Work?
 
@@ -36,9 +39,13 @@ The treatment works by delivering radiofrequency (RF) energy beneath the skin’
 
 The magic behind Aviva really comes down to radiofrequency energy. This technology has been used in medical and aesthetic treatments for years because it’s incredibly effective at remodeling tissue from the inside out. The RF energy creates targeted, gentle heat that triggers two key responses in your skin. First, it causes the existing collagen and elastin fibers to contract, providing an immediate tightening effect. Second, and perhaps more importantly, it signals your body to kickstart the production of new, healthy collagen. This new collagen helps to firm, smooth, and reshape the labial tissue for a natural-looking and long-lasting result. The entire procedure is performed right in the office using only local anesthesia to keep you comfortable.
 
+The [FDA's safety](https://www.fda.gov/medical-devices/) communication on energy-based devices used for vaginal rejuvenation explains that the safety and effectiveness of these devices for vaginal cosmetic procedures have not been established; patients should verify the exact device, treatment area, and intended use rather than assuming that clearance for another use covers this procedure.
+
 ### Aviva or Labiaplasty: What’s the Difference?
 
 When comparing Aviva to a traditional surgical labiaplasty, the differences are pretty clear. The most significant advantage of Aviva is that it’s a scarless procedure. Because it relies on a tiny puncture point for the probe instead of surgical incisions, you don’t have to worry about visible scars. This also makes it a minimally invasive treatment, which leads to a much faster and easier recovery. While traditional surgery can require weeks of downtime, many women who choose Aviva are able to return to work and most daily activities within a day or two. This makes it a great fit for anyone seeking effective [vaginal rejuvenation](/services/vaginal-rejuvenation/) without a long interruption to their busy life.
+
+According to the [NHS guide to surgical labiaplasty](https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/cosmetic-surgery/labiaplasty/), surgical labiaplasty has its own recovery considerations and potential complications, so patients should compare the actual procedures rather than assuming that non-surgical and surgical approaches have identical outcomes.
 
 ## Comparing Non-Surgical Labiaplasty Options
 
@@ -68,17 +75,27 @@ Ultimately, deciding between Aviva and Morpheus8-V isn’t about which one is �
 
 If you’re considering Aviva, you’re likely wondering what life will look like on the other side of the procedure. It’s about more than just aesthetics; it’s about feeling comfortable and confident in your own skin. Many women seek this treatment to address physical discomfort that affects their daily lives, from working out to simply wearing their favorite jeans. The goal is to achieve results that feel completely natural—for you. Because Aviva uses advanced radiofrequency technology instead of a scalpel, it remodels tissue without the need for excisional surgery. This means the changes appear organic, without the tell-tale signs of a traditional procedure. It’s a modern approach designed to create subtle yet significant improvements that restore both comfort and confidence. Let’s walk through what you can realistically expect to see and feel after your treatment.
 
-### What Will My Results Look Like?
+## What Will My Results Look Like?
 
-The most noticeable change after Aviva is a reduction in the size of the labia, creating a more streamlined and comfortable contour. The treatment gently tightens and remodels the tissue from within, so you get these beautiful results without any visible scars. For many women, this is about much more than appearance. A reduction in excess tissue can mean an end to the chronic chafing, pulling, and irritation that can make exercise and even sitting for long periods uncomfortable. This newfound comfort often translates to a greater sense of confidence, which can positively influence your overall sexual health and well-being.
+Non-surgical labiaplasty before-and-after results depend on the treatment method, the patient's anatomy, and how the tissue responds. With Aviva, radiofrequency-assisted technology is intended to remodel and contract targeted labial tissue. However, the amount of visible change cannot be guaranteed.
+
+Some patients may seek a more refined labial contour or relief from discomfort caused by tissue friction. Others may notice only subtle changes. Natural differences in labial size, shape, color, and symmetry are common, so the goal should be an outcome that is appropriate for the individual's anatomy rather than an identical appearance for everyone.
+
+Before-and-after photographs can help patients understand the type of changes a provider has observed in previous cases. However, photographs alone cannot establish how consistently a treatment works or predict an individual's outcome. Ask whether the images show patients treated with the same device and technique, how long after treatment the photographs were taken, and whether the images are presented under comparable conditions.
 
 #### Beyond Tightening: Improved Tone and Lubrication
 
 While the immediate tightening is a key benefit, the Aviva treatment does so much more for the overall health of your vaginal tissue. The radiofrequency energy doesn’t just shrink the labia; it kickstarts your body’s natural collagen production. This process helps to restore elasticity and improve the skin’s texture, making it feel smoother and more resilient. For many women, this revitalization also leads to better natural lubrication, addressing concerns that go far beyond aesthetics. This can be a game-changer for comfort during intimacy and daily life, offering a real solution for dryness. It’s a comprehensive approach to rejuvenation that enhances both form and function, helping you feel more comfortable and confident from the inside out.
 
-### How Soon Will I See My Aviva Results?
+## How Soon Will I See My Aviva Results?
 
-While you’ll see some initial improvements shortly after your appointment, patience is key as your body heals. The most significant and final results will gradually appear over the following months while your body’s natural collagen production is at work. You can expect the complete, refined outcome to be visible between three to six months after your treatment. Most of the swelling typically subsides within the first six weeks, but the tissue will continue to heal and settle. The look you have at the six-month mark is generally considered your final, lasting result, so it’s important to give your body that time to complete the process.
+There is no universally established timeline for seeing final Aviva results. The appearance of the treated area can change as temporary swelling settles and the tissue heals, but the timing and extent of any visible improvement vary between individuals.
+
+Early photographs may show swelling or other temporary changes rather than the final outcome. For a more meaningful comparison, photographs should be taken under similar lighting, positioning, and camera conditions, with enough time allowed for the provider's recommended healing period.
+
+Do not assume that every patient will see a final result within three to six months. Ask your treating clinician when your progress should be assessed and whether additional follow-up is appropriate.
+
+For a broader overview of how treatment type can affect recovery and result timelines, read our guide to [vaginal rejuvenation recovery time](/vaginal-rejuvenation-recovery-time/).
 
 #### The Role of Collagen and Elastin Production
 
@@ -106,9 +123,15 @@ Your journey begins with a private consultation. This is your time to have an op
 
 Once you’re comfortable, the treatment area will be numbed with a local anesthetic, so you won’t feel any pain. Unlike traditional surgery that requires scalpels and stitches, Aviva works from the inside out. A very thin probe is inserted under the skin through a tiny, pin-sized entry point. This probe delivers controlled radiofrequency (RF) energy directly to the tissue. You might feel a gentle warming sensation as the RF energy works to remodel and tighten the labial tissue, stimulating your body’s natural collagen production. The entire process is precise and controlled by your vaginal rejuvenation expert, ensuring a safe and effective treatment without any large incisions.
 
-### Does Aviva Hurt? And How Long Does It Take?
+## Does Aviva Hurt? And How Long Does It Take?
 
-One of the best things about Aviva is how quick it is. The entire procedure typically takes less than an hour, making it easy to fit into your schedule. Thanks to the local anesthetic, you should feel comfortable throughout, experiencing little more than some light pressure or warmth in the treatment area. Immediately after, it’s normal to have some mild redness and swelling, but this is usually minimal. Any discomfort can be easily managed with over-the-counter pain relievers like Tylenol. Most women feel well enough to return to work and their normal daily activities the very next day, which is a major advantage over traditional surgical options.
+Aviva is generally described as a radiofrequency-assisted procedure performed with local anesthesia, but the level of discomfort and total treatment time can vary. Some patients may feel pressure, warmth, or tenderness, while others may have a different experience.
+
+The procedure may take less than an hour in some clinical settings, but patients should confirm the expected appointment and treatment duration with their provider. The actual time can depend on the treatment area, individual anatomy, and the clinician's protocol.
+
+After treatment, temporary swelling, redness, tenderness, or discomfort may occur. Do not assume that every patient can return to work the next day or that over-the-counter medication is appropriate for everyone. Follow the aftercare instructions provided by the treating clinician and ask which symptoms should prompt a medical review.
+
+For general information about possible complications and safety considerations, see our guide to [vaginal rejuvenation risks and side effects](/side-effects-of-vaginal-rejuvenation/).
 
 #### Ensuring Your Comfort: Anesthesia and Sedation Options
 
@@ -154,9 +177,15 @@ The ideal candidate for Aviva is someone looking for relief from physical discom
 
 Aviva is particularly effective for women experiencing mild to moderate labial laxity. Think of it as a precision tool designed for refinement rather than a complete overhaul. If you have excess tissue that causes discomfort but doesn’t require extensive surgical removal, this treatment is an ideal middle ground. The Aviva procedure uses controlled radiofrequency energy to gently heat and contract the tissue from within, providing a noticeable tightening and reduction in size. This approach is perfect for achieving a more streamlined contour and alleviating issues like chafing or pulling without the need for a more invasive surgical labiaplasty. It offers a significant, beautiful improvement for those who want to restore comfort and confidence with a minimally invasive solution.
 
-### Who Should Avoid the Aviva Treatment?
+## Who Should Avoid the Aviva Treatment?
 
-One of the best things about Aviva is how straightforward it is. The entire procedure usually takes less than an hour and can address the labia, vulva, clitoral hood, and other external areas. Because it’s minimally invasive, most people can return to work the very next day. You can expect some mild redness and soreness for about a week, and you’ll need to hold off on sex, swimming, and hot tubs for at least two weeks to allow for proper healing. It’s a small trade-off for a procedure that studies show leaves patients highly satisfied with their results. This treatment is just one of many ways to support your overall sexual and urinary tract health.
+Whether Aviva is appropriate depends on a patient's medical history, anatomy, treatment goals, and the specific device instructions. A clinician should review these factors before recommending the procedure rather than assuming it is suitable for everyone.
+
+Patients should disclose any current genital or skin infection, unexplained pain or bleeding, relevant medical conditions, pregnancy or breastfeeding status, previous procedures, and medications that may affect healing. These factors may require further assessment, postponement, or consideration of another option.
+
+The consultation should also establish whether the concern is primarily cosmetic or related to symptoms such as persistent irritation or pain. Not every difference in labial size or shape requires treatment, and normal anatomical variation should be explained before a patient makes a decision.
+
+To understand how clinicians assess suitability for intimate procedures, read our guide on [who is a candidate for vaginal rejuvenation](/how-does-one-qualify-for-vaginal-rejuvenation/).
 
 ## How Much Does the Aviva
 
@@ -202,6 +231,8 @@ Let’s get right to it: the procedure itself is performed with local anesthesia
 
 This is one of the best parts about Aviva—the results are considered permanent. You’ll likely notice some immediate improvements right after your procedure, but the full effect develops over the next several months as your body ramps up its natural collagen production. This process remodels and tightens the tissue from within for a lasting change. The only things that might alter your results down the road are significant life events like future pregnancies or the natural aging process. For most women, however, the aesthetic and functional improvements you gain from an Aviva treatment are here to stay.
 
+For a broader explanation of how treatment type and individual factors may affect the duration of results, read our guide on [how long vaginal rejuvenation lasts](/how-long-does-vaginal-rejuvenation-last/).
+
 #### Maintaining Your Results With Follow-Up Treatments
 
 The tissue reshaping from your Aviva treatment is designed to be permanent, which is one of its biggest benefits. However, our bodies are always evolving, and the natural aging process can lead to subtle shifts over time. To keep your results looking their absolute best, a follow-up treatment every 1.5 to 2 years can be a great option. This isn’t about starting over; it’s more like a simple touch-up to maintain the beautiful outcome you achieved. It’s a proactive way to ensure you continue to feel comfortable and confident, aligning with a long-term approach to your overall wellness and the expert services available to support you.
@@ -210,9 +241,13 @@ The tissue reshaping from your Aviva treatment is designed to be permanent, whic
 
 Your Aviva results are designed for the long haul, but it’s good to have realistic expectations about what might influence them over time. The primary factors that could alter your results are significant life events, with future pregnancies being the most common. The incredible changes your body goes through during pregnancy and childbirth can naturally affect the labial tissue, sometimes leading to new stretching or changes in shape. Similarly, the natural aging process will continue to impact skin elasticity all over your body. While Aviva provides a lasting solution, it’s helpful to see it as part of your ongoing journey with a trusted vaginal rejuvenation expert who can help you address any new concerns that arise.
 
-### Is Aviva Safe? A Look at the Risks
+## Is Aviva Safe? A Look at the Risks
 
-Aviva is a very safe, minimally invasive procedure with a low risk of complications, especially when performed by an experienced specialist. That said, it’s important to be aware of the potential side effects, even if they are rare. These can include bleeding, bruising, infection, scarring, or changes in sensation. The key to a safe and successful outcome is choosing a provider who has deep expertise in women’s intimate health and this specific technology. A thorough consultation will ensure the procedure is tailored to your unique anatomy and goals, which significantly minimizes the risk of any unwanted issues and helps you achieve the beautiful results you’re looking for.
+Aviva should not be described as completely safe or risk-free. As with other procedures that use energy to affect tissue, potential risks and uncertainties should be discussed before treatment. Possible complications may include pain, swelling, bruising, burns, infection, scarring, or changes in sensation, depending on the device, treatment area, and individual circumstances.
+
+Evidence specifically establishing the long-term safety and effectiveness of Aviva for labial reshaping is limited. Patients should ask for the exact device name, its regulatory status for the proposed treatment, the clinician's experience with that specific procedure, and the available clinical evidence.
+
+The American College of Obstetricians and Gynecologists (ACOG) advises that patients considering female genital cosmetic procedures should be informed about limitations in the evidence and potential complications. Its guidance discusses risks such as pain, bleeding, infection, scarring, altered sensation, and painful intercourse. Read the [ACOG guidance on elective female genital cosmetic surgery](https://pubmed.ncbi.nlm.nih.gov/31856125/).
 
 ## How to Choose the Right Aviva Provider
 
@@ -241,14 +276,36 @@ You’ll know you’re in good hands when the provider gives you detailed pre- a
 
 [SCHEDULE A CONSULTATION](/contact/)
 
+
 ## Frequently Asked Questions
 
-**Is the Aviva procedure painful?** This is easily one of the most common questions, and the short answer is no. The treatment area is completely numbed with a local anesthetic before the procedure begins, so you won’t feel any pain—just some light pressure or a gentle warming sensation. Afterward, you can expect some mild swelling and tenderness for a few days, but most women find it’s easily managed with over-the-counter pain relievers and is far less intense than recovering from traditional surgery.
+### Is the Aviva procedure painful?
 
-**How soon will I see my final results from Aviva?** You’ll likely notice a difference almost immediately due to the contraction of the tissue. However, the most significant results appear gradually. The radiofrequency energy stimulates your body to produce new collagen, a process that takes a few months. You can expect to see your final, settled outcome about three to six months after your treatment, once that new collagen has fully developed and remodeled the area.
+Aviva is generally performed with local anesthesia, but the level of discomfort can vary. Some patients may feel pressure, warmth, or tenderness during or after treatment. Ask your provider what pain-control measures are used and what discomfort is expected during recovery.
 
-**Are the results from Aviva permanent?** Yes, the results are considered permanent because the procedure physically remodels and tightens the labial tissue. The changes you see are long-lasting. Of course, future life events like pregnancy or significant hormonal shifts can create new changes in the tissue, but the improvements from the Aviva treatment itself do not fade away over time.
+### How soon will I see my final results from Aviva?
 
-**Can Aviva be combined with other vaginal rejuvenation treatments?** Absolutely. Aviva is specifically designed to address the external labia. Many women choose to pair it with other treatments that target different concerns, such as internal vaginal laxity, urinary incontinence, or dryness. Creating a combination treatment plan is a great way to achieve comprehensive results, and it’s something you can discuss during your personal consultation to see what makes the most sense for your goals.
+There is no guaranteed timeline for final Aviva results. Early changes may be affected by swelling and healing, and any tissue remodeling may take time. Your provider should explain when your results can reasonably be assessed based on the treatment performed.
 
-**What’s the main difference between Aviva and a traditional labiaplasty?** The simplest way to think about it is that Aviva achieves a similar aesthetic goal without the surgery. A traditional labiaplasty uses a scalpel to cut away tissue, which requires stitches and leaves scars. Aviva uses controlled heat to remodel tissue from within, so there are no incisions and no scars. This also means the recovery is much faster—we’re talking a couple of days of downtime instead of several weeks.
+### Are the results from Aviva permanent?
+
+The permanence of Aviva results has not been firmly established by strong long-term clinical evidence. Natural aging, hormonal changes, pregnancy, and individual tissue responses may affect the appearance of the labia over time. Ask your provider what is known about the expected duration of results and what evidence supports that estimate.
+
+### Can Aviva be combined with other vaginal rejuvenation treatments?
+
+Whether Aviva can be combined with another treatment depends on the procedures involved, the treatment areas, and your health history. Combining procedures does not automatically produce better results and may introduce additional risks. A qualified clinician should explain the potential benefits, limitations, timing, and risks before recommending a combined plan.
+
+### What’s the main difference between Aviva and a traditional labiaplasty?
+
+Aviva is a radiofrequency-assisted procedure intended to remodel tissue, while traditional labiaplasty is surgery that removes or reshapes labial tissue. They use different methods and may have different recovery requirements, risks, and outcomes. Neither approach should be assumed to produce the same result for every patient.
+
+
+
+
+## Conclusion
+
+Non-surgical labiaplasty before-and-after results can vary depending on the treatment method, individual anatomy, and tissue response. Aviva uses radiofrequency-assisted technology intended to remodel labial tissue, but patients should not assume that it will produce surgical-style results, eliminate scars in every case, or provide permanent changes.
+
+Before choosing treatment, review realistic before-and-after photographs, ask about the evidence supporting the procedure, understand possible side effects, and discuss alternatives with a qualified clinician. A detailed consultation is important for deciding whether the expected benefits justify the risks and uncertainties.
+
+If you are considering intimate-area treatment, you can explore the [Vaginal Rejuvenation Service](/services/vaginal-rejuvenation/) and discuss your individual concerns with Dr. Jennifer R. Berman.
