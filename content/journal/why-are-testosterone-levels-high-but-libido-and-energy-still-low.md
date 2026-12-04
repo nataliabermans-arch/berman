@@ -70,7 +70,7 @@ For example, hypothyroidism can contribute to fatigue, changes in weight, and re
 
 Estrogen and progesterone also change across the menstrual cycle and during different stages of reproductive life. However, describing low progesterone as a common consequence of an "estrogen-dominant state" or assuming it directly blocks testosterone's benefits oversimplifies a complex area of hormone physiology.
 
-A clinician can determine whether thyroid testing or other hormonal evaluation is appropriate based on the symptoms, menstrual history, age, and overall health picture. The goal is to identify relevant conditions rather than trying to correct individual hormone numbers without understanding what they mean.
+A clinician can determine whether thyroid testing or other hormonal evaluation is appropriate based on the symptoms, menstrual history, age, and overall health picture. The goal is to identify relevant conditions rather than trying to correct individual hormone numbers without understanding what they mean. If testosterone therapy is being considered, understanding the potential expenses may also help with planning. Our guide to [testosterone therapy for women cost](/testosterone-therapy-women-cost/) explains the factors that can influence treatment costs, including medication, consultations, and laboratory monitoring.
 
 ## 4. Emotional and Neurochemical Factors
 
