@@ -73,7 +73,7 @@ If you are curious about the overall safety profile of non-invasive technologies
 
 Once your clinician confirms that your pelvic tissues are fully recovered, you can explore various restorative pathways based on your specific functional and anatomical goals. At Berman Women's Wellness, Dr. Jennifer R. Berman, MD, customizes these postpartum care plans by evaluating your overall pelvic health and whether you plan to have additional children in the future.
 
-Your post-baby recovery and structural support options include:
+**Your post-baby recovery and structural support options include:**
 
 - Pelvic Floor Physical Therapy: Directed muscle rehabilitation and professional core restoration. Studies indexed in the National Institutes of Health (NIH) / PubMed Database heavily recommend targeted pelvic floor training to effectively re-train stretched pelvic muscles and treat postpartum incontinence.
 - Radiofrequency & CO2 Laser Treatments: Non-surgical, energy-based thermal options used by clinicians to target mucosal hydration and minor tissue elasticity. However, the U.S. Food and Drug Administration (FDA) explicitly warns that these devices are not federally approved for marketing as standalone cosmetic "vaginal rejuvenation" tools and require experienced, board-certified medical oversight to minimize risks like thermal irritation.
