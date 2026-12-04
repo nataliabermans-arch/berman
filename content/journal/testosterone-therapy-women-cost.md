@@ -7,7 +7,7 @@ excerpt: >-
   breakdown of treatment options, pricing, and what to expect before you start.
 category: Menopause & Hormones
 publishedAt: "2026-04-24T16:24:05Z"
-updatedAt: "2026-04-24T16:24:05Z"
+updatedAt: "2026-12-04T16:24:05Z"
 readTime: 20
 wordCount: 4510
 featuredImage: >-
@@ -26,39 +26,89 @@ If you’ve ever tried to figure out the price of a medical treatment, you know 
 - **Plan for the total investment**: The final price includes the medication (which varies by type like injections or pellets), initial consultations, and ongoing lab work to ensure your treatment is safe and effective.
 - **Take control of your budget**: You can significantly lower your expenses by asking for generic options, comparing prices at different pharmacies, and discussing potential payment plans directly with your provider’s office.
 
-## What’s the Average Monthly Cost?
+## What’s the Average Monthly Cost of Testosterone Therapy for Women?
 
-When you’re considering testosterone therapy, one of the first questions you probably have is about the cost. The truth is, there isn’t a single price tag. The total amount you’ll spend depends on several factors, including the type of treatment you choose, your dosage, where you live, and your insurance coverage. Think of it less like a fixed price and more like a personalized budget. The final cost is a combination of the medication itself, necessary lab work, and your doctor’s appointments.
+The cost of testosterone therapy for women varies depending on the prescribed formulation, dosage, pharmacy, and medical monitoring required. Based on the estimates in this article, some injectable testosterone prescriptions may cost around $20–$100 per month, while certain creams or gels may cost $200–$600 per month. These figures are estimates from the original article, not guaranteed prices or standard rates for every clinic.
 
-Understanding these different components can help you get a clearer picture of the overall investment. It’s not just about the monthly prescription; it’s also about the ongoing care required to ensure your therapy is safe and effective. We can break down the expenses into a few key categories: the medication, additional medical services, and how these costs compare across different treatment methods. This way, you can feel more prepared and confident as you discuss options with your healthcare provider.
+Medication is only one part of the total expense. Your overall budget may also include an initial consultation, baseline blood tests, follow-up appointments, and repeat laboratory monitoring. Before starting treatment, request an itemized estimate that separates medication costs from medical service fees.
 
-### Breaking Down Medication Costs
+### Estimated Medication Costs by Treatment Type
 
-The price of the testosterone itself will be a significant part of your monthly budget. Injections are often the most affordable option, with the medication typically costing between $20 and $100 per month. Creams and gels fall into a higher price range, while pellets, which are implanted under the skin and last for several months, have a higher upfront cost per treatment. It’s helpful to remember that these are just estimates for the medication. The final price can vary based on the pharmacy you use and whether you opt for a generic or brand-name version.
+The original article provides the following estimated prices:
 
-### Factoring in Additional Expenses
+| Treatment type | Estimated cost |
+|---|---:|
+| Injectable testosterone medication | $20–$100 per month |
+| Injections, including supplies | $40–$100 per month |
+| Testosterone creams or gels | $200–$600 per month |
+| Testosterone pellet treatment | $650–$2,000 per treatment |
 
-Beyond the medication, you’ll need to account for other medical costs. Your journey with testosterone for women will start with initial blood tests to establish a baseline, and you’ll need ongoing monitoring to track your hormone levels. These tests, along with initial consultations and follow-up visits, can add several hundred dollars to your annual expenses. It’s also important to know that many insurance plans do not cover testosterone therapy for women, which means you may be paying for these services out of pocket. Always check with your provider and insurance company to understand what is covered.
+These prices are not fixed. Your actual cost may differ depending on the prescribed product, dosage, pharmacy, and location.
 
-### Comparing Total Costs by Treatment
+Price should not be the only factor when comparing treatment methods. The International Society for the Study of Women's Sexual Health (ISSWSH) guideline recommends systemic transdermal testosterone for appropriately assessed women with HSDD. It does not recommend pellets or intramuscular injections because of concerns about achieving excessive testosterone levels. [Read the ISSWSH clinical practice guideline](https://pubmed.ncbi.nlm.nih.gov/33792440/).
 
-To give you a better idea of the total investment, let’s compare the different treatment types. Testosterone injections are generally the most budget-friendly, often totaling $40 to $100 per month, including supplies. Creams can be significantly more, ranging from $200 to $600 monthly. Hormone pellet therapy, while more expensive upfront, offers a different payment structure. A single treatment can cost between $650 and $2,000, but since pellets last for several months, the estimated yearly cost often falls between $600 and $1,400. This comparison can help you decide which method best fits your lifestyle and financial plan.
+### Additional Costs Beyond Medication
 
-## Will Insurance Cover Your Treatment?
+Your total treatment expenses may also include:
 
-Figuring out insurance can feel like a puzzle, especially for treatments like testosterone therapy. The short answer is: it depends. Coverage for testosterone for women varies widely from one insurance plan to another. While some providers are beginning to recognize its benefits for issues like low libido and symptoms of menopause, it’s not always a straightforward approval process. Key factors include your specific diagnosis, the type of treatment you receive, and your individual health plan. It’s a good idea to call your insurance company and work with your doctor’s office to understand what’s covered. Being prepared helps you manage the financial side of your treatment plan without any surprises.
+- **Initial consultation:** The original article estimates $150–$399 for the first appointment.
+- **Baseline laboratory testing:** The article estimates $150–$200 for initial testing.
+- **Follow-up appointments:** The article estimates $160–$199 per visit.
+- **Ongoing laboratory monitoring:** The cost depends on the tests ordered and how frequently your clinician checks your levels.
 
-### What Your Plan Might Cover
+These figures are estimates from the original article, not verified prices for every provider. Ask whether your consultation includes laboratory review and whether repeat testing or follow-up visits are billed separately.
 
-Your insurance plan might cover testosterone therapy if it’s deemed medically necessary for a specific condition. For example, some plans will cover treatment for symptoms directly related to menopause, often requiring just a copay for your prescription. The best first step is to contact your insurance provider directly and ask about your benefits for hormone replacement therapy. You can also review your plan’s drug formulary, which is a list of all the medications it covers. This will give you a clearer picture of what to expect before you start treatment.
+### How to Compare the Total Cost
+
+Do not compare treatment options using medication prices alone. A more complete estimate should include:
+
+1. Medication and any required supplies.
+2. Initial consultation and evaluation.
+3. Baseline laboratory tests.
+4. Follow-up appointments.
+5. Repeat laboratory monitoring.
+6. Any additional clinic or pharmacy fees.
+
+The original article lists pellet treatment at $650–$2,000 per treatment and also gives a yearly estimate of $600–$1,400. Because those figures do not clearly align, the yearly estimate should not be treated as a dependable budget. Ask the clinic how many treatments may be required and request the expected annual cost in writing.
+
+For additional information about the treatment itself, read [Testosterone for Women](/testosterone-for-women/).
+
+## Will Insurance Cover Testosterone Therapy for Women?
+
+Insurance coverage for testosterone therapy for women depends on your individual health plan, prescribed product, and medical indication. Some plans may cover certain consultations or laboratory tests while excluding the medication. Others may require prior authorization or may not cover the treatment at all. Contact your insurer before starting therapy so you understand which expenses you may need to pay yourself.
+
+The [International Society for the Study of Women's Sexual Health (ISSWSH) guideline](https://pubmed.ncbi.nlm.nih.gov/33792440/) explains that testosterone therapy for women involves off-label prescribing in many countries and requires an informed discussion of its potential benefits, risks, and limitations.
+
+### What Your Insurance Plan Might Cover
+
+Your insurance plan may handle the different parts of treatment separately. For example, it may cover an office visit or certain laboratory tests but exclude the testosterone prescription.
+
+Before beginning treatment, contact your insurance company and ask:
+
+- Is testosterone prescribed for women covered under my plan?
+- Does coverage depend on a specific diagnosis?
+- Is the prescribed formulation included in my drug formulary?
+- Are initial and follow-up laboratory tests covered?
+- Are consultations and follow-up visits subject to a copay or deductible?
+- Is prior authorization required?
+
+Ask the insurer to explain any exclusions and coverage conditions in writing. This can help you estimate your likely expenses before treatment begins.
 
 ### Understanding Out-of-Pocket Costs
 
-It’s important to know that testosterone therapy for women is often not covered by insurance, which means you may need to pay for it yourself. While some parts of your care, like office visits and blood tests, might be covered, the medication itself may be an out-of-pocket expense. For perspective, a vial of testosterone can cost between $40 and $100 per month. Preparing for this possibility helps you budget effectively for your wellness journey. Our team can provide a clear breakdown of costs so you know exactly what to anticipate.
+If your plan does not cover the medication or related services, you may need to pay for them yourself. Your out-of-pocket expenses may include the prescription, pharmacy supplies, consultations, laboratory tests, and follow-up appointments.
 
-### Navigating Prior Authorizations
+The original article estimates some injectable medication costs at $40–$100 per month, including supplies. This is an estimate only. The actual price depends on the prescribed product, dosage, pharmacy, and location.
 
-If your insurance plan might cover the therapy, they will likely require a “prior authorization.” This is simply a process where your doctor provides your insurance company with documentation to justify the treatment. To get approval, you’ll typically need a formal diagnosis confirmed by blood tests that show low testosterone levels, along with a record of your symptoms, like fatigue or low sex drive. Working with a specialist like Dr. Berman is a huge advantage here, as an experienced provider knows exactly how to handle this process and advocate on your behalf.
+You can learn more about the treatment approach and related clinical considerations in [Testosterone for Women](/testosterone-for-women/).
+
+### Navigating Prior Authorization
+
+Prior authorization is a review process in which your healthcare provider submits information to the insurance company before treatment is covered. The insurer may request clinical notes, the reason for treatment, and supporting medical documentation.
+
+A blood testosterone result alone does not establish hypoactive sexual desire disorder (HSDD). The ISSWSH guideline explains that testosterone levels should not be used by themselves to diagnose HSDD. Instead, a clinician should conduct an appropriate assessment and may use testosterone testing as a baseline for treatment monitoring.
+
+If prior authorization is required, ask your provider's office which documents it will submit, whether the office handles the process, and whether you may be responsible for any fees if the request is denied.
 
 ## Budgeting for Hidden Costs
 
@@ -78,47 +128,92 @@ Once you begin therapy, regular lab work becomes a key part of the process. Thes
 
 Regular check-ins with your provider are just as important as your initial consultation. These follow-up appointments, which typically cost between $160 and $199 per visit, are your opportunity to discuss how you’re feeling, address any side effects, and review your latest lab results. Based on this information, your doctor can make precise adjustments to your dosage or treatment method. These appointments ensure your therapy continues to meet your needs as your body changes and adapts. They are a vital part of the collaborative process of managing your health and well-being effectively.
 
-## What Influences the Final Price Tag?
+## What Influences the Cost of Testosterone Therapy for Women?
 
-When you’re looking at the cost of testosterone therapy, it’s helpful to know that there isn’t a single, fixed price. The final amount you’ll pay is influenced by several personal factors. Think of it less like buying a product off the shelf and more like investing in a tailored health plan. Your unique physiology, your specific goals, and even where you live all play a part in shaping the total cost. Let’s break down the key elements that determine the price tag so you can get a clearer picture of the investment.
+The cost of testosterone therapy for women depends on several factors, including the prescribed formulation, dosage, pharmacy, location, provider fees, and required laboratory monitoring. Two patients may receive different estimates because their prescriptions and follow-up plans may not be the same. For an accurate comparison, consider the complete cost of care rather than the medication price alone.
 
 ### Your Dosage and Treatment Frequency
 
-Your body is unique, so your treatment plan should be too. The specific dosage of testosterone you need and how often you receive it are the biggest factors in your monthly medication cost. Someone on a lower daily dose of cream will have a different expense than someone who gets a hormone pellet inserted every few months. While the medication itself can range from $40 to $100 per month, this number is just a starting point. A specialist will work with you to find the precise testosterone for women treatment protocol that helps you feel your best, ensuring you’re only paying for what you truly need for effective results.
+The prescribed dose and amount of medication used can affect the cost of treatment. A prescription filled monthly may have a different price from a product supplied for a longer period. The number of follow-up visits and laboratory tests can also change the overall expense.
+
+However, a higher dose or longer-lasting product should not be selected simply because it appears more convenient or affordable. The [ISSWSH guideline recommends](https://pubmed.ncbi.nlm.nih.gov/33792440/) maintaining testosterone concentrations within the physiologic premenopausal range when therapy is prescribed. It also advises against pellets and intramuscular injections for women.
 
 ### Where You Live
 
-It might seem surprising, but your zip code can affect the cost of your healthcare. Prices for medical services and prescriptions vary depending on your city and state, reflecting local market rates and the cost of living. Pharmacies in different areas may have different pricing structures, which can influence the cost of your medication. For example, services in a major metropolitan area like Los Angeles might be priced differently than in a smaller town. It’s always a good idea to research local pharmacies to understand your options, but remember that convenience and a pharmacy’s experience with hormone therapies are also important factors to consider in your decision.
+The location of your clinic and pharmacy can affect how much you pay. Consultation fees, laboratory charges, and prescription prices may vary between cities and providers. Even pharmacies in the same area may quote different prices for the same prescription.
 
-### Your Provider’s Expertise
+To compare local costs, request the same information from each provider:
 
-The professional you choose to guide you on this journey matters immensely, and their expertise is reflected in the cost. Working with a specialist in women’s sexual health and hormone therapy is different from visiting a general practitioner. An expert has dedicated years to understanding the nuances of female endocrinology and can provide a level of care that is highly personalized and effective. While the consultation and management fees might be higher, you’re investing in their deep knowledge and experience. This ensures your treatment is not only safe but also finely tuned to your body’s needs, which can save you time, frustration, and money on ineffective treatments down the line. The right expert care is truly invaluable.
+- Medication name and formulation.
+- Prescribed quantity and strength.
+- Pharmacy price.
+- Consultation fee.
+- Laboratory testing charges.
+- Expected follow-up schedule.
 
-### Compounded vs. FDA-Approved Options
+Comparing the same details makes it easier to identify differences in the total cost.
 
-Your prescription can be filled in two ways: through a standard, FDA-approved product or a compounded medication. FDA-approved options are mass-produced and come in standard doses. Compounded medications, on the other hand, are custom-mixed by a specialized pharmacy based on your doctor’s exact specifications. This allows for personalized dosing that isn’t available off the shelf. Because they are made just for you, compounded options can sometimes be more expensive. However, this tailored approach is often a key part of successful [bioidentical hormone](/services/menopause-hormones/) replacement therapy, as it allows your provider to adjust your formula with incredible precision to match your body’s unique hormonal needs.
+### Your Provider’s Fees and Monitoring Plan
 
-## How to Make Your Therapy More Affordable
+Your provider's consultation and follow-up fees are part of the overall treatment cost. An estimate should explain whether the initial evaluation, laboratory review, dose adjustments, and later appointments are billed separately.
 
-Investing in your health is one of the most important things you can do, but that doesn’t mean you can’t be smart about the costs. Feeling your best shouldn’t break the bank. With a bit of research and some proactive questions, you can find ways to make your testosterone therapy fit more comfortably within your budget. The key is to be your own advocate and explore all the avenues available for managing the expense of your treatment plan.
+Monitoring is also an important part of treatment. The ISSWSH guideline recommends measuring testosterone before therapy, checking levels after treatment begins, and continuing clinical and laboratory monitoring.
 
-Here are a few practical steps you can take to make your therapy more affordable without sacrificing the quality of your care.
+Dr. Jennifer R. Berman, a urologist, provides women's sexual health and hormone-related consultations through [Berman Sexual Health](/). You can also review the clinic's [Hormone Therapy program](https://bermansexualhealth.com/hormone-therapy/).
 
-### Ask About Generic Options
+### Compounded vs. Available Prescription Products
 
-One of the simplest ways to save is by asking your doctor about generic medications. Generics contain the same active ingredients as their brand-name counterparts and are held to the same FDA standards for safety and effectiveness, but they often cost significantly less. For example, generic Testosterone Cypionate can be found for a fraction of the price of the brand-name version, sometimes as low as $25 to $50 with a coupon. When you discuss your testosterone for women treatment plan, be sure to ask if a generic alternative is a good fit for you.
+The type of prescription can affect both the pharmacy price and the clinical considerations involved. In the United States, there is no FDA-approved testosterone product specifically designed for women. In some cases, clinicians may consider an approved testosterone product formulated for men and prescribe an appropriately adjusted dose off-label.
 
-### Shop Around for Pharmacies
+Compounded testosterone is custom-prepared by a pharmacy, but customization does not establish that it is safer or more effective. The ISSWSH guideline does not recommend compounded testosterone because adequate efficacy and safety data are lacking.
 
-You might be surprised to learn that the price of the exact same prescription can vary dramatically from one pharmacy to another. Prices aren’t standardized, and they can sometimes differ by five to ten times depending on where you go. Don’t just stick with the first pharmacy you call. Take a few minutes to call several local pharmacies or use online tools like GoodRx to compare prices. This small amount of effort can lead to substantial savings each month, ensuring you get the best possible price for your medication.
+When comparing prices, ask your clinician why a particular formulation is being considered and whether it is supported by clinical guidance. Do not choose a product based only on its advertised price or the promise of a customized formula.
 
-### Maximize Your Insurance Benefits
+## How Can You Make Testosterone Therapy More Affordable?
 
-Navigating insurance can feel complicated, but understanding your plan is crucial for managing costs. Some insurance plans cover testosterone therapy for specific diagnoses, like symptoms related to menopause, which means you might only be responsible for a copay. Others may not cover it at all, leaving you with the full out-of-pocket cost. The best first step is to call your insurance provider directly. Ask them about your coverage for the specific services you need and find out if a prior authorization is required. Knowing the details of your policy upfront will help you avoid unexpected bills.
+You can manage the cost of testosterone therapy by comparing pharmacy prices, checking insurance benefits, requesting an itemized treatment estimate, and asking whether the clinic offers payment options. These steps can help you understand the financial commitment without compromising the medical evaluation and monitoring required for treatment.
 
-### Look into Payment Plans
+### Ask About Lower-Cost Prescription Options
 
-Many medical practices understand that healthcare costs can be a burden and may offer options to make payments more manageable. Don’t hesitate to speak with the office staff about your financial concerns. Some clinics offer in-house payment plans that allow you to pay for your treatment over time. Others might have membership models that bundle services like consultations, lab work, and follow-up appointments for a flat monthly fee. This can often be more affordable and predictable than paying for each service separately, especially if you have a high-deductible insurance plan.
+Ask your clinician whether a lower-cost prescription option is appropriate for your situation. Generic products may cost less than brand-name products, but the choice should depend on the prescribed formulation, dosage, and clinical suitability—not price alone.
+
+There is also an important distinction between a generic prescription and a compounded product. The [ISSWSH guideline](https://pubmed.ncbi.nlm.nih.gov/33792440/) does not recommend compounded testosterone because adequate evidence supporting its efficacy and safety is lacking.
+
+### Compare Pharmacy Prices
+
+The same prescription may have different prices at different pharmacies. Ask pharmacies to quote the same product, strength, quantity, and formulation so you are comparing equivalent prescriptions.
+
+You can ask:
+
+- What is the cash price for the exact prescription?
+- Does the price include any required supplies?
+- Is a generic version available?
+- Are there discount programs or coupons that apply?
+- Will the price change when the prescription is refilled?
+
+A pharmacy discount may reduce medication costs, but it does not necessarily cover consultations, laboratory testing, or follow-up appointments.
+
+### Check Your Insurance Benefits
+
+Contact your insurance company before beginning treatment. Ask whether the medication, office visits, and laboratory tests are covered separately and whether prior authorization is required.
+
+If the insurer does not cover the prescription, ask whether any related services may still be covered. Request written coverage details so you can estimate your likely out-of-pocket expenses.
+
+### Ask About Payment Plans and Itemized Fees
+
+Some clinics may offer payment plans or bundled fees for consultations, testing, and follow-up care. Availability varies by practice, so ask the office directly rather than assuming these options are offered.
+
+Request an itemized estimate that lists:
+
+1. Initial consultation.
+2. Baseline laboratory tests.
+3. Prescription and pharmacy costs.
+4. Follow-up appointments.
+5. Repeat laboratory monitoring.
+6. Any additional clinic or procedure fees.
+
+A written estimate can help you plan your budget and identify charges that may otherwise be overlooked.
+
 
 ## Is It Worth the Investment?
 
@@ -139,14 +234,42 @@ It’s also useful to weigh the cost of therapy against the cost of _not_ treati
 
 [SCHEDULE A CONSULTATION](/contact/)
 
+
 ## Frequently Asked Questions
 
-**How do I know for sure if my testosterone is low?** While symptoms like persistent fatigue and a low sex drive are strong indicators, the only way to know for certain is through a blood test. A specialist will order a comprehensive hormone panel to measure your exact levels. This isn’t a guessing game; this data provides a clear baseline and is the essential first step in creating a treatment plan that is tailored specifically for you.
+### How do I know for sure if my testosterone is low?
 
-**Is testosterone therapy for women safe?** Yes, when it is prescribed and monitored by a qualified medical professional who specializes in hormone health, it is a safe and effective treatment. The key is a personalized approach. Your provider will use regular blood tests to ensure your hormone levels remain in an optimal, healthy range, and they will adjust your dosage as needed. This careful management is what minimizes risks and helps you achieve your wellness goals.
+A blood test can measure your testosterone level, but the result alone cannot determine whether you need testosterone therapy. A healthcare professional should review your symptoms, medical history, and relevant laboratory results. For women being evaluated for HSDD, a low testosterone result by itself does not establish the diagnosis.
 
-**How soon can I expect to feel a difference after starting treatment?** This varies from person to person, as everyone’s body responds differently. Some women report feeling an improvement in their energy levels, mood, and mental clarity within the first few weeks. Other benefits, such as an increase in libido, might take a month or two to become noticeable. The most important thing is consistency, as the effects build over time.
+### Is testosterone therapy for women safe?
 
-**Are there any side effects I should be aware of?** Side effects are not common when your therapy is properly managed and your dosage is correct. However, if the dose is too high, you might experience issues like acne, oily skin, or unwanted hair growth. This is precisely why working with an expert is so important. Regular monitoring allows your doctor to make small adjustments to your treatment plan to prevent these issues and ensure you feel your best.
+Testosterone therapy may be considered for appropriately assessed women when prescribed at physiologic doses and monitored by a qualified healthcare professional. However, long-term safety has not been established, and excessive exposure can cause side effects such as acne, oily skin, and unwanted hair growth. Discuss the potential benefits and risks before starting treatment.
 
-**Why should I see a specialist for this instead of my primary care doctor?** While your primary care doctor is wonderful for your overall health, hormone therapy is a very specialized field. A specialist in women’s sexual health and hormones has dedicated their practice to understanding the intricate balance of the female endocrine system. They have the expertise to interpret complex lab results, customize treatment protocols with precision, and manage your care with a depth of knowledge that ensures you get the safest and most effective results.
+### How soon can I expect to feel a difference after starting treatment?
+
+The response varies between individuals. When testosterone therapy is prescribed for an appropriate clinical indication, your provider should monitor your symptoms and treatment response over time. The ISSWSH guideline recommends stopping treatment if there is no meaningful benefit within six months.
+
+### Are there any side effects I should be aware of?
+
+Yes. Possible side effects include acne, oily skin, increased facial or body hair, and other signs of excessive androgen exposure. More significant androgenic effects may occur if testosterone levels become too high. Appropriate dosing and regular monitoring can help identify problems and guide treatment adjustments.
+
+### Why should I see a specialist for this instead of my primary care doctor?
+
+A healthcare professional experienced in women's sexual health and hormone management can assess the reasons for your symptoms, review relevant laboratory results, discuss whether testosterone therapy is appropriate, and monitor your response. A specialist can also help distinguish HSDD from other medical, psychological, medication-related, or relationship factors that may affect sexual desire.
+
+### Does insurance cover testosterone therapy for women?
+
+Insurance coverage varies by plan, prescription, and medical indication. Some plans may cover certain appointments or laboratory tests while excluding the medication. Contact your insurer to ask about prescription coverage, prior authorization, deductibles, and out-of-pocket costs before beginning treatment.
+
+### What is the most important cost to consider before starting testosterone therapy?
+
+The total cost of care is more important than the medication price alone. Include the initial consultation, prescription, laboratory testing, follow-up appointments, and ongoing monitoring when estimating your budget. Ask your provider for an itemized cost breakdown before agreeing to a treatment plan.
+
+
+## Conclusion
+
+The cost of testosterone therapy for women depends on more than the prescription itself. Medication, consultations, laboratory tests, follow-up appointments, and insurance coverage all contribute to the total expense. Comparing these costs in advance can help you understand the financial commitment and avoid unexpected charges.
+
+However, affordability should not be the only factor in choosing treatment. Testosterone therapy is not a general solution for every menopausal symptom. Current clinical guidance supports its use primarily for appropriately assessed women with hypoactive sexual desire disorder (HSDD), while evidence for other uses remains insufficient. Treatment also requires appropriate dosing and ongoing monitoring.
+
+Before starting therapy, discuss your diagnosis, treatment options, expected benefits, possible risks, and complete costs with a qualified healthcare professional. Understanding both the medical evidence and the financial commitment can help you make a more informed decision about your care.
