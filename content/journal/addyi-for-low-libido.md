@@ -91,6 +91,8 @@ According to the FDA prescribing information:
 
 These precautions are important because the combination can cause a significant drop in blood pressure and fainting.
 
+To explore personalized care for low libido and other sexual health concerns, visit the [Sexual Health & Intimacy service](/services/sexual-health/).
+
 ### Medications That May Interact with Addyi
 
 Addyi is contraindicated with moderate or strong CYP3A4 inhibitors because these medications can increase flibanserin levels and raise the risk of severe hypotension and fainting. It is also contraindicated in people with hepatic impairment.
