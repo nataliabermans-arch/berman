@@ -7,7 +7,7 @@ excerpt: >-
   real solutions to help you understand and improve your sexual well-being.
 category: Sexual Health
 publishedAt: "2019-01-18T00:00:00Z"
-updatedAt: "2026-01-06T05:37:57Z"
+updatedAt: "2026-12-05T05:37:57Z"
 readTime: 17
 wordCount: 4001
 originalUrl: "https://bermansexualhealth.com/lack-of-libido/"
@@ -19,6 +19,15 @@ author: "Dr. Jennifer Berman, MD"
 Let’s be honest: conversations about low sex drive, urinary leakage, or vaginal dryness are not exactly common dinner table topics. For too long, women have been expected to stay silent about these issues, often feeling isolated and believing they just have to live with the discomfort. Dr. Jennifer Berman has dedicated her entire career to changing that narrative. As a leading urologist and sexual health expert, she has created a space where no topic is off-limits. She approaches these sensitive subjects with medical expertise and genuine compassion, reminding you that these are not personal failings but common health concerns with effective, modern solutions.
 
 [SCHEDULE A CONSULTATION](/contact/)
+
+## Quick Summary
+
+- Dr. Jennifer Berman is a urologist with specialized training in female urology, pelvic floor medicine, and sexual health.
+- She co-founded the Female Sexual Medicine Center at UCLA and later served as its director.
+- Her whole-woman approach considers physical health, hormonal changes, emotional well-being, medications, and lifestyle factors.
+- Menopause, low sexual desire, antidepressant-related sexual side effects, and pelvic floor concerns may have multiple contributing causes.
+- Treatment should be based on an individual medical evaluation rather than a one-size-fits-all approach.
+- Hormone therapy, testosterone, and sexual health procedures have specific indications, limitations, and potential risks. No treatment is suitable for everyone.
 
 ## Meet Dr. Jennifer Berman: A Pioneer in Women’s Health
 
@@ -56,39 +65,57 @@ After her influential work at UCLA and in the media, Dr. Berman channeled her pa
 
 Located in the heart of Beverly Hills, the Berman Women’s Wellness Center is where Dr. Berman now offers her full range of specialized services. In this private and supportive setting, she provides one-on-one care for women navigating menopause, sexual health challenges, and other wellness concerns. This practice allows her to build deep, lasting relationships with her patients, ensuring that every treatment plan is as unique as the woman receiving it. It’s here that her vision for a more personal and empowering approach to women’s health truly comes to life.
 
-## The “Whole-Woman” Approach to Wellness
+## The Whole-Woman Approach to Women’s Health
 
-One of the things that truly sets Dr. Berman apart is her “whole-woman” approach to wellness. She understands that a symptom like low libido or pelvic pain isn’t just a physical issue—it’s connected to your emotional state, your hormonal balance, and your overall quality of life. This philosophy means she doesn’t just treat the symptom; she looks at the entire picture to understand the root cause. It’s a comprehensive and empathetic way of practicing medicine that acknowledges the intricate connection between a woman’s physical, emotional, and mental health, ensuring that you feel seen and heard in every aspect of your care.
+A whole-woman approach considers how physical health, hormonal changes, emotional well-being, medications, and lifestyle factors may interact. Rather than assuming that one symptom has a single cause, a clinician evaluates the broader health picture before discussing appropriate care.
 
-### Connecting Physical, Emotional, and Overall Health
+For example, low sexual desire may be associated with menopause-related symptoms, medication side effects, depression, stress, relationship concerns, pain, or other health conditions. Urinary leakage may involve pelvic floor changes, bladder conditions, or other medical factors. The appropriate evaluation depends on the symptoms and each patient's medical history.
 
-Dr. Berman’s whole-woman approach means that your treatment plan is designed to address you as a complete person. For example, she recognizes that hormonal fluctuations during menopause don’t just cause physical discomfort; they can also impact your mood, energy, and confidence. That’s why her Biote Hormone Therapy is tailored to restore balance across the board. Similarly, a treatment like the O-Shot isn’t just about improving sexual response; it’s about restoring intimacy and self-esteem. By connecting the dots between your physical symptoms and your emotional well-being, Dr. Berman provides care that is not only effective but also profoundly validating and life-changing.
+### Connecting Physical, Emotional, and Hormonal Health
 
-## Is Your Brain Your Biggest Sex Organ?
+A woman's health concerns can involve more than one part of her well-being. Menopause-related vaginal dryness, for example, may cause discomfort during sex, while stress, sleep problems, or mood changes may also affect sexual interest.
 
-When Esquire or Oprah needs a quote about sex or sexual well-being, they often turn to Dr. Aline Zoldbrod (aka ” Dr. Z”). The Boston- based relationships and sex expert has gained national recognition for developing her own original theories and innovative interventions to make sexual and relationship problems disappear. Now Dr. Zoldbrod will bring her expertise and wry wisdom to our Bulletin Boards. She’ll answer questions and post observations for us.
+A personalized medical assessment can help identify which factors are relevant and whether treatment is appropriate. Depending on the concern, care may involve medication review, menopause symptom management, pelvic floor evaluation, counseling, or other evidence-based options.
 
----
+No single treatment is suitable for every woman. Hormone therapy, PRP-based procedures, and energy-based treatments have different indications and evidence limitations. Treatment decisions should be based on an individual's symptoms, medical history, preferences, and a discussion of potential benefits and risks.
 
-### How Estrogen Influences Brain Health and Desire
+## How Estrogen Influences Brain Health and Sexual Desire
 
-It turns out the brain really is our most important sex organ, and estrogen plays a starring role in keeping it running smoothly. Think of estrogen as a vital messenger that helps maintain the brain’s intricate communication network, supporting the connections for clear thinking and sharp memory. When estrogen levels decline during menopause, it’s not just in your head if you feel like you’re walking through a fog. This hormonal shift can directly lead to frustrating moments of forgetfulness and difficulty concentrating. It’s a real physiological change, and understanding this is the first step toward feeling like yourself again.
+Estrogen affects several body systems, including the brain, reproductive tissues, and urinary tract. During perimenopause and menopause, changing estrogen levels may contribute to symptoms such as hot flashes, sleep disruption, vaginal dryness, and discomfort during sex. These symptoms can affect daily well-being and may indirectly influence sexual interest.
 
-This brain fog doesn’t just impact your daily tasks; it has a direct line to your sex drive. The same estrogen decline that affects cognitive function can also dampen sexual desire and arousal. When your brain isn’t getting the hormonal support it needs, it’s much harder to get into the right headspace for intimacy. The good news is you don’t have to accept this as your new normal. Addressing the hormonal imbalance through treatments like [Bioidentical Hormone](/services/menopause-hormones/) Replacement Therapy can help manage these symptoms, clearing the mental fog and reigniting desire.
+### Estrogen, Menopause, and Brain Fog
+
+Some women report memory difficulties or trouble concentrating during the menopause transition. Sleep disruption, hot flashes, mood changes, stress, and other health factors may also contribute to these experiences. Brain fog should not automatically be attributed to estrogen levels alone, and persistent or concerning cognitive symptoms deserve an appropriate medical assessment.
+
+### The Connection Between Menopause and Sexual Desire
+
+Estrogen decline can contribute to vaginal dryness and painful intercourse. When intimacy becomes uncomfortable, sexual interest may decrease. However, low desire can have several contributing factors, including medication effects, mental health, relationship circumstances, and other medical conditions.
+
+Treatment depends on the symptoms and their underlying causes. FDA-approved menopause hormone therapy may help some women with symptoms such as hot flashes and vaginal dryness, but it is not a universal treatment for low libido or cognitive concerns.
+
+According to the [FDA](https://www.fda.gov/consumers/womens-health-topics/menopause), menopause hormone therapy should be considered individually, with the type and duration of treatment based on a woman's health history and treatment goals.
+
+Addressing the hormonal imbalance through treatments like [Bioidentical Hormone](/services/menopause-hormones/) Replacement Therapy can help manage these symptoms, clearing the mental fog and reigniting desire.
 
 ## Are Your Antidepressants Affecting Your Sex Drive?
 
-Depression often co-exists with sexual dysfunction, and the medical treatment of depression can further worsen sexual symptoms or cause de-novo sexual dysfunction in a person who did not experience it prior to treatment. There are many drugs that can adversely affect sexual response. Among antidepressants, this effect is commonly observed with selective serotonin reuptake inhibitors (SSRI).
+Yes. Some antidepressants, particularly selective serotonin reuptake inhibitors (SSRIs), can cause sexual side effects in some women. These effects may include reduced sexual desire, difficulty with arousal, delayed orgasm, or difficulty reaching orgasm. Depression itself can also affect sexual function, so the cause may involve the condition, the medication, or both.
 
----
+### How SSRIs Can Affect Sexual Response
 
-### How SSRIs Can Impact Sexual Response
+SSRIs increase serotonin activity in the brain to help treat depression and anxiety. In some people, changes in serotonin signaling can interfere with aspects of sexual response.
 
-If you’re taking an SSRI, you’re prioritizing your mental health—and that’s a powerful, important step. But it can feel frustrating when the medication that helps your mind seems to put a damper on your body. SSRIs work by increasing serotonin levels in the brain, which is great for managing depression and anxiety. However, this same chemical messenger plays a role in sexual function. For some women, this can lead to a decreased interest in sex, difficulty becoming aroused, or trouble reaching orgasm. It’s a well-known side effect, and you are definitely not alone in experiencing it. The key is understanding that you don’t have to simply accept this as your new normal or choose between your mental and sexual wellness.
+Not everyone taking an SSRI experiences these effects, and the type and severity of symptoms can vary. If sexual changes begin after starting a medication or changing its dose, it may be useful to discuss the timing with the prescribing clinician.
 
-### Exploring Solutions for Medication-Induced Low Libido
+### What Can You Do About Medication-Related Sexual Side Effects?
 
-When your antidepressant impacts your sex drive, the first step is often a conversation with your prescribing doctor. But for a more specialized approach, it’s helpful to consult an expert in female sexual health. At our center, Dr. Berman focuses on creating personalized plans that address the root cause of sexual dysfunction. We offer a range of innovative treatments for low libido that can counteract the effects of medication, from balancing hormones with Bioidentical Hormone Replacement Therapy to non-surgical options that enhance sensitivity and arousal. Solutions like the O-Shot or Morpheus 8-V are designed to improve sexual response, helping you reclaim a part of your life that may feel lost, without compromising your mental health treatment.
+Do not stop taking an antidepressant or change its dose without medical guidance. Abruptly stopping some medications can cause withdrawal symptoms or a return of depression or anxiety.
+
+A prescribing clinician can review the medication, the dose, the timing of symptoms, and other possible causes. Depending on the person's mental health needs and medical history, options may include monitoring symptoms, adjusting the treatment plan, or considering a different medication.
+
+A sexual health evaluation may also help identify additional factors, such as menopause-related symptoms, vaginal discomfort, or other medical concerns.
+
+For more information, read [Sexual Side Effects and Potential Treatment Strategies of SSRI Medications for Depression](/sexual-side-effects-potential-treatment-strategies-of-ssri-medications-for-depression/).
 
 ## What Do Sexually Satisfied Women Know?
 
@@ -124,51 +151,79 @@ While Kegels are often recommended for strengthening the pelvic floor, they aren
 
 ## Why Am I Never in the Mood?
 
-According to a recent study, 53 percent of American women are not in the mood. Hypoactive sexual desire disorder (HSDD) is the most common form of female sexual dissatisfaction (FSD) and occurs when there is a persistent lack of desire or absence of sexual fantasies. In other words, you’re rarely in the mood; you neither initiate sex nor seek stimulation.
+A persistent decrease in sexual desire can have several possible causes. Hormonal changes, menopause-related discomfort, depression, anxiety, stress, relationship concerns, certain medications, and other health conditions may all influence sexual interest. A change in desire does not automatically mean that a woman has a sexual desire disorder.
 
 ### Understanding Hypoactive Sexual Desire Disorder (HSDD)
 
-If you find yourself constantly thinking, “I’m just never in the mood,” you are far from alone. This experience has a name: Hypoactive Sexual Desire Disorder, or HSDD. It’s recognized as the most common form of female sexual dissatisfaction and is defined by a persistent lack of desire or the absence of sexual thoughts and fantasies. This isn’t about a temporary dip in interest; it’s a consistent state where you rarely, if ever, feel the urge to initiate sex or respond to a partner’s advances. Understanding that this is a real, diagnosable condition is the first step. There are effective ways to address it, and specialized care can help you explore the underlying causes and find a path back to a fulfilling sexual life. Finding the right treatment for low libido starts with acknowledging the issue and seeking expert guidance.
+Hypoactive sexual desire disorder (HSDD) is a clinical condition involving persistently low or absent sexual desire that causes significant personal distress. A healthcare professional considers the pattern of symptoms, how long they have been present, the level of distress, and possible contributing medical, psychological, medication-related, and relationship factors.
+
+Not every period of low sexual desire is HSDD. Desire can naturally change during different life stages, and some women experience temporary changes without having a diagnosable disorder.
+
+### When Should You Seek an Evaluation?
+
+Consider speaking with a qualified healthcare professional if a change in sexual desire is persistent, distressing, or affecting your quality of life. An evaluation may include a review of your medical history, medications, hormonal and menopause-related symptoms, mental health, and relationship factors.
+
+Treatment should address the factors identified during the assessment rather than assume that every woman needs hormone therapy or a sexual enhancement procedure.
+
+For additional information, read [Women’s Low Sex Drive: What to Do to Fix It](/womens-low-sex-drive-what-to-do-to-fix-it/).
 
 ## A Personalized Approach to Menopause
 
-Menopause is a universal female experience, but your journey through it is entirely unique. The hot flashes your friend experiences might be completely different from the brain fog or mood swings you’re dealing with. This is why a one-size-fits-all approach to menopause management often falls short. Instead of treating symptoms as they appear, a more effective strategy involves looking at the complete picture of your health—physical, emotional, and hormonal. This “whole-woman” approach acknowledges that every aspect of your well-being is interconnected. It moves beyond generic advice and focuses on creating a tailored plan that addresses your specific biological needs, lifestyle, and long-term health goals, ensuring you feel supported and understood every step of the way.
+Menopause affects women differently. Some experience hot flashes and night sweats, while others notice sleep disruption, vaginal dryness, mood changes, or changes in sexual comfort. A personalized approach begins by identifying the symptoms that are affecting a woman's quality of life and reviewing her medical history before discussing treatment.
 
-Dr. Jennifer Berman champions this personalized philosophy, recognizing that your body’s transition requires a plan as unique as you are. By looking at your individual health profile, it becomes possible to anticipate challenges and proactively manage your well-being. This means you don’t have to simply endure the symptoms of hormonal shifts. With a comprehensive strategy, you can maintain your energy, mental clarity, and overall vitality through menopause and beyond. This level of customized care empowers you to take control of your health, making this life stage a time of renewal rather than a period of decline. The goal is to provide you with the precise services you need to thrive.
+[Dr. Jennifer Berman's approach](/) to menopause care focuses on evaluating individual symptoms and considering appropriate medical options. Treatment decisions should account for a woman's health history, preferences, risk factors, and the potential benefits and limitations of available therapies.
 
-### The Menopause Biotype Test Explained
+### Understanding Menopause-Related Symptoms
 
-Imagine if you could get a roadmap for your personal menopause journey. That’s the idea behind the Menopause Biotype Test, a groundbreaking genetic test developed by Dr. Jennifer Berman. Instead of waiting for symptoms to arise, this test helps you and your doctor understand how your unique genetic makeup will likely influence your experience with menopause. It provides insights into how your body may respond to hormonal changes, from the intensity of hot flashes to your risk for bone density loss or cognitive changes. This information allows for a proactive and highly personalized treatment plan, tailored specifically to your body’s needs, helping you prepare for and manage the transition with confidence and clarity.
+Hormonal changes during perimenopause and menopause can contribute to several physical and emotional symptoms. However, not every symptom is caused by declining estrogen, and other medical or lifestyle factors may also need to be considered.
 
-### The Critical Role of Hormone Replacement Therapy (HRT)
+A clinical assessment can help determine whether symptoms are menopause-related and whether hormone therapy or a non-hormonal approach may be appropriate.
 
-For many women, navigating menopause feels like a battle against their own bodies. Hormone Replacement Therapy (HRT) is a powerful tool that can restore balance and alleviate many of the most challenging symptoms. Dr. Berman is a strong advocate for HRT, viewing it as a safe and highly effective way to manage everything from hot flashes and night sweats to vaginal dryness and mood swings. By replenishing the hormones your body is no longer producing, HRT can help you feel like yourself again. It’s not about stopping a natural process but about managing the transition in a way that preserves your quality of life, energy, and overall health, based on a “whole-woman” approach that considers all your needs.
+### The Role of Hormone Replacement Therapy (HRT)
 
-#### Why Dr. Berman Advocates for HRT Access
+Menopausal hormone therapy can help relieve certain symptoms, including hot flashes, night sweats, and vaginal dryness. It may also help prevent bone loss in appropriate patients. However, it is not suitable for everyone, and the potential benefits and risks vary according to a woman's age, medical history, hormone formulation, dose, and route of administration.
 
-Dr. Berman believes that every woman deserves to feel her best as she ages, and that access to proper care shouldn’t be a luxury. She considers access to Hormone Replacement Therapy a “fundamental human right” for women moving through menopause. This conviction comes from a deep understanding of how crucial hormonal balance is for long-term health. It’s not just about managing uncomfortable symptoms; it’s about maintaining cognitive function, protecting bone density, and preserving the energy and productivity that allow you to live a full, vibrant life. Her advocacy is rooted in empowering women to take control of their health and reject the outdated notion that they must simply accept the decline that can accompany hormonal changes.
+The decision to use HRT should be made through an individualized discussion with a qualified healthcare professional. Treatment should be reviewed periodically rather than assumed to be appropriate indefinitely.
 
-#### Bio-Identical Hormones and Testosterone for Women
+### Bioidentical Hormones and Testosterone for Women
 
-When considering HRT, it’s important to know that not all hormones are created equal. Dr. Berman specializes in Bio-Identical Hormone Replacement Therapy (BHRT), which uses hormones that are structurally identical to the ones your body produces naturally. This allows for a more seamless integration and can lead to better outcomes with fewer side effects. Furthermore, treatment often includes testosterone for women, a vital hormone that is often overlooked. Testosterone plays a key role in maintaining energy levels, muscle mass, cognitive function, and, importantly, a healthy libido. By creating a customized BHRT plan that includes the right balance of all your essential hormones, you can address the root cause of your symptoms and truly restore your vitality.
+Bioidentical hormones are designed to have the same molecular structure as hormones naturally produced by the body. Some FDA-approved hormone medications contain bioidentical hormones. Compounded bioidentical hormone preparations are different: they are custom-made by compounding pharmacies and are not FDA-approved in the same way as commercially approved medications.
 
-## Frequently Asked Questions
+According to ACOG, compounded bioidentical menopausal hormone therapy should not routinely be used when FDA-approved options are available because high-quality evidence supporting its safety and effectiveness is lacking: [ACOG: Compounded Bioidentical Menopausal Hormone Therapy](https://pubmed.ncbi.nlm.nih.gov/37856860/).
 
-**What makes Dr. Berman’s “whole-woman” approach different from what my regular doctor offers?** Dr. Berman’s approach recognizes that issues like low libido or hormonal changes aren’t just isolated physical symptoms. She looks at how your physical, emotional, and hormonal health are all connected to understand the root cause of what you’re experiencing. Instead of just prescribing a solution for one problem, she creates a comprehensive plan that considers your entire well-being, ensuring you feel heard and cared for as a complete person.
-
-**My sex drive has disappeared, and I’m not sure why. How can you help identify the cause?** A low sex drive can stem from many factors, including hormonal shifts during menopause, side effects from medications like antidepressants, or other underlying health issues. Dr. Berman specializes in getting to the bottom of it. She conducts a thorough evaluation that looks at your hormonal profile, lifestyle, and medical history to pinpoint the specific reason for your change in desire and then develops a personalized treatment plan to address it directly.
-
-**I’m dealing with menopause symptoms, but I’m hesitant about Hormone Replacement Therapy. What are my options?** It’s completely understandable to have questions about HRT. Dr. Berman specializes in creating customized hormone plans that are not one-size-fits-all. She often uses bio-identical hormones, which are structurally the same as the ones your body naturally produces. Her approach also includes assessing testosterone levels, a key hormone for energy and libido that is often overlooked. This allows for a finely tuned treatment that addresses your specific needs and helps you feel like yourself again.
-
-**Are the treatments for sexual enhancement and vaginal rejuvenation safe and do they require a lot of recovery time?** The innovative treatments offered, like the O-Shot and non-surgical vaginal rejuvenation, are designed to be both safe and convenient. These are minimally invasive procedures performed right in the office. Because they use your body’s own natural healing processes or advanced technology like radiofrequency, they typically involve very little to no downtime, allowing you to return to your normal activities almost immediately.
-
-**I experience urinary leakage, but the idea of surgery is intimidating. Are there non-invasive solutions?** Yes, absolutely. You don’t have to live with leakage or resort to surgery if you don’t want to. Dr. Berman offers effective, non-invasive solutions like Emsella therapy. This treatment uses a specialized chair that strengthens your pelvic floor muscles for you, without any effort on your part. It’s a comfortable, walk-in, walk-out procedure that effectively addresses incontinence by strengthening the core muscles that support your bladder.
-
-## Key Takeaways
-
-- **Treat the root cause, not just the symptom**: A holistic approach recognizes that issues like low desire or pelvic pain are tied to your overall hormonal and emotional health, leading to more effective and lasting solutions.
-- **Don’t settle for discomfort when effective solutions exist**: Many common female health concerns, from incontinence to low sexual satisfaction, can be addressed with modern, non-surgical treatments that improve your quality of life without major downtime.
-- **Your menopause plan should be as unique as you are**: A one-size-fits-all approach doesn’t work. Customized care, including options like Bio-Identical Hormone Replacement Therapy, addresses your specific hormonal needs to preserve your energy and long-term health.
+Testosterone is also sometimes discussed in relation to women's sexual health. However, it is not a general treatment for fatigue, brain fog, or every form of low libido. Evidence supports considering testosterone therapy for selected postmenopausal women diagnosed with HSDD after a comprehensive assessment. A clinician should discuss the potential benefits, limitations, and monitoring requirements before treatment.
 
 [SCHEDULE A CONSULTATION](/contact/)
 
+
+## Frequently Asked Questions
+
+### What makes Dr. Berman’s “whole-woman” approach different from what my regular doctor offers?
+
+Dr. Berman’s whole-woman approach considers physical, hormonal, emotional, and lifestyle factors that may contribute to a woman's symptoms. Instead of focusing on one symptom alone, an evaluation may consider medical history, medications, menopause-related changes, sexual health, and pelvic health to help guide an individualized care plan.
+
+### My sex drive has disappeared, and I’m not sure why. How can you help identify the cause?
+
+A change in sexual desire can have several causes, including menopause-related symptoms, medication side effects, depression, stress, relationship concerns, pain, or other medical conditions. A healthcare professional can review your symptoms, medical history, medications, and relevant health factors to help identify possible causes and discuss appropriate treatment options.
+
+### I’m dealing with menopause symptoms, but I’m hesitant about Hormone Replacement Therapy. What are my options?
+
+You may have both hormonal and non-hormonal treatment options, depending on your symptoms and medical history. A clinician can discuss FDA-approved hormone therapy, non-hormonal medications, and other symptom-specific approaches. Compounded bioidentical hormones should not automatically be considered safer or more effective than FDA-approved treatments. The right choice depends on your individual circumstances.
+
+### Are the treatments for sexual enhancement and vaginal rejuvenation safe and do they require a lot of recovery time?
+
+Safety and recovery depend on the specific procedure, the technology used, and the patient's health. Treatments such as PRP-based procedures and energy-based vaginal treatments have different levels of clinical evidence, potential risks, and limitations. They should not be assumed to be risk-free or effective for everyone. Ask the treating clinician about available evidence, expected outcomes, possible complications, and recovery requirements before deciding.
+
+### I experience urinary leakage, but the idea of surgery is intimidating. Are there non-invasive solutions?
+
+Yes. Some urinary leakage conditions can be managed without surgery, depending on the underlying cause and severity. Treatment options may include pelvic floor muscle training, lifestyle changes, bladder training, medication, or selected device-based treatments. A medical evaluation can help determine which approach is appropriate for your symptoms.
+
+## Conclusion
+
+Women's health concerns such as low sexual desire, menopause-related symptoms, vaginal discomfort, and urinary leakage deserve thoughtful medical attention. These symptoms can have different causes, and understanding the underlying factors is an important part of choosing appropriate care.
+
+Dr. Jennifer Berman's work in female urology and sexual medicine has helped bring greater attention to concerns that women may otherwise hesitate to discuss. Her whole-woman approach emphasizes considering physical, hormonal, emotional, and lifestyle factors when evaluating women's health concerns.
+
+There is no single treatment that works for every woman. A personalized medical assessment can help clarify the available options, their potential benefits, and their limitations.
+
+To learn more about the available care options, visit the [Sexual Health & Intimacy program](/services/sexual-health/).
