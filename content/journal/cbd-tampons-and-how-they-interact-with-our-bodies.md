@@ -7,7 +7,7 @@ excerpt: >-
   benefits, safety tips, and what to look for in a quality CBD tampon.
 category: Sexual Health
 publishedAt: "2019-05-31T00:00:00Z"
-updatedAt: "2026-01-13T05:38:22Z"
+updatedAt: "2026-12-05T05:38:22Z"
 readTime: 14
 wordCount: 3134
 featuredImage: "https://bermansexualhealth.com/wp-content/uploads/2023/02/cbd-tampons.jpg"
@@ -16,7 +16,17 @@ originalUrl: >-
 author: "Dr. Jennifer Berman, MD"
 ---
 
-Let’s start by clearing up a common misconception. Though they’re widely known as CBD tampons, these products aren’t actually tampons at all—they’re vaginal suppositories. They aren’t designed to absorb menstrual fluid. Instead, their purpose is to dissolve and deliver CBD directly to the vaginal tissue for localized relief from pain and inflammation. This distinction is important for understanding how they function and managing your expectations. We’ll break down the science behind how these suppositories may help with cramps, discuss what to look for in a quality product, and explain why they are a tool for symptom management, not a cure for underlying conditions.
+CBD vaginal suppositories are designed to soften or dissolve after insertion, releasing their ingredients into the vaginal environment. However, the exact absorption process and the extent to which vaginally administered CBD affects menstrual pain are not yet fully understood.
+
+CBD is being investigated for its possible interaction with the body's endocannabinoid system (ECS). This system contains receptors and signaling molecules involved in several physiological processes, including pain perception and inflammation.
+
+Researchers are interested in whether cannabinoids could influence processes associated with menstrual discomfort. However, the proposed biological mechanisms do not establish that vaginal CBD products reliably reduce uterine contractions or provide consistent pain relief.
+
+Individual responses may also differ depending on the product formulation, amount of CBD, underlying health condition, and other individual factors.
+
+For this reason, CBD suppositories should not be considered a proven treatment for menstrual cramps, endometriosis, or other causes of pelvic pain.
+
+They may be marketed as symptom-management products, but their effectiveness and safety require further clinical investigation.
 
 Gretchen, a 30-year-old from Santa Monica, had suffered from excruciating cramps and pelvic pain for years. Then, about five years ago, she was diagnosed with endometriosis — a painful condition where tissue that makes up the uterine lining grows outside the uterus. She tried everything to soothe the pain ― ibuprofen, topical CBD oils, even smoking weed — but nothing could lower her pain from an eight out of ten, she said. Then she came across a company that sold menstrual CBD suppositories, or CBD “tampons,” as they’re often nicknamed. She bought a pack and gave them a whirl, and to her surprise her pelvic pain miraculously disappeared — at least for a couple of hours. What are CBD suppositories, exactly? Suppositories are small round or cone-shaped pills placed in the vagina. Once inside, the medication begins to dissolve and is absorbed by the body. CBD suppositories are suppositories that list CBD as an ingredient. CBD is a nonintoxicating (doesn’t get you high!) compound in the cannabis plant that has a long list of benefits. These include:
 
@@ -24,19 +34,116 @@ Gretchen, a 30-year-old from Santa Monica, had suffered from excruciating cramps
 - reduced inflammation
 - reduced stress
 
-**How Do CBD suppositories work?** The tiny, cylinder-shaped CBD suppository is inserted into the vagina, similar to how you would insert a tampon without an applicator. Most are made with hemp oil, cocoa butter, and coconut oil, which allow the suppository to soften and melt once it is inside your body. From there, the CBD is absorbed into the bloodstream via the mucosa in the vagina- which is actually very absorbent, much like the lining of your mouth or your gut, according to Dr. Jennifer Berman, a urologist and sexual health expert based in Los Angeles. Because the CBD is applied directly to the vagina, it can begin working on the area and immediately. Now, it’s still somewhat of a mystery exactly how CBD interacts with our bodies. Experts believe that CBD effects our endocannabinoid system, a complex network of receptors in the body that help regulate the nervous system, immune system and the body’s organs. This process could reduce inflammation, pain and alleviate anxiety. Though the endocannabinoid system is located throughout our body its most prevalent in our reproductive system (ovaries, uterus, and  fallopian tubes etc.). This could be why the CBD suppository seem to really be helping people’s pelvic pain- from menstrual cramps and painful sex to endometriosis, vulvodynia, and fibromyalgia, according to Felice Gersh, a board certified OBGYN and founder of the integrative Medical Group in Irvine, CA. “I really do think that it’s reducing the inflammatory response and the contractions of the uterus, but we definitely need more data,” Gersch said. Not everyone will have the same response. Georgia brooks, a 29 year old comedian based in Los Angeles said she was hoping the products couldalleviate the stabbing cramps and nausea that came with her period each month. But her body didn’t respond to the Suppository and in her cramps raged on. Your response to the CBD depends on your own endocannabinoid system along with the condition you’re dealing with. It’s like how everybody responds to medications in different ways. “Some people can take one Tylenol, some people need 3 Advil’s, people all have different abilities to respond to different drugs”, explained Rosemary Mazanet, a board-certified hematologist, oncologist and chief scientific officer of the medical cannabis company Columbia Care. “As a result, some people may require a higher or lower dose to have the same effect as someone else”, Mazanet added. The CBD  depositories did nothing for the patient Brooks menstrual cramps but she was able to discover they did help with pain experienced during sex. “I eventually decided to use one before sex and it was dope. I had just had sex the day before, after being sick and going without sex for a week and a half, so I was a little sore and the CBD Suppository changed the game,” Brooks said. CBD is, after all, thought to be an anti inflammatory. As a result, it can relax the muscles in the [pelvic floor](/services/pelvic-urinary/), Berman said, making penetrative sex less painful period not to mention, the other ingredients typically used in the suppositories- like coconut oil- help soothe and lubricate the vagina. That said, CBD suppository’s may pose some risks for certain women. Certain medical experts suspect that CBD could mess with how well your other medications- such as anti anxiety medication or antibiotics- work period in addition, anything that could potentially throw off the chemical balance inside your vagina may up your chances of getting an infection, according to Planned Parenthood. Lastly, women who are pregnant, or actively trying to be, should definitely steer clear of CBD suppository’s, Gersch said. CBD and any form could potentially interfere with sperm function along with the development of your baby. **What should you look for in a CBD Suppository?** There can be murkiness around the legality of CBD and whether it’s allowed depends on your state. It’s important to check your specific laws to avoid any issues. Most consumer CBD products are also no regulated by the Food and Drug administration, which means the CBD market is sort of a free-for-all. Consequently, it’s up to you to sift through your options and find a product you trust, Berman said. There are tons of brands selling CBD suppositories right now, which contain different amounts of CBD ranging from doses like 25 milligrams to 100 milligrams. Most health experts suggest using a product that’s entirely organic and made with full spectrum hemp. They also recommend knowing where the hemp comes from. Berman suggested looking at websites such as Fleur Marché and Miss Grass. Which curate product recommendations and show where the hemp was grown, how it’s cultivated and how it’s distilled. If you’re confused about what dose to go with, experts recommend starting small and building up overtime period because we don’t have too much data on dosing, it’s best to err on the side of caution. “The mantra of using CBD and hemp products- or any cannabis product- is start low and go slow,” Gersch said. The last thing you’d want is to put some really high concentrate product in the vagina she added always do your research and try to know exactly what it is that you are putting in your body.
+## Quick Summary
+
+- CBD tampons are commonly marketed products, but many are actually vaginal suppositories rather than traditional menstrual tampons.
+- Vaginal CBD suppositories are designed to dissolve and release their ingredients inside the vagina rather than absorb menstrual blood.
+- CBD interacts with the body's endocannabinoid system, but exactly how vaginal CBD affects menstrual pain is not yet fully understood.
+- Early research has reported potential improvements in menstrual pain, but larger and more rigorous clinical studies are needed to confirm effectiveness.
+- CBD products may vary in quality, potency, and purity, making transparent ingredient information and independent laboratory testing important.
+- CBD may interact with medications and carries potential safety concerns, particularly during pregnancy and breastfeeding.
+- Persistent or severe pelvic pain requires medical evaluation because CBD products do not diagnose or treat underlying conditions such as endometriosis.
+
+Research from a [2024 study published](https://www.sciencedirect.com/science/article/pii/S2949838423000452) in the Journal of Endometriosis and Uterine Disorders reported reduced menstrual pain among participants using a CBD-infused tampon. However, the findings should be interpreted cautiously because the study involved a relatively small participant group.
+
+## How Do CBD Suppositories Work?
+
+CBD vaginal suppositories are designed to soften or dissolve after insertion, allowing their ingredients to come into contact with vaginal tissue. However, the amount of CBD absorbed into the body and the time required for any potential effect have not been adequately established.
+
+### Vaginal Absorption and the Endocannabinoid System
+
+The vaginal lining contains mucosal tissue that can absorb certain substances. However, this does not establish how much CBD enters the bloodstream after vaginal administration or how much reaches surrounding pelvic tissues.
+
+CBD interacts with the body's endocannabinoid system, which is involved in processes such as pain signaling, inflammation, and nervous system activity.
+
+Researchers are investigating whether this interaction could influence menstrual discomfort and other pelvic pain symptoms. Nevertheless, the precise mechanisms through which vaginally administered CBD might affect these symptoms remain uncertain.
+
+### Individual Responses to CBD
+
+People may respond differently to CBD products. Individual responses can depend on factors such as product formulation, cannabinoid concentration, health conditions, and other medications.
+
+Some users have reported improvements in menstrual discomfort or pain during sexual activity, while others have not experienced noticeable relief.
+
+Personal experiences should not be treated as proof of clinical effectiveness. A product that appears helpful to one person may not provide the same results for someone else.
+
+### Potential Benefits and Limitations
+
+CBD vaginal suppositories have been investigated for their possible role in managing menstrual pain and related discomfort.
+
+However, evidence remains limited, and findings from individual studies cannot establish effectiveness for every pelvic pain condition.
+
+CBD suppositories should not be considered an established treatment for endometriosis, vulvodynia, or other chronic pelvic pain conditions.
+
+### Potential Medication Interactions and Other Concerns
+
+CBD may interact with certain medications. Its effects on vaginal tissue and the long-term safety of repeated vaginal use also require further investigation.
+
+People should discuss potential interactions and product suitability with a qualified healthcare professional before use.
+
+Pregnant and breastfeeding individuals should avoid CBD products because their safety during these periods has not been established.
+
+Women experiencing pelvic discomfort may also benefit from learning about available [Pelvic & Urinary Health services](/services/pelvic-urinary/).
+
+## What Should You Look for in a CBD Suppository?
+
+When evaluating a CBD suppository, check its complete ingredient list, stated CBD concentration, manufacturing information, and independent laboratory testing. These details can help you understand what the product contains, although they cannot establish that it is clinically effective or completely safe.
+
+### CBD Content and Ingredient Transparency
+
+CBD suppositories may contain different amounts of cannabidiol. The stated milligram amount should be clearly identified so consumers can understand the quantity of CBD in each product.
+
+Check whether the manufacturer identifies:
+- The amount of CBD per suppository
+- Other cannabinoids, including THC, if present
+- The complete list of carrier ingredients
+- The source of the hemp used
+- Manufacturing and quality-control information
+
+Do not assume that a product is THC-free, organic, or medical-grade simply because its packaging uses these descriptions.
+
+### Third-Party Laboratory Testing
+
+An independent Certificate of Analysis (COA) can provide information about a product's cannabinoid content and certain tested contaminants.
+
+Before choosing a product, check whether its laboratory report:
+- Identifies the tested product and batch
+- Confirms the reported cannabinoid concentration
+- Includes relevant contaminant testing
+- Comes from an identifiable independent laboratory
+
+Laboratory testing can improve transparency, but it does not prove that a vaginal CBD product is effective or suitable for every individual.
+
+### CBD Dosage and Medical Guidance
+
+There is no universally established vaginal CBD dosage for menstrual pain. Research has used different formulations and amounts, so the results of one product cannot automatically be applied to another.
+
+Avoid assuming that a higher CBD concentration will provide better relief. Discuss potential risks, medication interactions, and the suitability of a product with a qualified healthcare professional before using it.
+
+According to the [FDA's information about CBD products](https://www.fda.gov/consumers/consumer-updates/what-you-need-know-and-what-were-working-find-out-about-products-containing-cannabis-or-cannabis), CBD products can vary in quality, and the agency identifies concerns involving product safety, drug interactions, and unproven health claims.
 
 ## What Are CBD Tampons?
 
-### How Do CBD Tampons Work?
+CBD tampons are commonly marketed products designed to deliver cannabidiol (CBD) into the vaginal area, but many products described by this name are actually vaginal suppositories rather than traditional menstrual tampons.
 
-#### Functional Design and Materials
+Traditional tampons absorb menstrual fluid, whereas vaginal suppositories are designed to dissolve after insertion and release their ingredients inside the vagina.
 
-First, let’s clear up a common misconception. Though often called “CBD tampons,” these products are technically vaginal suppositories. They aren’t designed to absorb menstrual fluid. Instead, think of them as small, cylinder-shaped capsules that you insert like a tampon without an applicator. Most are crafted from a base of cocoa butter, coconut oil, and hemp oil. This combination allows the suppository to gently soften and melt from your body heat once inside. As it dissolves, the active ingredients, including CBD, are released and absorbed directly through the highly permeable vaginal tissue, delivering targeted relief right where you need it most.
+### Functional Design and Materials
+
+CBD vaginal suppositories are generally made using a base that helps the product soften or dissolve after insertion. Depending on the formulation, ingredients may include cocoa butter, coconut oil, or other carrier substances.
+
+Once the suppository dissolves, its ingredients come into contact with the vaginal tissue. However, the amount of CBD absorbed, how quickly absorption occurs, and how much reaches surrounding tissues have not been sufficiently established for these products.
+
+Therefore, direct vaginal application should not automatically be interpreted as guaranteed localized pain relief.
 
 ### CBD Formula and Composition
 
-The effectiveness of these suppositories hinges on their formula. Reputable brands use a carefully selected mix of cannabinoids, which are compounds found in the cannabis plant. You’ll often see CBD (cannabidiol), CBA, and CBG listed, all of which are non-psychoactive, meaning they won’t make you feel high. Crucially, these products contain no THC, the compound responsible for the “high” associated with marijuana. The CBD used is typically medical-grade and can be quite potent, sometimes as high as 30%. This high concentration is intended to provide powerful, localized effects without the systemic impact of ingesting CBD orally.
+Cannabidiol (CBD) is a naturally occurring compound found in cannabis and hemp plants. Unlike THC, CBD does not typically produce the intoxicating effects associated with marijuana.
+
+Some CBD products may contain additional cannabinoids, including CBG and CBDA. However, the actual ingredients and cannabinoid concentrations depend on the individual product.
+
+Consumers should not assume that every CBD suppository is THC-free or contains a medical-grade CBD formulation. Product labels and independent laboratory reports should be checked to understand the actual composition.
+
+The distinction between CBD, THC, and other cannabinoids is important when evaluating the ingredients and potential effects of these products.
 
 ## The Science Behind CBD Tampons for Period Pain
 
@@ -44,7 +151,18 @@ So, how does placing a CBD suppository inside the vagina actually help with cram
 
 ### Clinical Study Findings on Pain Reduction
 
-While personal stories are powerful, scientific research is beginning to back them up. A recent clinical study looked specifically at the effectiveness of CBD-infused tampons for primary dysmenorrhea—the medical term for period pain. The results were promising, showing that users experienced a significant reduction in their pain levels. Beyond just being effective, the study also noted that participants generally found the products easy to use and acceptable for managing their symptoms. This kind of research is a critical step in moving CBD from a wellness trend to a scientifically supported option for menstrual relief.
+Clinical research has reported promising findings regarding CBD-infused products for menstrual pain, but the available evidence is still limited.
+
+A study published in the Journal of Endometriosis and Uterine Disorders in 2024 evaluated a cannabidiol-infused tampon for primary dysmenorrhea. The study included 63 participants who completed the research over three consecutive menstrual cycles.
+
+The researchers reported statistically significant reductions in menstrual pain during the first and third months. Less than 5% of participants experienced product-related irritation, while approximately 37% to 40% reported improvements in vaginal dryness.
+
+Although these findings are encouraging, the study involved a relatively small participant group and does not establish that every CBD vaginal suppository will produce the same results.
+
+Further larger and more rigorous clinical studies are necessary to confirm effectiveness, determine appropriate formulations, and evaluate long-term safety.
+
+Source: [Efficacy and usability of a cannabidiol-infused tampon for the relief of primary dysmenorrhea — Journal of Endometriosis and Uterine Disorders](https://www.sciencedirect.com/science/article/pii/S2949838423000452).
+
 
 ### Additional Reported Benefits
 
@@ -64,7 +182,27 @@ In response to the lack of federal guidelines, trustworthy brands have set their
 
 ### Who Should Avoid CBD Tampons?
 
-While many people can use CBD products without issue, they aren’t for everyone. It’s especially important to exercise caution if you are pregnant, breastfeeding, or actively trying to conceive. The effects of CBD on fetal development and infants are not yet fully understood, so most medical professionals advise against its use during these times. As with any new supplement or wellness product, the smartest first step is to have a conversation with your doctor. They can help you weigh the potential benefits against any personal health risks.
+## Who Should Avoid CBD Tampons?
+
+People who are pregnant or breastfeeding should avoid CBD products because their potential effects on fetal development and breastfed infants are not sufficiently understood. People taking prescription medications or managing existing health conditions should also seek medical advice before considering CBD suppositories.
+
+### Pregnancy and Breastfeeding
+
+CBD safety during pregnancy and breastfeeding has not been adequately established. The FDA strongly advises against using CBD in any form during these periods because of potential risks to the developing fetus and breastfed infant.
+
+### People Taking Medications
+
+CBD can interact with certain medications and may change how they work. These interactions can potentially increase adverse effects or reduce the effectiveness of other treatments.
+
+Anyone taking prescription medicines, including medications for anxiety or other health conditions, should discuss possible interactions with a healthcare professional before using CBD.
+
+### People With Persistent Pelvic Pain
+
+Women experiencing severe, recurring, or unexplained pelvic pain should seek medical evaluation rather than relying exclusively on CBD suppositories.
+
+Conditions such as endometriosis may require specific diagnosis and treatment. A product intended for temporary symptom relief should not replace an appropriate medical assessment.
+
+[FDA strongly advises](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding) against CBD use during pregnancy and breastfeeding. The agency also identifies potential drug interactions and other safety concerns associated with CBD products.
 
 ## Choosing a Brand: What to Look For
 
@@ -88,19 +226,41 @@ Once you have a diagnosis, you can explore a full spectrum of treatment options 
 
 ## Frequently Asked Questions
 
-**Will using a CBD suppository make me feel high?** Not at all. The CBD used in these suppositories is derived from hemp and is non-psychoactive. Reputable products are specifically formulated to contain no THC, which is the compound in cannabis responsible for the “high” feeling. The goal of these suppositories is to provide localized relief in your pelvic region, not to create a psychoactive effect.
+### Will using a CBD suppository make me feel high?
 
-**Can I use a CBD suppository at the same time as a regular tampon?** Yes, you can. Since these suppositories are not designed to absorb menstrual blood, they can be used alongside a tampon or menstrual cup. You would simply insert the suppository first, followed by your preferred period product. The suppository will dissolve and absorb into the vaginal tissue to help with cramps, while your tampon handles the menstrual flow.
+CBD itself is not generally associated with the intoxicating effects produced by THC. However, not every CBD product is guaranteed to be THC-free. Check the ingredient label and independent laboratory report to understand the actual cannabinoid content.
 
-**Why use a suppository instead of just taking CBD oil by mouth?** The main advantage of a suppository is targeted, localized relief. When you ingest CBD orally, it has to go through your digestive system before entering your bloodstream, which can take longer and result in a less concentrated effect. A vaginal suppository dissolves right where you need it, delivering the CBD directly to the dense network of cannabinoid receptors in your pelvic region for faster and more focused results.
+### Can I use a CBD suppository at the same time as a regular tampon?
 
-**How do I know if a brand is safe and trustworthy?** Because the CBD market isn’t strictly regulated, you have to be your own advocate. Look for brands that are transparent about their practices. A trustworthy company will provide third-party lab results, often called a Certificate of Analysis (COA), which verifies the product’s potency and purity. Also, seek out products made with organic, full-spectrum hemp and check where the hemp is grown to ensure quality.
+The safety and effectiveness of using a vaginal CBD suppository together with a regular tampon have not been adequately established. Although they serve different purposes, consumers should not assume that combining them is safe or that a tampon will not affect the suppository's intended use. Follow the product instructions and consult a healthcare professional.
 
-**What if I try them and my pain doesn’t go away?** It’s important to remember that CBD suppositories are a tool for managing symptoms, not a cure for underlying medical conditions. Everyone’s body chemistry is different, and what works for one person may not work for another. If you try them and don’t find relief, or if your pelvic pain is severe or chronic, it’s a strong sign that you should consult a specialist to get a proper diagnosis and explore more comprehensive treatment options.
+### Why use a suppository instead of just taking CBD oil by mouth?
 
-## Key Takeaways
+A vaginal suppository and oral CBD oil use different administration routes. However, there is insufficient clinical evidence to establish that vaginal CBD provides faster, stronger, or more concentrated pain relief than oral CBD. Their absorption and effects may differ depending on the formulation and individual factors.
 
-- **Know the Difference: Suppository vs. Tampon**: These products are vaginal suppositories designed to melt and deliver localized CBD for pain relief; they are not traditional tampons and do not absorb menstrual fluid.
-- **Quality and Transparency Are Non-Negotiable**: The CBD market is largely unregulated, so the responsibility for safety falls on you. Prioritize brands that are transparent about their sourcing, use organic ingredients, and provide third-party lab reports to verify their claims.
-- **A Tool for Relief, Not a Cure for Pain**: CBD suppositories can be effective for managing temporary discomfort, but they don’t address the root cause of chronic pelvic pain. Persistent symptoms always require a specialist’s diagnosis for effective, long-term treatment.
+### How do I know if a brand is safe and trustworthy?
+
+Check the complete ingredient list, CBD concentration, hemp source, and manufacturing information. Look for an independent Certificate of Analysis (COA) that identifies the product batch and reports cannabinoid content and relevant contaminant testing. Third-party testing improves transparency but does not prove that a product is clinically effective or completely safe.
+
+### What if I try them and my pain doesn’t go away?
+
+CBD suppositories do not have established effectiveness for every type of menstrual or pelvic pain. If your pain continues, becomes severe, or interferes with daily activities, consult a healthcare professional to investigate possible underlying causes rather than relying exclusively on CBD products.
+
+### Can I use CBD suppositories during pregnancy or breastfeeding?
+
+No. The FDA strongly advises against CBD use during pregnancy and breastfeeding because its potential effects on fetal development and breastfed infants are not sufficiently understood.
+
+## Conclusion
+
+CBD tampons are commonly discussed as an option for menstrual discomfort, but many products marketed under this name are actually vaginal suppositories designed to release CBD inside the vagina.
+
+Research has reported potential improvements in menstrual pain, and some users have described relief from pelvic discomfort. However, the available clinical evidence remains limited, and individual responses may vary. More rigorous research is needed to establish the effectiveness, appropriate dosage, and long-term safety of vaginal CBD products.
+
+Product quality is another important consideration. Consumers should examine ingredient lists, CBD concentrations, hemp sourcing, and independent laboratory reports before considering these products. CBD may also interact with medications, and it should be avoided during pregnancy and breastfeeding.
+
+Most importantly, CBD suppositories should not replace medical evaluation for persistent or severe pelvic pain. Conditions such as endometriosis may require specific diagnosis and treatment.
+
+[Dr. Jennifer R. Berman](/), a urologist and sexual health specialist, is associated with the discussion of women's pelvic and sexual health. Women experiencing persistent discomfort should consider an appropriate medical consultation to understand the cause of their symptoms and available treatment options.
+
+For additional information about women's sexual health and available care, explore the [Sexual Health & Intimacy service](/services/sexual-health/).
 
