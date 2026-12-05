@@ -7,7 +7,7 @@ excerpt: >-
   contraception Beverly women can trust for safe, timely pregnancy prevention.
 category: Menopause & Hormones
 publishedAt: "2019-07-16T00:00:00Z"
-updatedAt: "2025-12-31T05:39:44Z"
+updatedAt: "2026-12-05T05:39:44Z"
 readTime: 10
 wordCount: 2222
 featuredImage: "https://bermansexualhealth.com/wp-content/uploads/2023/02/Plan-B-One-Step.jpg"
@@ -19,25 +19,55 @@ A moment of contraceptive failure doesn’t have to become a crisis. Emergency c
 
 When normal methods of birth control fail, it’s best to have an emergency backup ready at hand. Enter Plan B: the emergency contraception pill, also known as the “morning after” pill. If a condom breaks or you’re otherwise worried about unprotected sex, Plan B will prevent 75-89% of unplanned pregnancies if taken in the three days after sex.
 
+## Quick Summary
+
+- Emergency contraception can reduce the chance of pregnancy after unprotected sex or contraceptive failure.
+- Plan B One-Step contains levonorgestrel and works mainly by delaying or preventing ovulation.
+- Take Plan B as soon as possible, preferably within 72 hours. Other emergency contraception options, including ulipristal acetate and a copper IUD, can be used within five days.
+- Plan B is available over the counter in the United States. Ulipristal acetate requires a prescription, while a copper IUD must be placed by a healthcare professional.
+- Emergency contraception does not end an existing pregnancy and does not protect against sexually transmitted infections.
+- Emergency contraception is a backup method, not a replacement for ongoing birth control.
+- A healthcare professional can help you understand the available options and choose an appropriate regular contraceptive method.
+
 ## Is It Safe to Take Plan B?
 
-Plan B works by releasing a hormone called levonorgestrel, a lab-made version of progesterone, into your body to delay ovulation and prevent implantation of any eggs into the uterine wall. It may have mild side effects such as an upset stomach or dizziness, but the most common is a change in your period, which may become lighter or heavier, or occur off its normal schedule. Though Plan B should not be used regularly or long-term, it is perfectly safe for occasional pregnancy prevention. According to Dr. Jennifer Berman, “Almost half of women surveyed have taken Plan B, or another form of emergency contraception.” For more information on Plan B, see the full article at https://bestlifeonline.com/how-plan-b-works/ or visit Berman Sexual Health to discuss pregnancy prevention with Dr. Berman, a recognized expert in women’s sexual health.
+Yes. Plan B One-Step is generally safe for occasional emergency pregnancy prevention when used as directed. It contains levonorgestrel, a synthetic form of the hormone progestin, which works primarily by delaying or preventing ovulation. It does not end an existing pregnancy and is not intended to replace regular contraception.
+
+Some people experience temporary side effects, including nausea, dizziness, headache, abdominal discomfort, or changes in their next menstrual period. Your period may arrive earlier or later than expected or be lighter or heavier than usual. These changes generally resolve without long-term effects.
+
+According to the FDA, Plan B One-Step is a nonprescription emergency contraceptive intended for use after unprotected sex or contraceptive failure. It is a backup method, not a regular birth control method.
+
+For more information about emergency contraception and personalized women's sexual health care, explore [Berman Sexual Health's clinical services](/services/sexual-health/).
 
 ### How Long Do You Have to Take Plan B?
 
-When it comes to taking Plan B, the sooner, the better. For the highest level of effectiveness, you should take Plan B One-Step within 72 hours (three days) of unprotected sex. Acting within this timeframe gives you the best chance of preventing an unplanned pregnancy. However, you do have a slightly larger window than many people realize. According to Yale Health, emergency contraception can still be taken up to 120 hours (five days) after intercourse. It’s crucial to remember that its effectiveness decreases with each day that passes. If you find yourself needing guidance on contraception or have questions about your options, speaking with a women’s health expert can provide clarity and support for your specific needs.
+Take Plan B as soon as possible after unprotected sex or contraceptive failure. The FDA recommends taking levonorgestrel emergency contraception within 72 hours (three days). Although some evidence suggests it may still reduce pregnancy risk when taken later, it becomes less effective as time passes.
+
+Other emergency contraception options have a five-day window. Ulipristal acetate can be used within 120 hours, and a copper IUD may also be placed within five days. These options may be more appropriate depending on how much time has passed and individual circumstances.
+
+According to the [CDC's emergency contraception guidance](https://www.cdc.gov/contraception/hcp/usspr/emergency-contraception.html), emergency contraceptive pills should be taken as soon as possible within five days of unprotected intercourse. Ulipristal acetate has been observed to be more effective than levonorgestrel during days three to five.
+
+If you are unsure which option is appropriate, contact a healthcare professional or pharmacist promptly rather than delaying care.
 
 ## Where to Get Emergency Contraception
 
-When you need emergency contraception, time is of the essence. Fortunately, you have a few reliable options for getting it quickly. The most common choice is purchasing it over-the-counter at your local pharmacy or drugstore. Most major chains carry Plan B or its generic equivalents, and you don’t need a prescription to buy it. However, if you’re looking for guidance or want to discuss other options, seeking professional medical advice is a great step. Knowing where to turn can give you peace of mind and ensure you get the care you need without delay, allowing you to make an informed decision about your health in a timely manner.
+You can get emergency contraception from pharmacies, healthcare providers, urgent care centers, and sexual health clinics. The best place to start depends on which method you need and how much time has passed since unprotected sex.
+
+Plan B One-Step and generic levonorgestrel emergency contraceptive pills are available over the counter in the United States without a prescription. If you need ulipristal acetate, a prescription is required. A copper IUD must be inserted by a qualified healthcare professional.
+
+Because emergency contraception is time-sensitive, contact a pharmacy or healthcare provider as soon as possible. Ask whether the method you need is available before traveling.
 
 ### Urgent Care Centers
 
-If your regular doctor’s office is closed or you can’t get a timely appointment, an urgent care center is an excellent resource. These clinics are set up to handle immediate medical needs that aren’t life-threatening. According to Centers Urgent Care, these centers can prescribe various forms of birth control, including the morning-after pill. This makes them a convenient and fast option when you need a prescription or professional advice right away. You can walk in, speak with a healthcare provider, and leave with a plan, often in less time than it would take to get an appointment elsewhere.
+An urgent care center may be able to provide medical guidance, prescribe emergency contraception when appropriate, or help you identify a nearby location that offers the method you need. Services vary by clinic, so call ahead to confirm availability.
+
+Urgent care can be particularly useful when your regular healthcare provider is unavailable. However, do not assume every center stocks emergency contraceptive pills or provides IUD insertion.
 
 ### Your Local OB/GYN or Sexual Health Clinic
 
-Your OB/GYN or a specialized sexual health clinic is another fantastic place to get emergency contraception. These providers offer a supportive and knowledgeable environment where you can discuss your situation confidentially. Clinics like HealthQ emphasize creating a safe space for discussing all aspects of sexual health. For women in the Los Angeles area, a dedicated expert like Dr. Jennifer Berman can provide not only emergency options but also long-term guidance on your overall sexual and urinary tract health. Building a relationship with a trusted provider ensures you have someone to turn to for all your health questions and needs.
+An OB/GYN or sexual health clinic can help you understand the available emergency contraception methods and determine which option may be appropriate based on timing, medical history, and individual circumstances.
+
+A healthcare professional can also discuss what to do after taking emergency contraception and how to choose an ongoing birth control method. Dr. Jennifer Berman provides women's sexual health care through her Beverly Hills practice.
 
 ## Beyond the Morning-After Pill: Other Birth Control Options
 
@@ -61,37 +91,66 @@ If you are certain that you do not want to have children in the future, permanen
 
 ## How to Access Birth Control and Sexual Health Services
 
-Taking charge of your sexual health starts with finding the right care, but that can sometimes feel like a challenge. The key is to find a provider and a clinic that not only offers the services you need but also makes you feel comfortable, heard, and respected. Modern healthcare offers more flexibility than ever, with options ranging from in-person visits to telehealth consultations. Prioritizing your needs and seeking out a supportive environment will empower you to ask questions openly and make the best decisions for your body. Your health is personal, and your healthcare experience should be, too.
+Accessing birth control and sexual health services starts with finding a qualified provider or clinic that can explain your options and address your concerns. Depending on the service you need, care may be available through an OB/GYN, primary care provider, sexual health clinic, pharmacy, or telehealth appointment.
+
+If you need emergency contraception, prioritize timely access rather than waiting for a routine appointment. Plan B and generic levonorgestrel pills are available over the counter in the United States, while other options may require a prescription or an in-person procedure.
 
 ### Finding a Provider Who Fits Your Needs
 
-The relationship you have with your healthcare provider is fundamental to your well-being. It’s essential to find someone who provides excellent, evidence-based care while respecting your personal choices and privacy. This is especially true when it comes to sensitive topics like sexual health. A great provider listens without judgment and partners with you to create a personalized care plan. At practices like Dr. Jennifer Berman’s, the focus is on a comprehensive and individualized approach to women’s wellness, ensuring that your unique health concerns are addressed with expertise and compassion in a supportive setting.
+Choose a healthcare provider who listens to your concerns, explains available options, and considers your medical history and preferences. This is particularly important when discussing contraception, sexual health, and reproductive decisions.
 
-#### Telehealth and Same-Day Appointments
+A provider can help you understand the differences between emergency contraception methods and discuss an ongoing birth control plan if you want one. Dr. Jennifer Berman offers women's health and sexual health consultations through her Beverly Hills practice.
 
-Life is busy, and getting to a doctor’s appointment isn’t always easy. Thankfully, many clinics now offer more flexible scheduling to accommodate your needs. As noted by HealthQ, options like same-day or next-day appointments and evening hours make it much easier to access care when you need it most. Telehealth has also become a game-changer, allowing you to consult with a provider from the comfort of your home. These convenient options remove barriers to care, ensuring you can get timely advice and prescriptions without disrupting your entire schedule.
+### Telehealth and Same-Day Appointments
 
-#### Confidential and Private Care
+Telehealth may provide a convenient way to discuss contraception questions, review your medical history, and determine whether an in-person appointment or prescription is needed. Some clinics and urgent care centers may also offer same-day appointments, but availability varies.
 
-Privacy is paramount when it comes to your health, especially sexual health. You need to feel confident that your conversations and medical records are kept secure and confidential. A trustworthy healthcare provider will create a judgment-free zone where you can speak openly about your concerns. This commitment to privacy allows for honest dialogue, which is crucial for receiving the best possible care. When you seek out a provider, look for one who explicitly states their commitment to protecting your information and providing a safe, confidential environment for all your healthcare needs.
+Because emergency contraception is time-sensitive, confirm that the provider can address your needs promptly. A telehealth consultation may not replace an in-person visit when a procedure, such as IUD placement, is required.
+
+### Confidential and Private Care
+
+Contraception and sexual health discussions can involve personal information. Before booking an appointment, you can ask the clinic how it protects patient information and handles confidential communications.
+
+A supportive healthcare environment should allow you to discuss your concerns without judgment and receive clear information about your available options.
 
 ## Discuss Emergency Contraception in Beverly Hills
 
+If you have questions about emergency contraception, speaking with a qualified healthcare professional can help you understand your options. The right approach may depend on how much time has passed since unprotected sex, your medical history, and whether you need emergency contraception or an ongoing birth control method.
+
+Dr. Jennifer Berman provides women's sexual health care in Beverly Hills. A consultation can offer an opportunity to discuss your reproductive health concerns, ask questions about contraception, and explore appropriate next steps.
+
+For information about the practice and available care, visit [Berman Sexual Health](/services/sexual-health/).
+
 ## Frequently Asked Questions
 
-**Is the morning-after pill the same as the abortion pill?** This is a common point of confusion, but they are two completely different medications. The morning-after pill, like Plan B, works by preventing or delaying ovulation to stop a pregnancy from ever starting. It will not end an existing pregnancy. The abortion pill, on the other hand, is used to terminate an established pregnancy.
+### Is the morning-after pill the same as the abortion pill?
 
-**Will taking emergency contraception affect my ability to get pregnant later on?** No, there is no evidence to suggest that using emergency contraception has any long-term impact on your fertility. These pills are designed for short-term use and work by temporarily delaying ovulation. Once the hormone leaves your system, your body’s natural cycle and ability to conceive will return to normal.
+No. The morning-after pill and abortion medication are different. Emergency contraceptive pills, such as Plan B, work mainly by delaying or preventing ovulation to reduce the chance of pregnancy after unprotected sex. They do not end an established pregnancy.
 
-**What should I do if I get sick and throw up after taking the pill?** This is a great question because timing is important. If you vomit within two hours of taking the morning-after pill, it may not have been fully absorbed into your system. You should contact a healthcare provider or pharmacist right away to ask if you need to take another dose.
+### Will taking emergency contraception affect my ability to get pregnant later on?
 
-**I’ve heard that weight can impact how well the morning-after pill works. Is that true?** Some studies suggest that levonorgestrel-based emergency contraception, like Plan B, may be less effective for women over a certain weight. This is one of the most important reasons to speak with a healthcare professional. They can discuss all of your options, including other types of emergency contraception that might be more suitable for you, and ensure you get the most effective care.
+No. Emergency contraceptive pills do not cause long-term infertility. They work temporarily to reduce the chance of pregnancy after sex, and fertility can return without delay.
 
-**After using emergency contraception, how do I choose a regular birth control method?** Using emergency contraception is often a wake-up call to find a more reliable, long-term birth control solution. The best method is highly personal and depends on your health, lifestyle, and future plans. Talking with a women’s health expert is the perfect next step. They can walk you through all the choices, from hormonal pills and patches to long-acting options like IUDs, helping you find the one that fits your life perfectly.
+### What should I do if I get sick and throw up after taking the pill?
 
-## Key Takeaways
+If you vomit within three hours of taking an emergency contraceptive pill, contact a pharmacist or healthcare professional promptly. The dose may need to be repeated. The appropriate advice can depend on which emergency contraceptive pill you took.
 
-- **Time is Key for Emergency Contraception**: The morning-after pill is most effective when taken within 72 hours of unprotected sex, but it remains an option for up to five days. Acting sooner rather than later gives you the best outcome.
-- **Know Your Access Points**: You can purchase Plan B and its generic versions over-the-counter at most drugstores. For professional advice or other options, urgent care centers and your trusted OB/GYN are excellent resources for immediate care.
-- **Plan for the Future, Not Just the Emergency**: Emergency contraception is a backup, not a primary birth control method. This is a perfect opportunity to discuss a consistent, long-term strategy with your doctor to find a method that fits your lifestyle.
+### I’ve heard that weight can impact how well the morning-after pill works. Is that true?
 
+Yes. Some evidence suggests that levonorgestrel emergency contraception, including Plan B, may be less effective in people with obesity. This does not mean that someone should be denied emergency contraception. A healthcare professional can explain other options, including ulipristal acetate or a copper IUD, which may be more suitable in some circumstances.
+
+### After using emergency contraception, how do I choose a regular birth control method?
+
+The right regular birth control method depends on your health history, preferences, and plans for future pregnancy. Options include condoms, hormonal birth control, IUDs, implants, and permanent contraception. A healthcare professional can help you compare these methods and choose one that fits your needs.
+
+### When should I take a pregnancy test after emergency contraception?
+
+Take a pregnancy test if your period is more than a week later than expected. The CDC also advises testing if you do not have a withdrawal bleed within three weeks after taking emergency contraceptive pills.
+
+## Conclusion
+
+Emergency contraception provides an important option after unprotected sex or contraceptive failure. Plan B is one commonly available choice, but it is not the only method. Ulipristal acetate and the copper IUD may also be options, particularly when more time has passed.
+
+Taking action promptly is important because emergency contraception methods have different time windows and levels of effectiveness. If you are unsure which option is appropriate, a pharmacist or qualified healthcare professional can help you understand the choices.
+
+For women in Beverly Hills seeking guidance about contraception and sexual health, a consultation with [Dr Jennifer R. Berma](/contact/) can help clarify available options and support informed decisions about reproductive health.
