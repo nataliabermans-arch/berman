@@ -248,4 +248,4 @@ There is no single price that applies to every patient. A personalized consultat
 
 Before making a decision, patients should evaluate the provider's qualifications, ask about the technology being used, and understand the available evidence and limitations of the procedure. Comparing the complete treatment plan rather than choosing based only on price can help patients make a more informed decision.
 
-If you are considering a Vaginal Rejuvenation Service, you can consult [Dr. Jennifer R. Berman](/contact/) for further guidance about your treatment options.
+If you are considering a [Vaginal Rejuvenation Service](/services/vaginal-rejuvenation/), you can consult Dr. Jennifer R. Berman for further guidance about your treatment options.
