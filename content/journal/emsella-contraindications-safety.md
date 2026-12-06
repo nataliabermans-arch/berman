@@ -8,7 +8,7 @@ excerpt: >-
   treatment.
 category: Pelvic & Urinary
 publishedAt: "2025-12-24T21:00:25Z"
-updatedAt: "2026-02-07T08:37:49Z"
+updatedAt: "2026-12-06T08:37:49Z"
 readTime: 27
 wordCount: 6105
 featuredImage: >-
@@ -21,11 +21,20 @@ Finding the right treatment for incontinence is a partnership. Your safety and l
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Certain Health Factors Are Non-Negotiable**: For your safety, Emsella is not suitable if you are pregnant, have a pacemaker, or have metal implants like a copper IUD. A thorough review of your health history is the first step to ensure this treatment is a safe choice for you.
-- **Allow Your Body Time to Heal Post-Surgery**: The powerful muscle contractions of Emsella require a fully recovered body. If you’ve recently had pelvic, abdominal, or spinal surgery, you’ll need to wait until your doctor gives you the all-clear to ensure a safe and effective treatment.
-- **An Honest Conversation Opens Up All Your Options**: A thorough consultation is where you create a personalized plan. Being upfront about your medical history ensures your safety and helps determine if Emsella is right for you. If not, it’s the perfect opportunity to explore other effective treatments for incontinence.
+Emsella is not suitable for everyone because its high-intensity focused electromagnetic (HIFEM) technology can pose risks for people with certain implanted devices, metal implants, medical conditions, or other health concerns. A medical assessment is necessary before deciding whether treatment is appropriate.
+
+- **Pregnancy:** Emsella should not be used during pregnancy because pregnancy is listed as a contraindication in the manufacturer's safety information.
+- **Electronic implants:** Pacemakers, implanted defibrillators, neurostimulators, and other implanted electronic devices require particular attention because electromagnetic stimulation may interfere with their operation.
+- **Metal implants:** Metal implants can make Emsella unsuitable, particularly when they are located near the treatment area. Patients should disclose all implants before treatment.
+- **Existing medical conditions:** Pulmonary insufficiency, malignant tumors, fever, bleeding-related conditions, and certain neurological or other health concerns should be discussed during screening.
+- **Recent surgery:** Patients who have undergone pelvic, abdominal, or spinal surgery should obtain medical clearance before considering treatment.
+- **Individual assessment:** The exact contraindications and precautions should be checked against the manufacturer's instructions for the specific Emsella device and the patient's medical history.
+
+According to the [FDA's explanation of the 510(k) medical device clearance process](https://www.fda.gov/medical-devices/device-approvals-and-clearances/510k-clearances), clearance is based on a substantial-equivalence determination. It should not be interpreted as a guarantee that a device is appropriate for every individual.
+
+[A consultation with a qualified healthcare professional](/contact/) helps identify potential contraindications and determine whether another approach to pelvic floor treatment may be more appropriate.
 
 ## What Is the Emsella Chair and How Does It Work?
 
@@ -47,13 +56,37 @@ Emsella is a fantastic, non-invasive option for strengthening the pelvic floor a
 
 Before you even book a consultation, running through this list can help you get a clearer picture of whether you might be a good candidate. This section breaks down the most common reasons why Emsella might not be recommended. Honesty about your medical history is key to ensuring a safe and effective outcome. If you find that you fall into one of these categories, don’t worry. Dr. Berman offers a wide range of treatments for incontinence and can help you find the perfect alternative to meet your goals. The first step is always a conversation about your unique health profile and needs.
 
+For a broader understanding of the treatment, read our guide on [what Emsella is and how it helps with bladder leaks](/emsella-treatment-explained/).
+
 ### Can You Get Emsella While Pregnant or Breastfeeding?
 
-If you are pregnant, might be pregnant, or are currently breastfeeding, you’ll need to wait to schedule Emsella treatments. The effects of the powerful electromagnetic energy on a developing fetus have not been studied, so for the safety of you and your baby, it’s a firm contraindication. Similarly, it’s best to wait until you have finished nursing before beginning treatment. This time is all about focusing on your health and your little one. Once you’ve finished breastfeeding and have clearance from your doctor, you can revisit Emsella as a great way to help restore your pelvic floor strength postpartum.
+No. Emsella should not be used during pregnancy because pregnancy is listed as a contraindication in the manufacturer's safety information. Breastfeeding should also be discussed with the treating clinician before scheduling treatment because the available general contraindication information does not establish a universal breastfeeding restriction for every Emsella device and treatment protocol.
+
+Emsella uses high-intensity focused electromagnetic (HIFEM) energy to stimulate pelvic floor muscle contractions. Because the safety of this treatment during pregnancy has not been established, pregnant patients should not undergo the procedure.
+
+If you are breastfeeding, do not assume that treatment is automatically suitable or automatically prohibited. Ask the provider to check the instructions for the specific Emsella device and consider your postpartum recovery, medical history, and individual circumstances before recommending treatment.
+
+Before booking an appointment, disclose whether you are pregnant, planning a pregnancy, or breastfeeding. A healthcare professional can help determine the appropriate timing for pelvic floor treatment based on your health and recovery.
 
 ### Why Electronic Implants Rule Out Emsella
 
-Because Emsella uses powerful electromagnetic currents, it can interfere with the function of any electronic implants in your body. This is a major safety concern, so the treatment is not an option for anyone with devices like pacemakers, implantable defibrillators, or neurostimulators. The HIFEM technology that makes Emsella Incontinence Therapy so effective at stimulating your muscles could potentially disrupt or damage these essential medical devices. It’s vital to disclose any and all implanted electronics during your consultation to ensure your safety is never compromised.
+Emsella is contraindicated for patients with certain implanted electronic devices, including cardiac pacemakers, implanted defibrillators, and neurostimulators. Its electromagnetic stimulation may interfere with the operation of these devices, creating a potential safety concern.
+
+Emsella uses high-intensity focused electromagnetic (HIFEM) technology to produce strong pelvic floor muscle contractions. However, the electromagnetic field used during treatment may be incompatible with implanted electronic medical equipment.
+
+Electronic devices that must be disclosed during screening include:
+
+- Cardiac pacemakers
+- Implantable cardioverter-defibrillators (ICDs)
+- Implanted neurostimulators
+- Other implanted electronic medical devices
+- Implanted drug pumps or similar electronic equipment
+
+Patients should never assume that an implanted device is safe simply because it is located outside the pelvic region. The provider must review the device type and the manufacturer's contraindications before considering treatment.
+
+According to [BTL Aesthetics' Emsella provider information](https://btlaesthetics.com.au/for-providers/emsella-providers/), Emsella treatment should not be applied to patients with electronic or metal implants.
+
+Always disclose implanted medical devices during the initial consultation. If an electronic implant is present, the provider should follow the applicable device instructions and consider an alternative treatment rather than proceeding without appropriate clearance.
 
 ### What About Metal Implants or Plates?
 
@@ -67,6 +100,8 @@ To get more specific, it’s helpful to think about implants in two main groups:
 
 Your overall health plays a big role in determining if you’re a good candidate for Emsella. The treatment is not recommended for individuals with certain active medical issues. This includes conditions like malignant tumors, as the effects of electromagnetic stimulation on cancer cells are unknown. Other contraindications are hemorrhagic (bleeding) conditions, epilepsy, active fevers, or severe pulmonary insufficiency. Emsella is designed for those who are otherwise in good health but are seeking to address pelvic floor weakness. A thorough review of your medical history is a critical step in the consultation process.
 
+If you want, you can also learn more about [Emsella chair side effects](/emsella-chair-side-effects/) and what to expect during treatment.
+
 ## Key Emsella Contraindications: Medical Conditions to Know
 
 While Emsella is a fantastic, non-invasive option for many women dealing with incontinence, it’s not a one-size-fits-all solution. Your safety and well-being are always our top priority, which is why we carefully review your full medical history before starting any treatment. Certain pre-existing medical conditions can make Emsella unsuitable, and it’s crucial to be open and honest during your consultation so we can find the best path forward for you. Think of it as a partnership—the more we know about your health, the better we can tailor a plan that truly works for you. Let’s walk through some of the key health factors that we’ll need to discuss to ensure this treatment is the right choice.
@@ -75,9 +110,23 @@ While Emsella is a fantastic, non-invasive option for many women dealing with in
 
 Emsella works by using high-intensity focused electromagnetic (HIFEM) energy to stimulate your pelvic floor muscles. It’s an incredible technology, but that same energy means it’s not safe for everyone. If you have a cardiac pacemaker, implanted defibrillator, or any other electronic implant, Emsella is not for you. The electromagnetic fields from the treatment can interfere with these devices, which could create serious health risks. We need to ensure any Emsella Incontinence Therapy you receive works in harmony with your body, not against it. Your safety is the most important part of any treatment plan we create together.
 
-### How Neurological Disorders Affect Eligibility
+### How Neurological Disorders Affect Emsella Eligibility
 
-The deep muscle stimulation that makes Emsella so effective can also be a concern for individuals with certain neurological conditions. For example, if you have a history of epilepsy or other seizure disorders, we would not recommend this treatment. The powerful stimulation involved in the procedure could potentially trigger a seizure or affect your condition. Our goal is to improve your quality of life, so we’ll explore other incontinence treatments that are a safer fit for your specific health profile. There are many ways to address pelvic floor health, and we’ll find the one that aligns perfectly with your needs.
+Certain neurological conditions may affect whether Emsella is appropriate, so patients should disclose any history of seizures, epilepsy, neurological disorders, or implanted neurostimulation devices before treatment.
+
+Emsella uses high-intensity focused electromagnetic (HIFEM) technology to stimulate pelvic floor muscles. Although this stimulation is intended to produce muscle contractions, a patient's neurological history and any implanted electronic equipment must be considered during the safety assessment.
+
+Important information to discuss with the treating professional includes:
+
+- A history of epilepsy or seizure disorders
+- Existing neurological conditions
+- Implanted neurostimulators
+- Neurological conditions that affect muscle function or sensation
+- Any previous treatment or medication related to a neurological disorder
+
+An implanted neurostimulator is specifically listed among the devices that may contraindicate Emsella. However, epilepsy and other neurological diagnoses should not automatically be described as identical contraindications without checking the applicable device instructions and obtaining an individual medical assessment.
+
+If you have a neurological condition, provide your complete medical history during the consultation. Your clinician can review the relevant safety information and determine whether Emsella or another approach to urinary incontinence treatment is more appropriate.
 
 ### Why Active Cancer Is a Contraindication
 
@@ -99,9 +148,24 @@ While Emsella is a fantastic tool for strengthening the pelvic floor, it’s imp
 
 If you are currently experiencing an active pelvic infection, such as a urinary tract infection (UTI), yeast infection, or pelvic inflammatory disease (PID), it is essential to postpone Emsella treatments. The powerful electromagnetic energy used by the chair can potentially worsen inflammation and increase discomfort associated with an infection. Your health and comfort are our top priorities, so we will always ensure that any active infections are fully resolved before you begin your sessions. Once the infection has cleared, we can move forward with strengthening your pelvic floor. This approach ensures your body is ready to get the maximum benefit from the treatment and supports your overall sexual and urinary tract health.
 
-## Can You Get Emsella After Surgery?
+### Can You Get Emsella After Surgery?
 
-If you’re considering Emsella, it’s important to think about any recent surgeries you’ve had. Because the treatment stimulates deep muscle contractions, your body needs to be fully healed before you begin. Think of it like starting a new, intensive fitness routine—you wouldn’t jump in before your doctor gives you the all-clear. Allowing your body proper time to recover ensures the treatment is both safe and effective, without disrupting the healing process. During your consultation, we’ll go over your complete surgical history to make sure the timing is right for you.
+You may need to postpone Emsella after surgery until your body has adequately healed and your treating physician confirms that the procedure is appropriate. The timing depends on the type of surgery, the treatment area, your recovery progress, and any restrictions in the manufacturer's instructions.
+
+Emsella produces strong pelvic floor muscle contractions through high-intensity focused electromagnetic stimulation. Starting treatment before surgical recovery is complete may be inappropriate, particularly when the procedure involved the pelvic region, abdomen, or spine.
+
+Before considering Emsella after surgery, discuss:
+
+- The type of surgery you underwent
+- The date of the procedure
+- Whether the surgical site has completely healed
+- Whether you still have pain or other recovery-related symptoms
+- Whether surgical plates, screws, or other implants remain in your body
+- Any activity restrictions provided by your surgeon
+
+There is no single waiting period that can safely be applied to every patient or every type of surgery. A fixed three-to-six-month rule should not replace an individualized medical assessment.
+
+Your surgeon and Emsella provider should review your recovery status and the relevant device instructions before treatment begins. If you have not received medical clearance, postpone the appointment until your healthcare professional confirms that proceeding is appropriate.
 
 ### After Pelvic Surgery: How Long to Wait
 
@@ -138,6 +202,8 @@ While not a strict medical contraindication, we generally advise against schedul
 ## How to Prepare for Your Emsella Consultation
 
 Walking into your consultation ready and informed is the first step toward getting the results you want. A little preparation helps ensure your appointment is productive and that you and your doctor can create the best possible treatment plan for you. Think of it as a collaborative meeting where your input is just as important as the doctor’s. Coming prepared with your health history and a few questions will help you feel confident and make the most of your time. This way, we can focus on what truly matters: your health, comfort, and goals for a life free from incontinence worries.
+
+If you’re considering treatment, explore our [Pelvic & Urinary Health services](/services/pelvic-urinary/) to learn more about the care and treatment options available.
 
 ### Gather Your Complete Medical History
 
@@ -224,14 +290,43 @@ For years, Kegels have been the go-to recommendation for pelvic floor weakness, 
 
 [SCHEDULE A CONSULTATION](/contact/)
 
+
 ## Frequently Asked Questions
 
-**What does an Emsella session actually feel like?** You’ll feel a distinct tingling sensation along with strong, but not painful, muscle contractions in your pelvic floor. It’s a unique feeling because the machine is doing all the work for you. Many women describe it as feeling like intense Kegels that they aren’t controlling. You remain fully clothed and can simply relax, read a book, or listen to music during the 28-minute session.
+### What does an Emsella session feel like?
 
-**Is there any downtime after an Emsella treatment?** Absolutely not. One of the best things about Emsella is that you can immediately return to your daily activities right after your appointment. There’s no recovery period needed. You can head back to work, run errands, or even go to the gym without any restrictions.
+An Emsella session typically produces a tingling sensation and strong pelvic floor muscle contractions. Patients remain fully clothed while the chair delivers electromagnetic stimulation. The intensity and comfort level can vary between individuals.
 
-**I have a metal implant (like a hip replacement or copper IUD). Why is that a problem?** Emsella uses powerful electromagnetic energy to stimulate your muscles. If you have metal implants, especially in the pelvic or hip area, this energy can cause the metal to heat up, which could lead to internal discomfort or burns. Your safety is the top priority, which is why we must rule out this treatment if you have any metal hardware that could be affected.
+### Is there any downtime after an Emsella treatment?
 
-**How quickly will I see results from Emsella?** Many women report feeling an improvement after just a few sessions, but results can vary based on your individual condition. The standard treatment plan is typically six sessions scheduled twice a week for three weeks. You will likely notice continued improvement in the weeks following your final treatment as your pelvic floor muscles get stronger.
+Emsella is a non-invasive treatment that generally does not require a dedicated recovery period. However, patients should follow their provider's instructions and report any unusual discomfort or symptoms after treatment.
 
-**If Emsella isn’t right for me, does that mean I’m out of options?** Not at all. Emsella is just one of many effective treatments we offer for incontinence and pelvic health. If you’re not a suitable candidate, we can explore other non-invasive options like Votiva or the O-Shot. The most important step is your consultation, where we can assess your specific needs and create a personalized plan to help you achieve your goals.
+### Can you get Emsella if you have a metal implant?
+
+Emsella may be contraindicated if you have a metal implant because electromagnetic energy can interact with metallic materials. Patients with surgical plates, screws, joint replacements, or a copper IUD should disclose these devices during their consultation so the provider can check the applicable manufacturer's instructions.
+
+### How quickly will you see results from Emsella?
+
+Results vary depending on the individual, their pelvic floor condition, and the treatment plan. Some patients report changes during the treatment course, while others may need more time to notice a difference. A specific improvement timeline cannot be guaranteed.
+
+### Can you get Emsella if you have a pacemaker?
+
+No. A cardiac pacemaker is among the implanted electronic devices that contraindicate Emsella. Electromagnetic stimulation may interfere with the device, so patients with pacemakers should disclose this during screening and discuss alternative treatment options with their healthcare professional.
+
+### Can you get Emsella after surgery?
+
+You may be able to consider Emsella after surgery once your body has adequately healed and your treating physician confirms that treatment is appropriate. The waiting period depends on the type of surgery, recovery progress, and any remaining implants.
+
+### What happens if you are not eligible for Emsella?
+
+Not being eligible for Emsella does not mean that you have no options for urinary incontinence. A healthcare professional can assess the underlying cause of your symptoms and discuss other suitable treatments, including pelvic floor therapies and other approaches based on your individual condition.
+
+## Conclusion
+
+Understanding Emsella contraindications is an important part of deciding whether this pelvic floor treatment is appropriate for you. Although Emsella offers a non-invasive approach to pelvic floor muscle stimulation, certain medical conditions, pregnancy, electronic implants, metal implants, and recent surgeries may make treatment unsuitable.
+
+Before scheduling a session, disclose your complete medical history, current medications, implanted devices, and previous surgeries. If you have a neurological condition, bleeding-related concern, or another significant health issue, discuss it with your healthcare professional so that the relevant safety precautions can be reviewed.
+
+There is no universal waiting period or eligibility rule that applies to every patient. The appropriate decision depends on your individual health, recovery status, and the manufacturer's instructions for the specific device.
+
+A [thorough consultation with Dr. Jennifer R. Berman](/contact/) can help you understand your pelvic floor health concerns and discuss appropriate options for urinary incontinence. The priority should always be choosing a treatment that is suitable for your medical history and individual needs.
