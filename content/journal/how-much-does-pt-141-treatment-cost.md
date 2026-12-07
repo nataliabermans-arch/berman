@@ -7,7 +7,7 @@ excerpt: >-
   insurance options, and what to expect before starting PT-141 therapy.
 category: Sexual Health
 publishedAt: "2026-05-06T15:19:17Z"
-updatedAt: "2026-12-06T15:19:17Z"
+updatedAt: "2026-12-08T15:19:17Z"
 readTime: 14
 wordCount: 3238
 featuredImage: >-
@@ -42,7 +42,7 @@ The primary goal of PT-141 is to help restore sexual desire. For women dealing w
 
 ### Fact vs. Fiction: Common PT-141 Myths
 
-It’s easy to get confused with all the information out there, so let’s clear a few things up. One common myth is that PT-141 is just a “female Viagra.” This isn’t accurate. Medications like Viagra work by increasing blood flow to the genitals, a purely physical mechanism. PT-141, on the other hand, works on brain chemistry to increase desire itself. Another point of clarification is its approval status. The FDA has approved an auto-injector form of Bremelanotide called Vyleesi specifically for premenopausal women with HSDD. Understanding these distinctions is key to exploring your options for sexual and urinary tract health with confidence.
+It’s easy to get confused with all the information out there, so let’s clear a few things up. One common myth is that PT-141 is just a “female Viagra.” This isn’t accurate. Medications like Viagra work by increasing blood flow to the genitals, a purely physical mechanism. PT-141, on the other hand, works on brain chemistry to increase desire itself. Another point of clarification is its approval status. Vyleesi (bremelanotide) is the only FDA-approved form of PT-141. It is a 1.75 mg injection given under the skin with an autoinjector, at least 45 minutes before sexual activity. It is approved for premenopausal women with acquired, generalized hypoactive sexual desire disorder (HSDD). It is not approved for postmenopausal women. PT-141 nasal sprays are compounded products and are not FDA-approved. Compounded PT-141 has been studied for its role in sexual desire and may be incorporated into a personalized treatment plan after a consultation. Understanding these distinctions is key to exploring your options for sexual and urinary tract health with confidence.
 
 
 ## Comparing PT-141 Options and Their Costs
@@ -146,7 +146,7 @@ Dr. Jennifer R. Berman's [Sexual Health & Intimacy service](/services/sexual-hea
 
 ## Are There Other Costs to Consider?
 
-When you’re looking into any new treatment, it’s easy to focus on the price of the medication itself. But with PT-141, the cost of the vial or nasal spray is just one part of the total picture. To get a clear idea of your overall investment, you’ll want to account for a few other potential expenses that come with getting safe and effective care.
+When you’re looking into any new treatment, it’s easy to focus on the price of the medication itself. But with PT-141, the cost of the vial or autoinjector is just one part of the total picture. To get a clear idea of your overall investment, you’ll want to account for a few other potential expenses that come with getting safe and effective care.
 
 Think of it like this: you’re not just buying a product, you’re investing in a personalized medical service. This includes the expert guidance to ensure the treatment is right for you, the ongoing support to help you get the best results, and the convenience of the service you choose. From the initial chat with your doctor to follow-up care, these steps are essential for your health and peace of mind. Let’s break down what these additional costs might look like so you can plan your budget without any surprises.
 
