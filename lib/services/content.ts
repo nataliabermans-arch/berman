@@ -1164,10 +1164,10 @@ export const SERVICES: SpecialtyContent[] = [
     hero: {
       headline: "Peptide\ntherapy.",
       italicWord: "therapy.",
-      sub: "Targeted signaling molecules for libido, skin, hair, recovery, and metabolic health — prescribed as medicine, dosed to your labs, and supervised by a physician. Not a wellness trend, a protocol.",
+      sub: "Targeted signaling molecules for libido, skin, hair, recovery, and metabolic health — prescribed as medicine, dosed to your labs, and supervised by a physician in-clinic or via nationwide telehealth. Not a wellness trend, a protocol.",
     },
     seoSupport: {
-      text: "Physician-supervised peptide therapy in Beverly Hills — PT-141, GHK-Cu, and regenerative protocols for greater Los Angeles patients.",
+      text: "Physician-supervised peptide therapy in Beverly Hills — offering PT-141, GHK-Cu, and personalized regenerative protocols for greater Los Angeles patients and nationwide via secure telehealth.",
       italicWord: "peptide therapy",
     },
     atAGlance: {
@@ -1195,25 +1195,25 @@ export const SERVICES: SpecialtyContent[] = [
         ix: "01",
         title: "Low libido & arousal",
         italicWord: "libido",
-        body: "PT-141 (bremelanotide) works on the central desire pathway rather than blood flow alone — an option for women whose low desire hasn’t fully responded to hormones.",
+        body: "PT-141 (bremelanotide) works on the central desire pathway rather than blood flow alone — available via nationwide telehealth for women whose low desire hasn't responded to hormones.",
       },
       {
         ix: "02",
         title: "Skin quality & aging",
         italicWord: "Skin quality",
-        body: "GHK-Cu copper peptides support collagen, tone, and repair — used in-protocol alongside Morpheus 8 and microneedling for skin that looks rested, not reworked.",
+        body: "GHK-Cu copper peptides support collagen, tone, and repair — paired with in-office Morpheus 8 and microneedling at our Beverly Hills clinic for skin that looks rested, not reworked.",
       },
       {
         ix: "03",
         title: "Hair thinning",
         italicWord: "Hair thinning",
-        body: "Female-pattern thinning and diffuse shedding. Regenerative peptide and PRP scalp protocols, paired with a hormonal workup to treat the cause, not just the symptom.",
+        body: "Female-pattern thinning and diffuse shedding. Regenerative peptide therapy and in-clinic PRP scalp protocols in Los Angeles, paired with a hormonal workup to treat the root cause.",
       },
       {
         ix: "04",
         title: "Recovery & repair",
         italicWord: "Recovery",
-        body: "Support for tissue recovery after procedures, injury, or training. Regenerative peptide protocols selected and monitored by a physician — not ordered off the internet.",
+        body: "Support for tissue recovery after procedures, injury, or training. Physician-monitored peptide protocols tailored in-clinic or via telehealth — never generic blends ordered online.",
       },
       {
         ix: "05",
@@ -1225,7 +1225,7 @@ export const SERVICES: SpecialtyContent[] = [
         ix: "06",
         title: "Metabolic & weight support",
         italicWord: "Metabolic",
-        body: "GLP-based peptides for appetite and metabolic health, prescribed inside a medically supervised program with labs, follow-up, and a plan for holding results.",
+        body: "GLP-based peptides for appetite and metabolic health, prescribed through our Beverly Hills practice or nationwide telehealth with full labs, follow-up, and a plan for holding results.",
       },
     ],
     processHeading: {
@@ -1237,19 +1237,19 @@ export const SERVICES: SpecialtyContent[] = [
         num: "01",
         title: "Intake & history",
         italicWord: "Intake",
-        body: "A 60–90 minute consultation. Symptoms, goals, medications, and a review of what you’ve already tried and how it went.",
+        body: "A 60–90 min consultation in Beverly Hills (or 45 min via telehealth) reviewing symptoms, goals, medications, and what you’ve already tried.",
       },
       {
         num: "02",
         title: "Diagnostics",
         italicWord: "Diagnostics",
-        body: "Hormone panel and relevant metabolic labs where indicated, so peptides are prescribed to a picture — not a guess.",
+        body: "Hormone panel and metabolic labs ordered locally or nationwide via telehealth, so peptides are prescribed to a clear picture — not a guess.",
       },
       {
         num: "03",
         title: "Protocol",
         italicWord: "Protocol",
-        body: "A written peptide protocol — molecule, dose, route, and duration — with the rationale for each and how it fits your hormonal and aesthetic plan.",
+        body: "A written peptide therapy protocol in Los Angeles — detailing molecule, dose, route, and duration — aligned with your hormonal and aesthetic plan.",
       },
       {
         num: "04",
@@ -1271,12 +1271,12 @@ export const SERVICES: SpecialtyContent[] = [
       {
         when: "Week 1",
         title: "Consultation",
-        body: "60–90 min in-person or telehealth. History, labs ordered where indicated, first protocol outlined.",
+        body: "60–90 min in-person at our Beverly Hills clinic or 45 min via telehealth. Detailed history, labs ordered where indicated, and your initial peptide protocol outlined.",
       },
       {
         when: "Week 2–3",
         title: "Protocol start",
-        body: "Once labs are reviewed, your protocol begins. Dosing, administration, and what to expect are walked through in full.",
+        body: "Once labs are reviewed, your personalized peptide therapy begins—whether you are in Los Angeles or consulting nationwide via telehealth—with dosing, administration, and expectations walked through in full.",
       },
       {
         when: "Week 6",
@@ -1296,21 +1296,29 @@ export const SERVICES: SpecialtyContent[] = [
     faqs: [
       {
         q: "What is peptide therapy?",
-        a: "Peptides are short chains of amino acids that act as signaling molecules in the body. Peptide therapy uses specific, targeted peptides — like PT-141 for desire or GHK-Cu for skin — prescribed and monitored by a physician toward a defined goal, rather than a generic over-the-counter supplement.",
+        a: "Peptide therapy is a physician-supervised medical treatment using targeted amino acid chains to regulate specific biological functions. At Berman Women’s Wellness in Beverly Hills and nationwide via telehealth, we prescribe clinical-grade peptides—such as PT-141 for sexual desire or GHK-Cu for skin repair—tailored to your lab work rather than relying on generic supplements.",
       },
       {
         q: "Is peptide therapy safe?",
-        a: "Prescribed and monitored by a physician, with the right labs and follow-up, peptide protocols have a strong safety profile for appropriate candidates. Most of the risk comes from unregulated, self-sourced products — which is exactly why this is done as medicine, in-clinic, with oversight.",
+        a: "Yes, when prescribed and monitored by a qualified physician with proper lab work, peptide protocols have a strong safety profile. Most risks stem from unregulated, self-sourced online products—which is why our Los Angeles practice manages peptide therapy strictly as personalized medicine, either in-clinic or via secure telehealth with ongoing medical oversight.",
       },
       {
         q: "Can peptides help with low libido?",
-        a: "For some women, yes. PT-141 (bremelanotide) acts on the central nervous system pathways involved in desire and can be an option when low libido hasn’t fully responded to hormonal treatment. Whether it’s appropriate depends on your history and workup.",
+        a: "Yes, for many women, targeted peptides like PT-141 (bremelanotide) can significantly improve low libido. Unlike treatments that only target blood flow, PT-141 activates central nervous system desire pathways—making it an effective option when low desire hasn't responded to hormones alone. Dr. Berman evaluates whether it fits your medical profile during a Beverly Hills or telehealth consultation.",
       },
       sharedFaqs.insurance,
       sharedFaqs.whoYouSee,
       {
         q: "Do peptides replace hormone therapy?",
-        a: "No. Peptides are layered onto a proper hormonal and metabolic plan, not used instead of one. The workup comes first; peptides are added where they do something the rest of the plan can’t.",
+        a: "No, peptides complement hormone therapy rather than replace it. At our Beverly Hills clinic and through nationwide telehealth programs, we always start with a comprehensive hormonal and metabolic workup first, then layer peptides onto your plan where they offer unique benefits that hormones alone cannot achieve.",
+      },
+      {
+        q: "Can I get peptide therapy prescribed via telehealth if I live outside California?",
+        a: "Yes, you can start physician-supervised peptide therapy from anywhere in the U.S. via secure telehealth. Following a 45-minute virtual consultation with Dr. Berman and a review of your local lab results, eligible prescriptions are compounded by licensed U.S. pharmacies and shipped directly to your door—subject to state-specific prescribing regulations.",
+      },
+      {
+        q: "How long does it take to see results from peptide therapy?",
+        a: "Timelines vary by peptide, ranging from a few hours to several weeks. For example, PT-141 for sexual arousal works within hours of administration, whereas regenerative and metabolic peptides like GHK-Cu or GLP-based protocols typically show noticeable improvements in skin quality, energy, or body composition over 4 to 8 weeks of consistent use.",
       },
     ],
     finalCta: {
