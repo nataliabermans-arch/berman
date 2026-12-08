@@ -103,7 +103,7 @@ Gradual changes in skin texture and firmness may become more noticeable. Collage
 
 These stages are general expectations, not a guaranteed recovery schedule. The appearance and duration of each stage depend on the individual, treatment settings, and the area treated.
 
-### NWhat Is Normal Morpheus8 Healing vs. a Sign of a Problem?
+### What Is Normal Morpheus8 Healing vs. a Sign of a Problem?
 
 Mild redness, swelling, warmth, sensitivity, and temporary skin roughness may occur during normal Morpheus8 recovery. However, worsening symptoms, severe pain, spreading redness, or signs of infection should be evaluated by a healthcare professional.
 
