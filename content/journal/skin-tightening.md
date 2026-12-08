@@ -5,7 +5,7 @@ italicWord: Tightening
 excerpt: 'Physiological aging of the skin begins relatively early – already around the age of 30 – and leads to an increasingly smaller production of collagen...'
 category: Aesthetic & Regenerative
 publishedAt: "2023-03-09T23:05:35Z"
-updatedAt: "2026-12-05T05:49:13Z"
+updatedAt: "2026-12-08T05:49:13Z"
 readTime: 3
 wordCount: 621
 originalUrl: "https://bermansexualhealth.com/skin-tightening/"
@@ -45,7 +45,7 @@ According to the [National Institute on Aging's guide](https://www.nia.nih.gov/h
 
 Forma uses Radio-Frequency heat to stimulate the formation of new collagen and elastin to improve skin texture, tone, and elasticity. It reduces wrinkles and sagging skin.
 
-The skin is heated up to 40-43℃ with the Radio-Frequency energy. This stimulates the collagen and elastin fibers in the dermal and subdermal layers. Forma can be done safely on all skin types and is FDA approved for Skin Tightening.
+The skin is heated up to 40-43℃ with the Radio-Frequency energy. This stimulates the collagen and elastin fibers in the dermal and subdermal layers. Forma can be done safely on all skin types. Forma is FDA-cleared for skin tightening.
 
 ### Benefits of Forma
 
@@ -75,7 +75,7 @@ Morpheus 8 combines the two technologies of micro-needling and RF to deliver the
 
 This combination allows RF energy to reach both the dermis and epidermis for maximum results.
 
-The Morpheus 8 is FDA approved as a Subdermal Adipose Remodeling Device, or SARD, unlike standard micro-needling treatments.
+Morpheus8 is FDA-cleared as a Subdermal Adipose Remodeling Device, or SARD, unlike standard micro-needling treatments.
 
 The Morpheus 8 treatment can adjust the ultra-fine microneedles to a depth of up to 4 millimeters, deeper than any other micro-needling device currently available.
 
