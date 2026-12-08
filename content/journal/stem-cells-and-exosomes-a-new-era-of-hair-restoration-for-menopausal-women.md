@@ -8,7 +8,7 @@ excerpt: >-
   hair.
 category: Aesthetic & Regenerative
 publishedAt: "2025-07-31T16:39:10Z"
-updatedAt: "2026-12-06T05:45:45Z"
+updatedAt: "2026-12-08T05:45:45Z"
 readTime: 5
 wordCount: 1059
 featuredImage: >-
@@ -18,9 +18,9 @@ originalUrl: >-
 author: "Dr. Jennifer Berman, MD"
 ---
 
-The science of regenerative medicine may sound complex, but the idea behind it is beautifully simple: helping the body heal itself. Your body naturally contains stem cells, which act as a master repair system. During menopause, however, the signals for repair can weaken, especially in the hair follicles. We can now address this directly. By introducing a concentrated stem cell treatment for menopause-related hair thinning, we provide the scalp with the necessary tools to rebuild and rejuvenate. This therapy helps improve circulation, reduce inflammation, and signal dormant follicles to get back to work, leading to thicker, healthier hair.
+The science of regenerative medicine may sound complex, but the idea behind it is beautifully simple: helping the body heal itself. Your body naturally contains stem cells, which act as a master repair system. During menopause, however, the signals for repair can weaken, especially in the hair follicles. Stem cell and exosome approaches for menopause-related hair thinning are being studied. Exosome therapy is investigational. It is not FDA-approved for hair loss, and its benefits and risks have not been established in large trials.
 
-by Jennifer R. Berman, MD Hair thinning during perimenopause and menopause is more than just a cosmetic concern—it’s a biological response to hormonal shifts, inflammation, and vascular changes in the scalp. For many women, the loss of hair can feel like the final straw in a long list of changes they didn’t ask for. I hear this every day in my practice. That is why I’m excited to offer a new, non-surgical solution: stem cell and exosome therapy for hair restoration.
+by Jennifer R. Berman, MD Hair thinning during perimenopause and menopause is more than just a cosmetic concern—it’s a biological response to hormonal shifts, inflammation, and vascular changes in the scalp. For many women, the loss of hair can feel like the final straw in a long list of changes they didn’t ask for. I hear this every day in my practice. That is why I am discussing stem cell and exosome therapy, a non-surgical approach that is being studied for hair restoration.
 
 ## Quick Summary
 
@@ -51,14 +51,15 @@ Established treatment options may include topical minoxidil and other treatments
 According to the [American Academy of Dermatology](https://www.aad.org/public/diseases/hair-loss/types/female-pattern), minoxidil is the most-recommended treatment for female-pattern hair loss.
 
 
-**What Are Stem Cells and Exosomes?** Stem cells are regenerative cells that can signal tissue repair, reduce inflammation, and stimulate new cellular activity. Exosomes are nanoparticles secreted by stem cells that contain growth factors, proteins, and signaling molecules that “tell” your follicles to wake up, regenerate, and grow. Together, these therapies can:
+**What Are Stem Cells and Exosomes?** Stem cells are regenerative cells that can signal tissue repair, reduce inflammation, and stimulate new cellular activity. Exosomes are nanoparticles secreted by stem cells that contain growth factors, proteins, and signaling molecules that “tell” your follicles to wake up, regenerate, and grow. Exosome therapy is investigational. It is not FDA-approved for hair loss, and its benefits and risks have not been established in large trials. 
 
-- Reactivate dormant follicles
+Researchers are studying whether these therapies may:
+
 - Increase hair density
 - Improve scalp blood flow
 - Support long-term follicular health
 
-**Why I Offer This to Women—Specifically** Most hair restoration clinics still focus on male-pattern baldness. But women’s hair loss is hormonally and metabolically complex—and demands a different approach. In my practice, we combine [bioidentical hormone](/services/menopause-hormones/) optimization, nutrient therapy, and now, regenerative injectables (stem cells and exosomes) to offer a truly personalized protocol for hair regrowth. **What to Expect** These are in-office, minimally invasive treatments performed under physician supervision. Sessions typically involve:
+**Why I Offer This to Women—Specifically** Most hair restoration clinics still focus on male-pattern baldness. But women’s hair loss is hormonally and metabolically complex—and demands a different approach. In my practice, we combine [bioidentical hormone](/services/menopause-hormones/) optimization and nutrient therapy, and we discuss regenerative injectables (stem cells and exosomes) as an investigational option. **What to Expect** These are in-office, minimally invasive treatments performed under physician supervision. Sessions typically involve:
 
 - Scalp mapping and analysis
 - Topical numbing
@@ -72,7 +73,7 @@ Most patients require 3 sessions spaced 4–6 weeks apart, with maintenance trea
 - Not ready for or interested in surgical transplants
 - Looking for a natural, regenerative solution to hair loss
 
-**Ready to Regrow—Not Just Cover Up?** Hair is part of our identity. You don’t have to accept hair loss as just “part of aging.” If you’re ready to explore my regenerative hair solutions, schedule a consultation. We’ll assess your scalp, hormone levels, and overall health to determine the best protocol for you. Book your personalized consultation today and discover how stem cells + exosomes can help restore your hair, confidence, and vitality during menopause. 
+**Ready to Regrow—Not Just Cover Up?** Hair is part of our identity. You don’t have to accept hair loss as just “part of aging.” If you’re ready to explore my regenerative hair solutions, schedule a consultation. We’ll assess your scalp, hormone levels, and overall health to determine the best protocol for you. Book your personalized consultation today to talk through your hair thinning and the options available, including investigational approaches.
 
 
 [CLICK HERE TO BOOK YOUR PERSONALIZED CONSULTATION](/contact/)
