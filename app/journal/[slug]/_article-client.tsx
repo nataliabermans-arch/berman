@@ -889,7 +889,7 @@ function InlineProductCard({ target }: { target: ConversionTarget }) {
               color: "#8a3a44",
             }}
           >
-            What Dr. Berman recommends
+            What Dr. Jennifer Berman recommends
           </div>
           <h4
             style={{
@@ -936,35 +936,6 @@ function InlineProductCard({ target }: { target: ConversionTarget }) {
               price={priceToNumber(supplement.price)}
               image={supplement.image}
             />
-          </div>
-          <div
-            style={{
-              ...monoLabel,
-              fontSize: 10,
-              color: "#8a3a44",
-              marginTop: 8,
-              textTransform: "none",
-              letterSpacing: "0.06em",
-              fontFamily: SERIF,
-              fontStyle: "italic",
-            }}
-          >
-            First order —{" "}
-            <code
-              style={{
-                fontFamily: MONO,
-                fontStyle: "normal",
-                fontSize: 11,
-                background: "rgba(138,58,68,0.1)",
-                padding: "2px 8px",
-                borderRadius: 4,
-                letterSpacing: "0.15em",
-                color: "#4a1c26",
-              }}
-            >
-              {target.couponCode}
-            </code>{" "}
-            {target.couponLabel}.
           </div>
         </div>
       </div>
@@ -1158,7 +1129,7 @@ function WhatToDoNext({ target }: { target: ConversionTarget }) {
             transition={{ duration: 0.55, delay: 0.08, ease: EASE }}
             style={cardBase}
           >
-            <div style={eyebrowStyle}>Dr. Berman recommends</div>
+            <div style={eyebrowStyle}>Dr. Jennifer R. Berman recommends</div>
             <h3 style={headStyle}>
               Try{" "}
               {supplement ? (
@@ -1232,32 +1203,6 @@ function WhatToDoNext({ target }: { target: ConversionTarget }) {
                   />
                 </Link>
               )}
-              <div
-                style={{
-                  fontFamily: SERIF,
-                  fontStyle: "italic",
-                  fontSize: 13,
-                  color: "#8a3a44",
-                  marginTop: 10,
-                }}
-              >
-                First order —{" "}
-                <code
-                  style={{
-                    fontFamily: MONO,
-                    fontStyle: "normal",
-                    fontSize: 11,
-                    background: "rgba(138,58,68,0.1)",
-                    padding: "2px 8px",
-                    borderRadius: 4,
-                    letterSpacing: "0.15em",
-                    color: "#4a1c26",
-                  }}
-                >
-                  {target.couponCode}
-                </code>{" "}
-                {target.couponLabel}.
-              </div>
             </div>
           </motion.article>
 
