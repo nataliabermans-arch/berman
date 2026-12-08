@@ -5,7 +5,7 @@ italicWord: Functions
 excerpt: 'How stress, relationship health and depression interact to shape women''s overall sexual function — and what the research reveals.'
 category: Uncategorized
 publishedAt: "2019-11-12T00:00:00Z"
-updatedAt: "2026-01-13T05:43:09Z"
+updatedAt: "2026-12-08T05:43:09Z"
 readTime: 4
 wordCount: 1001
 featuredImage: >-
