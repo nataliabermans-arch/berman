@@ -1870,10 +1870,10 @@ export default function ArticleClient({
               }}
             >
               <em style={{ color: "#8a3a44", fontStyle: "italic" }}>
-                Dr. Jennifer Berman, MD
+                Dr. Jennifer R. Berman, MD
               </em>{" "}
               · Urologist focused on female sexual medicine · Founder of
-              Berman Women's Wellness, Beverly Hills, and two-time
+              Berman Women's Wellness, Beverly Hills, and 
               New York Times bestselling author ·{" "}
               <Link
                 href="/about/"
