@@ -71,7 +71,7 @@ The primary difference between Aviva and Morpheus8-V lies in the treatment proto
 
 Ultimately, deciding between Aviva and Morpheus8-V isn’t about which one is “better”—it’s about which one is better for _you_. Your personal goals, specific anatomy, and the primary concerns you want to address will all factor into the decision. This is why a thorough consultation with an experienced specialist is the most important step. At our practice, Dr. Berman takes the time to listen to your needs and conduct a comprehensive evaluation. She will explain all of your sexual health treatment options, answer your questions, and help you create a personalized plan that aligns perfectly with your vision for wellness and confidence.
 
-## A Look at Non-Surgical Labiaplasty Before and After ResultsAviva?
+## A Look at Non-Surgical Labiaplasty Before and After Results Aviva?
 
 If you’re considering Aviva, you’re likely wondering what life will look like on the other side of the procedure. It’s about more than just aesthetics; it’s about feeling comfortable and confident in your own skin. Many women seek this treatment to address physical discomfort that affects their daily lives, from working out to simply wearing their favorite jeans. The goal is to achieve results that feel completely natural—for you. Because Aviva uses advanced radiofrequency technology instead of a scalpel, it remodels tissue without the need for excisional surgery. This means the changes appear organic, without the tell-tale signs of a traditional procedure. It’s a modern approach designed to create subtle yet significant improvements that restore both comfort and confidence. Let’s walk through what you can realistically expect to see and feel after your treatment.
 
