@@ -7,7 +7,7 @@ excerpt: >-
   expert insights from Dr. Jennifer Berman on making informed choices.
 category: Uncategorized
 publishedAt: "2024-08-02T10:29:18Z"
-updatedAt: "2026-12-05T05:46:09Z"
+updatedAt: "2026-12-08T05:46:09Z"
 readTime: 19
 wordCount: 4403
 featuredImage: >-
@@ -117,7 +117,7 @@ Regular engagement in hookups without proper protection or communication about s
 
 Engaging in casual sexual encounters can have significant emotional consequences, often manifesting as feelings of regret, guilt, or emotional distress. Research indicates that individuals who participate in hookups may experience diminished self-esteem and elevated levels of anxiety and depression. The emotional fallout of these interactions can be profound, especially when they conflict with personal values or expectations.
 
-According to several studies, the emotional consequences are influenced by factors such as personal motivations and past experiences. For instance, those seeking validation or emotional connection through casual sex are more likely to feel disconnected and lonely afterward. As a sex therapist, I have observed that unmet emotional needs and misaligned expectations often exacerbate these negative feelings.
+According to several studies, the emotional consequences are influenced by factors such as personal motivations and past experiences. For instance, those seeking validation or emotional connection through casual sex are more likely to feel disconnected and lonely afterward. Dr. Laura Berman, PhD, a sex therapist, has observed that unmet emotional needs and misaligned expectations often exacerbate these negative feelings.
 
 The emotional impact of hookups also extends to broader aspects of mental well-being. Feelings of being used or discarded can lead to a sense of emotional instability and distress. It is vital for individuals to assess their emotional readiness and understand the potential consequences before engaging in casual sexual encounters.
 
