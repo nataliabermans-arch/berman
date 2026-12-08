@@ -30,6 +30,12 @@ const spreadsheetRedirects = [
       "https://bermansexualhealth.com/services/sexual-health/",
     permanent: true,
   },
+        {
+    source: "/aviva-labiaplasty-cost-california/",
+    destination:
+      "https://bermansexualhealth.com/aviva-labiaplasty-before-after/",
+    permanent: true,
+  },
   {
     source:
       "/whos-a-good-fit-for-bioidentical-hormone-replacement-therapy-bhrt-exploring-your-options/",
