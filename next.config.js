@@ -18,6 +18,18 @@ const spreadsheetRedirects = [
       "https://bermansexualhealth.com/perimenopause-weight-loss-beverly-hills/",
     permanent: true,
   },
+    {
+    source: "/female-sexual-dysfunction/",
+    destination:
+      "https://bermansexualhealth.com/services/sexual-health/",
+    permanent: true,
+  },
+      {
+    source: "/antidepressants-and-sexual-side-effects-in-women-insights-with-dr-jennifer-berman/",
+    destination:
+      "https://bermansexualhealth.com/services/sexual-health/",
+    permanent: true,
+  },
   {
     source:
       "/whos-a-good-fit-for-bioidentical-hormone-replacement-therapy-bhrt-exploring-your-options/",
