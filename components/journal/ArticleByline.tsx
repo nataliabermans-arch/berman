@@ -121,7 +121,7 @@ export default function ArticleByline({
           }}
         >
           <PersonIcon />
-          Dr. Jennifer Berman, MD
+          Dr. Jennifer R. Berman, MD
         </button>
       </div>
 
@@ -183,7 +183,7 @@ export default function ArticleByline({
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/dr-berman/headshot-portrait.webp"
-                alt="Dr. Jennifer Berman"
+                alt="Dr. Jennifer R. Berman"
                 width={72}
                 height={72}
                 style={{ width: 72, height: 72, borderRadius: 999, objectFit: "cover", objectPosition: "center top" }}
@@ -193,7 +193,7 @@ export default function ArticleByline({
                   id="author-popup-name"
                   style={{ fontFamily: SERIF, fontSize: 26, lineHeight: 1.1, color: WINE, margin: 0 }}
                 >
-                  Dr. Jennifer Berman, MD
+                  Dr. Jennifer R. Berman, MD
                 </p>
                 <p style={{ fontFamily: MONO, fontSize: 10.5, letterSpacing: "0.16em", textTransform: "uppercase", color: DEEP, margin: "6px 0 0" }}>
                   Urologist · Berman Women&apos;s Wellness
@@ -205,7 +205,7 @@ export default function ArticleByline({
               pelvic and urinary health. Co-founded UCLA&apos;s Female Sexual Medicine Center in 2001.
             </p>
             <p style={{ fontFamily: SANS, fontSize: 15, lineHeight: 1.6, color: WINE, margin: "0 0 20px" }}>
-              Author of two New York Times bestsellers, <em>For Women Only</em> and{" "}
+              Author of New York Times bestsellers, <em>For Women Only</em> and{" "}
               <em>Secrets of the Sexually Satisfied Woman</em>, and founder of Berman Women&apos;s Wellness in
               Beverly Hills.
             </p>
