@@ -19,12 +19,7 @@ author: "Dr. Jennifer Berman, MD"
 
 ![Health and Depression](/wp-content/uploads/2019/11/Artboard-1.png)
 
-_By_ _Jennifer Berman, MD_  
-_Assistant Professor, Urology_  
-_Director, Female Sexual Medicine Center_  
-_David Geffen School of Medicine at UCLA_  
-_And_ _Laura Berman, PhD_  
-_Director, The Berman Center, Chicago, Illinois_
+_By Jennifer Berman, MD, and Laura Berman, PhD
 
 Research has examined the impact of individual quality of life issues on sexual function, but little research has looked at the way the different quality of life measures interact with respect to sexual function complaints. 
 
