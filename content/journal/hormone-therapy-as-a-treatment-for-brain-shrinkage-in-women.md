@@ -5,7 +5,7 @@ italicWord: Women
 excerpt: 'In the subchapter Exploring Hormone Therapy Options we will delve into the importance of hormone regulation in maintaining women’s brain health. Estrogen...'
 category: Uncategorized
 publishedAt: "2024-09-25T09:55:56Z"
-updatedAt: "2026-12-06T21:21:16Z"
+updatedAt: "2026-12-08T21:21:16Z"
 readTime: 4
 wordCount: 986
 featuredImage: >-
@@ -103,7 +103,7 @@ Hormonal changes during perimenopause and menopause may coincide with brain fog,
 
 ### Does hormone therapy prevent dementia or Alzheimer's disease?
 
-Hormone therapy has not been proven to prevent dementia or Alzheimer's disease. It should not be started solely for dementia prevention. The World Health Organization's evidence review found insufficient evidence to recommend menopausal hormone therapy for dementia risk reduction in women younger than 65 and advised against initiating it in women aged 65 or older solely for this purpose.
+Hormone therapy has not been proven to prevent dementia or Alzheimer's disease. It should not be started solely for dementia prevention. The WHO guideline Risk reduction of cognitive decline and dementia, second edition (2026), does not recommend menopausal hormone therapy specifically to reduce the risk of cognitive decline or dementia in postmenopausal women aged 65 and older. It found insufficient evidence to advise for or against its use for this purpose in women under 65.
 
 ### Can estrogen improve memory and cognitive function?
 
