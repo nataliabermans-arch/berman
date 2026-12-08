@@ -7,7 +7,7 @@ excerpt: >-
   contraception Beverly women can trust for safe, timely pregnancy prevention.
 category: Menopause & Hormones
 publishedAt: "2019-07-16T00:00:00Z"
-updatedAt: "2026-12-05T05:39:44Z"
+updatedAt: "2026-12-08T05:39:44Z"
 readTime: 10
 wordCount: 2222
 featuredImage: "https://bermansexualhealth.com/wp-content/uploads/2023/02/Plan-B-One-Step.jpg"
@@ -17,7 +17,7 @@ author: "Dr. Jennifer Berman, MD"
 
 A moment of contraceptive failure doesn’t have to become a crisis. Emergency contraception is a powerful tool that gives you a second chance to prevent pregnancy after unprotected sex. Understanding how to use it correctly and where to access it quickly is key to feeling secure and in control. This article will provide a clear overview of your options, from the morning-after pill to other effective methods. We believe knowledge is empowering, especially when it comes to your body. We’ll discuss everything you need to know, including how to get personalized advice on emergency contraception in Beverly Hills from a women’s health expert who prioritizes your comfort and care.
 
-When normal methods of birth control fail, it’s best to have an emergency backup ready at hand. Enter Plan B: the emergency contraception pill, also known as the “morning after” pill. If a condom breaks or you’re otherwise worried about unprotected sex, Plan B will prevent 75-89% of unplanned pregnancies if taken in the three days after sex.
+When normal methods of birth control fail, it’s best to have an emergency backup ready at hand. Enter Plan B: the emergency contraception pill, also known as the “morning after” pill. Plan B One-Step lowers the chance of pregnancy when taken as soon as possible within 72 hours of unprotected sex. The sooner it is taken, the better it works.
 
 ## Quick Summary
 
@@ -153,4 +153,4 @@ Emergency contraception provides an important option after unprotected sex or co
 
 Taking action promptly is important because emergency contraception methods have different time windows and levels of effectiveness. If you are unsure which option is appropriate, a pharmacist or qualified healthcare professional can help you understand the choices.
 
-For women in Beverly Hills seeking guidance about contraception and sexual health, a consultation with [Dr Jennifer R. Berma](/contact/) can help clarify available options and support informed decisions about reproductive health.
+For women in Beverly Hills seeking guidance about contraception and sexual health, a consultation with [Dr Jennifer R. Berman](/contact/) can help clarify available options and support informed decisions about reproductive health.
