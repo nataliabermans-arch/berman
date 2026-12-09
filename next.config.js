@@ -33,13 +33,25 @@ const spreadsheetRedirects = [
         {
     source: "/aviva-labiaplasty-cost-california/",
     destination:
-      "https://bermansexualhealth.com/aviva-labiaplasty-before-after/",
+      "https://bermansexualhealth.com/vaginal-rejuvenation-expert/",
     permanent: true,
   },
           {
     source: "/aviva-labiaplasty-reviews-guide/",
     destination:
-      "https://bermansexualhealth.com/aviva-labiaplasty-before-after/",
+      "https://bermansexualhealth.com/vaginal-rejuvenation-expert/",
+    permanent: true,
+  },
+            {
+    source: "/aviva-labiaplasty-before-after/",
+    destination:
+      "https://bermansexualhealth.com/vaginal-rejuvenation-expert/",
+    permanent: true,
+  },
+              {
+    source: "/aviva-procedure-before-after/",
+    destination:
+      "https://bermansexualhealth.com/vaginal-rejuvenation-expert/",
     permanent: true,
   },
   {
