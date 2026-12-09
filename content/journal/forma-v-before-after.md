@@ -6,7 +6,7 @@ excerpt: >-
   Explore Forma V before and after expectations, treatment sessions, possible results, recovery, and safety considerations before deciding if it is right for you.
 category: Vaginal Rejuvenation
 publishedAt: "2025-12-30T13:40:21Z"
-updatedAt: "2026-12-04T05:56:34Z"
+updatedAt: "2026-12-09T05:56:34Z"
 readTime: 23
 wordCount: 5211
 featuredImage: >-
@@ -15,25 +15,25 @@ originalUrl: "https://bermansexualhealth.com/forma-v-before-after/"
 author: "Dr. Jennifer Berman, MD"
 ---
 
-Let’s talk results. When you’re considering an intimate wellness treatment, you want proof it actually works. That’s why looking at **Forma V before and after** photos and stories is so powerful. So, _what is Forma V?_ It’s a surprisingly gentle treatment that uses radiofrequency warmth to rebuild your body’s own collagen. This means you can expect both immediate improvements in tightness and long-term benefits that develop over a few months. We’ll break down the timeline and show you exactly what this comfortable, confidence-restoring journey looks like.
+Let's talk results. When you're considering an intimate wellness treatment, it's natural to want to know what it can do. Forma V before-and-after photos and patient stories can show what individual patients have experienced, but they do not show that you will get the same results. Forma V is a non-surgical radiofrequency treatment that uses controlled heat to treat vaginal tissue. This guide explains how it works, what the research says, what a treatment schedule looks like, and what to ask your provider.
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Quick Summary
+# Quick Summary
 
-- **Forma V is a radiofrequency treatment:** It uses controlled heat delivered through an applicator to treat vaginal tissue. The treatment is intended to address concerns such as vaginal laxity and dryness.
-- **Results should not be assumed or guaranteed:** The original article describes possible changes in comfort and tissue tightness, but individual outcomes can vary. Strong clinical evidence supporting these benefits remains limited.
-- **Treatment schedules vary:** The original article mentions different schedules, including two to three sessions and intervals of four to six weeks. A qualified clinician should determine whether treatment is appropriate and discuss the proposed schedule.
-- **Before-and-after claims need evidence:** Photographs and patient stories can illustrate individual experiences, but they do not establish that Forma V will produce the same results for everyone.
-- **Understand the safety and evidence limitations:** The FDA has raised concerns about marketing energy-based devices for vaginal rejuvenation. Patients should discuss the evidence, potential risks, alternatives, and realistic expectations before deciding.
+- **Forma V is a radiofrequency treatment:** It uses controlled heat delivered through an applicator to treat vaginal tissue, and it is marketed for concerns such as vaginal laxity and dryness.
+- **Results are not guaranteed:** Individual outcomes vary, and strong clinical evidence for these benefits remains limited.
+- **One typical schedule:** Most patients have three sessions, four to six weeks apart. Your provider sets your schedule after a consultation.
+- **Before-and-after photos have limits:** Photographs and patient stories illustrate individual experiences. They do not show that Forma V will produce the same results for everyone.
+- **Know the evidence and FDA concerns:** The FDA has raised concerns about marketing energy-based devices for vaginal rejuvenation. Discuss the evidence, risks, alternatives and realistic expectations before deciding.
 
-## What Is Forma V and How Does It Work?
+# What Is Forma V and How Does It Work?
 
-Forma V is a non-surgical treatment that uses radiofrequency energy to deliver controlled heat to vaginal tissue. It is marketed for concerns such as vaginal laxity and dryness, but patients should understand that the evidence supporting these uses is limited and that results are not guaranteed.
+Forma V is a non-surgical treatment that uses radiofrequency (RF) energy to deliver controlled heat to vaginal tissue through a small applicator. It is marketed for concerns such as vaginal laxity and dryness, but the evidence supporting these uses is limited and results are not guaranteed.
 
-The treatment uses an applicator to deliver radiofrequency energy to the treatment area. The intended effect is to heat the tissue and stimulate a response associated with collagen production. However, the proposed mechanism does not by itself prove that the treatment will improve symptoms, restore sensation, or produce lasting changes.
+The intended effect is to warm the tissue and stimulate a response associated with collagen production. A proposed mechanism does not by itself prove that the treatment will improve symptoms, restore sensation or produce lasting change.
 
-Forma V is sometimes discussed in connection with concerns that may occur after childbirth or during menopause. These symptoms can have different causes, so an appropriate evaluation is important before choosing a treatment. A consultation should cover the patient's symptoms, medical history, treatment alternatives, available evidence, and possible risks.
+Forma V is sometimes discussed for concerns that can occur after childbirth or during menopause. These symptoms have different causes, so an evaluation of your symptoms, medical history, alternatives, available evidence and possible risks should come first.
 
 For readers comparing treatment options, the key question is not simply how the technology works, but whether reliable clinical evidence supports the specific benefit being claimed.
 
@@ -61,23 +61,23 @@ The treatment experience and recovery may also differ between patients. Before p
 
 So, how does it actually work? During a Forma V session, a small, smooth wand—about the size of a tampon—is used to gently heat the vaginal tissues. This warmth is incredibly productive. The RF energy stimulates your body’s natural healing response, encouraging the production of new collagen and elastin fibers. These are the essential building blocks that give your tissue its firmness and elasticity. This process also increases blood flow to the area, which further contributes to healthier, more responsive tissue. It’s a targeted approach to [vaginal rejuvenation](/services/vaginal-rejuvenation/) that works with your body to create lasting improvements from the inside out.
 
-#### Addressing Genitourinary Syndrome of Menopause (GSM)
+# Addressing Genitourinary Syndrome of Menopause (GSM)
 
-Menopause can bring on a collection of symptoms known as Genitourinary Syndrome of Menopause (GSM), which often includes vaginal dryness, irritation, and discomfort during intimacy. For many women, these changes can be frustrating and impact their quality of life. This is where Forma V provides a targeted, non-hormonal solution. The treatment uses gentle radiofrequency energy to warm the vaginal tissues, which stimulates your body’s natural collagen production. This process helps restore elasticity and improves blood flow, leading to better natural lubrication and a reduction in discomfort. It’s an effective way to address the root cause of GSM symptoms, helping you feel more comfortable and confident without resorting to surgery or daily creams.
+Menopause can bring Genitourinary Syndrome of Menopause (GSM), which often includes vaginal dryness, irritation and discomfort during intimacy. Forma V does not use hormones, but the evidence that radiofrequency treatment improves GSM symptoms is limited.
 
-## Your Forma V Results: What to Expect Before and After
+Because these symptoms can have several causes, talk with a qualified clinician about your symptoms and all of your treatment options before choosing a device-based treatment.
 
-Deciding to move forward with a treatment like Forma V is a big step, and naturally, you want to know what the results will look like. It’s exciting to think about the changes ahead, from renewed confidence to improved comfort. The great thing about Forma V is that the results are both immediate and progressive, meaning you’ll feel some improvements right away while others develop over time as your body’s natural healing processes kick in.
+# Your Forma V Results: What to Expect Before and After
 
-This treatment is all about stimulating your body to produce new collagen and elastin, which are the building blocks of firm, healthy tissue. Think of it as waking up your body’s own rejuvenation system. The process is gradual, but the outcome is a more youthful and functional vaginal tissue. We’ll walk through the timeline, from the initial changes you might feel within days to the full, lasting results you can expect in the following weeks and months. Understanding this journey helps you appreciate the process and look forward to the final outcome.
+Results with Forma V vary from person to person, and no outcome or timeline is guaranteed. The sections below explain what is known about timing, how long any improvement may last, and how many sessions patients typically have.
 
-### What Changes Will You Notice Right Away?
+# What Changes Will You Notice Right Away?
 
-You should not assume that Forma V will produce an immediate or noticeable improvement. Although the original article describes patients reporting changes in tightness and bladder control within a few weeks, individual experiences can vary, and these reports do not establish that the treatment will reliably produce those results.
+Do not assume that Forma V will produce an immediate or noticeable improvement. Some patients report changes within a few weeks, but individual experiences vary, and these reports do not show that the treatment will reliably produce those results.
 
-The treatment is intended to deliver radiofrequency energy to vaginal tissue. Any proposed collagen-related response develops over time, so an immediate sensation or perceived change should not be confused with a proven long-term outcome.
+Any collagen-related response develops over time, so an immediate sensation should not be confused with a long-term outcome.
 
-If you are considering Forma V for urinary leakage, vaginal dryness, or discomfort, discuss the cause of your symptoms with a qualified clinician first. Ask what improvement is realistically supported by clinical evidence and how the outcome would be evaluated.
+If you are considering Forma V for urinary leakage, vaginal dryness or discomfort, first discuss the cause of your symptoms with a qualified clinician. Ask what improvement is realistically supported by clinical evidence and how your outcome will be evaluated.
 
 ### When Will You See Long-Term Results?
 
@@ -91,15 +91,13 @@ A 2024 systematic review of energy-based interventions for genitourinary syndrom
 
 Read the [2024 systematic review on PubMed](https://pubmed.ncbi.nlm.nih.gov/38508858/) for further context.
 
-### How Long Do Forma V Results Last?
+# How Long Do Forma V Results Last?
 
-There is not enough reliable evidence to promise that Forma V results will last for a specific period, such as 12 to 18 months. The duration of any reported improvement may vary, and patients should not assume that annual maintenance will be necessary or effective.
+There is not enough reliable evidence to promise that Forma V results will last for a specific period. The duration of any improvement varies, and you should not assume that annual maintenance will be necessary or effective.
 
-The original article states that results typically last 12 to 18 months and suggests a yearly follow-up session. These figures should be understood as claims made in the original article, not as a guaranteed or universally established treatment outcome.
+Before agreeing to repeat sessions, ask your provider what clinical evidence supports the expected duration of benefit, how improvement will be measured and whether additional treatments carry known risks.
 
-Before agreeing to repeat sessions, ask your provider what clinical evidence supports the expected duration of benefit, how improvement will be measured, and whether there are known risks associated with additional treatments.
-
-If you are comparing treatment options, you can also read [Is Vaginal Rejuvenation Safe? Evidence, Limitations, and Questions to Ask](/is-vaginal-rejuvenation-safe/). The evidence and limitations of a treatment are important when deciding whether a claimed result is realistic.
+If you are comparing options, read [Is Vaginal Rejuvenation Safe? Evidence, Limitations, and Questions to Ask](/is-vaginal-rejuvenation-safe/). Evidence and limitations matter when deciding whether a claimed result is realistic.
 
 ### How Many Forma V Sessions Will You Need?
 
@@ -110,9 +108,10 @@ The article describes treatment plans involving two to three sessions, with inte
 Before starting a treatment series, ask the provider why a particular number of sessions is being recommended, what evidence supports that schedule, what outcome will be assessed, and whether further sessions would be appropriate if you do not notice a meaningful improvement.
 
 You can also review [Who Is a Candidate for Vaginal Rejuvenation? Eligibility and Consultation Guide](/how-does-one-qualify-for-vaginal-rejuvenation/) to understand why treatment suitability should be assessed individually.
-### A Look at Visual and Functional Changes
 
-Forma V is designed to address some of the most common concerns that come with aging, childbirth, and hormonal shifts. Functionally, you can expect relief from issues like vaginal dryness and general discomfort. The treatment helps make the vaginal canal firmer and more lubricated, which often leads to enhanced sensation and greater satisfaction during intimacy. As an expert in vaginal rejuvenation, Dr. Berman finds that patients also appreciate the external improvements, such as a tighter, more youthful appearance of the labia. It’s a comprehensive approach to restoring both comfort and confidence in your intimate health.
+# A Look at Visual and Functional Changes
+
+Patients report a range of experiences after Forma V, including changes in comfort, dryness and the appearance of the labia. These are individual reports, and they do not show that every patient will see the same changes. Ask your provider what improvement is realistically supported by clinical evidence for your specific concern.
 
 #### Improved Tissue Tightness and Appearance
 
@@ -138,9 +137,9 @@ The Forma V treatment itself is quick, comfortable, and happens right in the off
 
 During your appointment, you’ll be made comfortable in a private treatment room. The procedure begins with the gentle insertion of a small, smooth wand, which is designed to fit comfortably within the vaginal canal. This wand delivers controlled radiofrequency energy, creating a sensation most women describe as a pleasant, soothing warmth. There’s no pain or discomfort involved. This gentle heat is the key to the treatment’s success, as it penetrates the tissue to stimulate your body’s natural production of collagen and elastin. It’s a simple, effective process that works with your body to restore tone and function from the inside out, all part of a comprehensive approach to Forma V treatment.
 
-#### How Long Does a Session Take?
+# How Long Does a Session Take?
 
-One of the best things about Forma V is how easily it fits into a busy schedule. Each session is remarkably quick, typically lasting only about 20 to 30 minutes from start to finish. Because there’s no downtime required, you can return to your daily activities immediately afterward. For optimal, long-lasting results, most patients benefit from an initial series of three treatments, spaced about four to six weeks apart. This schedule gives your body the time it needs to build new collagen and elastin between appointments, ensuring each session builds upon the last. It’s a convenient and efficient alternative to other methods like the Votiva treatment.
+Sessions are short in-office appointments, typically about 20 to 30 minutes. Most patients have three sessions, four to six weeks apart, and your provider will confirm your schedule. Ask whether you can return to normal activities right away and which activities to avoid.
 
 ### What to Do After Your Treatment
 
@@ -154,9 +153,13 @@ Ask your provider which activities to avoid, when you can resume them, what symp
 
 Let’s take a closer look at those first 48 to 72 hours. While you can get back to your routine immediately, your body is already hard at work responding to the treatment. You might feel a slight warmth or sensitivity in the area, which is completely normal and a sign that the radiofrequency energy has initiated the healing process. By avoiding activities like intense exercise and intercourse, you’re giving the tissue an uninterrupted window to begin producing new, healthy collagen. This simple aftercare is key to achieving the best possible outcome from your Forma V treatment, ensuring you get the full benefits of increased tightness, improved lubrication, and overall comfort.
 
-## How Does Forma V Compare to Other Rejuvenation Treatments?
+# How Does Forma V Compare to Other Rejuvenation Treatments?
 
-When you’re exploring your options for intimate wellness, it’s helpful to understand how different treatments work. Forma V stands out because it offers significant results without the complexities of surgery. Let’s break down how it compares to other common approaches.
+Surgical and non-surgical options address different concerns. A surgical procedure such as a vaginoplasty involves incisions and a longer recovery. Forma V is called non-surgical because it uses an applicator to deliver radiofrequency energy rather than an incision, but non-surgical does not mean risk-free, and convenience alone does not show that a treatment is effective or appropriate.
+
+Other radiofrequency treatments, such as ThermiVa, share the same goal of heating tissue to stimulate collagen. Evidence comparing one device against another is limited, so ask your provider why a specific device is being recommended for you.
+
+If you are considering this treatment, review the available evidence, ask about possible risks and discuss other options. You can read more about the [Vaginal Rejuvenation Service](/services/vaginal-rejuvenation/) and discuss with Dr. Jennifer Berman whether any treatment is appropriate for you.
 
 ### Forma V vs. Surgical Options: What’s the Difference?
 
@@ -192,9 +195,9 @@ Your treatment plan will be tailored to you, but most women achieve their desire
 
 To maintain your results long-term, we usually recommend a follow-up treatment about once a year. Think of it as a simple way to keep everything feeling great. This predictable schedule makes it easy to plan for and helps you continue enjoying the benefits for years to come, including relief from issues like mild incontinence.
 
-## Understanding the Cost of Forma V
+# Understanding the Cost of Forma V
 
-Investing in your intimate wellness is a personal decision, and understanding the financial aspect is a key part of the process. The cost of Forma V can vary, but it’s helpful to know what to expect so you can plan accordingly. Think of it not just as a price tag, but as an investment in your comfort, confidence, and overall quality of life. While the final cost will depend on your individual needs and treatment plan, we can break down the typical pricing structure and the factors that influence it. This transparency helps you make an informed choice that feels right for you and your goals.
+The cost of Forma V depends on the clinic, its location, your provider's training and experience, and the number of sessions in your plan. Some practices offer packages for a series of sessions. The best way to get an exact quote is a personalized consultation, where you can also ask what each session includes.
 
 ### Typical Cost Per Session and Packages
 
@@ -218,13 +221,13 @@ Do not assume that a treatment is risk-free simply because it is non-surgical or
 
 For a broader discussion of treatment-related concerns, read [Vaginal Rejuvenation Risks and Side Effects: What Patients Should Know](/side-effects-of-vaginal-rejuvenation/).
 
-### Who Should Consider Other Options?
+# Who Should Consider Other Options?
 
-While Forma V is a fantastic option for many women, it’s not a universal solution. The best results come from matching the right person with the right treatment. A thorough consultation is the first and most important step to ensure this is the best choice for you. Women with an active pelvic infection, urinary tract infection, or certain skin conditions in the treatment area may need to postpone the procedure. Dr. Berman’s personalized approach to women’s wellness means your unique health history and goals are always the top priority, ensuring any recommended treatment is both safe and effective for you.
+Forma V is not a universal solution, and a thorough consultation is the first step in deciding whether it fits you. Women with an active pelvic infection, a urinary tract infection or certain skin conditions in the treatment area may need to postpone the procedure. Dr. Berman's personalized approach means your health history and goals are always the priority.
 
-### Is the Treatment Uncomfortable? Here’s the Truth
+# Is the Treatment Uncomfortable?
 
-Many people hear “radiofrequency” and immediately wonder if the treatment will be painful. With Forma V, you can put that worry aside. The vast majority of women describe the sensation as a comfortable, gentle warmth, much like a hot stone massage. The applicator is designed for comfort, and the temperature is carefully monitored to remain therapeutic without causing any pain. In fact, the procedure is so comfortable that no anesthesia or numbing cream is required. This focus on a painless experience is a core part of what makes this type of vaginal rejuvenation such a popular and positive choice.
+Many patients describe Forma V as a gentle warmth, but experiences vary. Ask your provider what sensations to expect, how the temperature is monitored, and whether any discomfort or temporary sensitivity is possible.
 
 ### The High Rate of Patient Satisfaction
 
@@ -254,9 +257,9 @@ For many women, hormonal treatments aren’t an option—or simply not a prefere
 
 While many women report feeling a difference almost immediately, the full benefits of Forma V unfold over time. You might notice improvements in tightness and bladder control within the first couple of weeks. The real magic happens as your body responds to the radiofrequency energy by building new collagen. This process occurs gradually, with optimal results typically appearing over the following 6 to 12 weeks. Each session builds on the last, so improvements continue for several months after your treatment plan is complete. The goal is a natural-looking and feeling restoration of your vaginal tissues, leading to increased comfort and sensation.
 
-### How to Decide if Forma V Is Right for You
+# How to Decide if Forma V Is Right for You
 
-Ultimately, choosing Forma V is about making an informed decision for your body. It’s a safe and proven non-surgical way to address common concerns that arise from aging, childbirth, and hormonal changes. If you’re dealing with discomfort, dryness, or a loss of confidence in your intimate life, this treatment can make a significant difference. The best way to know for sure if it’s the right fit is to have an open conversation about your symptoms and goals. We encourage you to [schedule a consultation](/contact/) to discuss your unique needs and create a personalized wellness plan that helps you feel your best.
+Forma V is a non-surgical option for concerns that can arise from aging, childbirth and hormonal changes. Whether it is appropriate for you depends on what is causing your symptoms, your health history and the evidence for the proposed use. The best way to find out is an open conversation about your symptoms and goals. Schedule a consultation to discuss your needs and create a personalized plan. We encourage you to [schedule a consultation](/contact/) to discuss your unique needs and create a personalized wellness plan that helps you feel your best.
 
 
 [SCHEDULE A CONSULTATION](/contact/)
@@ -299,4 +302,4 @@ Before-and-after photographs and individual experiences may help explain what a 
 
 The FDA has raised concerns about energy-based devices promoted for vaginal rejuvenation, and published research has identified limitations in the available evidence. Anyone considering Forma V should discuss the potential benefits, uncertainties, risks, and alternatives with a qualified clinician.
 
-[Dr. Jennifer R. Berman](/) can discuss your concerns and help you understand the treatment options that may be appropriate for your circumstances. You can review the [Vaginal Rejuvenation Service](/services/vaginal-rejuvenation/) before arranging a consultation.
+[Dr. Jennifer Berman](/) can discuss your concerns and help you understand the treatment options that may be appropriate for your circumstances. You can review the [Vaginal Rejuvenation Service](/services/vaginal-rejuvenation/) before arranging a consultation.
