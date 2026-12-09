@@ -5,7 +5,7 @@ italicWord: Party
 excerpt: 'Exclusive b-roll footage: ‘The Doctors’ co-host Dr. Jennifer Berman and ‘Below Deck’ star Captain Sandy Yawn on the red carpet at the Primary Wave 13th...'
 category: Sexual Health
 publishedAt: "2023-03-24T20:58:11Z"
-updatedAt: "2026-01-19T05:42:07Z"
+updatedAt: "2026-12-10T05:42:07Z"
 readTime: 2
 wordCount: 74
 featuredImage: >-
