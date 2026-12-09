@@ -16,6 +16,8 @@ originalUrl: "https://bermansexualhealth.com/how-to-increase-female-arousal/"
 author: "Dr. Jennifer Berman, MD"
 ---
 
+By Dr. Jennifer Berman
+
 Let’s be honest: we’ve all been fed a lot of myths about female sexuality. These outdated ideas can create confusion, pressure, and a feeling that something is wrong with us if our bodies don’t respond a certain way. It’s time to separate fact from fiction. True arousal is unique to every woman and is influenced by everything from hormones to emotional safety. This guide cuts through the noise to give you the truth. We will debunk common misconceptions and provide a clear, science-backed roadmap to understanding your own body, helping you discover **how to increase female arousal** by focusing on what genuinely works for you.
 
 [SCHEDULE A CONSULTATION](/contact/)
@@ -199,15 +201,15 @@ Addyi (flibanserin) is a prescription medication used for acquired, generalized 
 
 Addyi is not a general medication for physical arousal, vaginal lubrication, or sexual performance. It is taken once daily at bedtime and requires a clinician's assessment of eligibility, possible benefits, medication interactions, and safety.
 
-The [FDA-approved Addyi prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022526s013lbl.pdf) warns about low blood pressure and fainting risks in certain situations, including interactions with alcohol and some medications. It is contraindicated in people with hepatic impairment and with moderate or strong CYP3A4 inhibitors.
+Addyi carries a boxed warning about low blood pressure and fainting when combined with alcohol. The FDA-approved prescribing information also warns about low blood pressure and fainting risks with some medications. Addyi is contraindicated in people with hepatic impairment and with moderate or strong CYP3A4 inhibitors.
 
-### Be Careful With O-Shot and G-Shot Claims
+# Be Careful With O-Shot and G-Shot Claims
 
-The O-Shot and G-Shot are marketed as procedures intended to improve sexual sensation or pleasure. However, claims that these injections reliably increase arousal, sensitivity, or orgasm intensity should not be treated as established medical outcomes.
+The O-Shot is an in-office PRP treatment that has been studied for its role in sexual function. Evidence is limited.
 
-Evidence supporting these procedures remains limited, and they should not be described as proven treatments for female sexual arousal difficulties. Before considering either procedure, ask about the quality of clinical evidence, possible complications, expected outcomes, alternatives, and total cost.
+The G-Shot is also marketed as a procedure intended to improve sexual sensation or pleasure. Claims that these injections reliably increase arousal, sensitivity, or orgasm intensity should not be treated as established medical outcomes, and they should not be described as proven treatments for female sexual arousal difficulties.
 
-A qualified clinician should explain the uncertainties rather than promise a specific improvement.
+Before considering either procedure, ask about the quality of clinical evidence, possible complications, expected outcomes, alternatives, and total cost. A qualified clinician should explain the uncertainties rather than promise a specific improvement.
 
 ### Address Vaginal Dryness and Pain
 
@@ -270,13 +272,17 @@ Think of fantasy as a workout for your libido. It’s a private space where you 
 
 Sharing fantasies can be an incredibly intimate and exciting experience that brings you and your partner closer. It doesn’t have to be a big, dramatic reveal. You can start small by talking about a favorite memory together or a scene from a movie you both found romantic. According to the Mayo Clinic, trying new things like different positions, locations, or introducing fantasies can help spark desire. You could also explore reading erotica aloud or trying out a new toy together. The goal is to break the routine and introduce an element of novelty and playfulness back into your sex life. It’s all about creating a shared experience that feels both safe and thrilling.
 
+According to [the Mayo Clinic](https://www.mayoclinic.org/diseases-conditions/low-sex-drive-in-women/diagnosis-treatment/drc-20374561), trying new things like different positions, locations, or introducing fantasies can help spark desire.
+
 ### Use resources for self-discovery
 
-If you’re not sure where to start, there are plenty of resources to guide you. Erotica, whether in book or audio form, can provide inspiration and help you discover new interests. You might also find that journaling about your desires helps you connect with your inner world. For some, negative thoughts or beliefs about sex can get in the way of desire. Therapies like Cognitive Behavioral Therapy (CBT) can be incredibly effective at helping you change these thought patterns and build a healthier, more positive view of your sexuality. Exploring your desires is a personal journey, and using these tools can make it a deeply rewarding one. When you feel ready, you can explore treatments like the O-Shot to enhance physical sensation and make these new discoveries even more pleasurable.
+If you’re not sure where to start, there are plenty of resources to guide you. Erotica, whether in book or audio form, can provide inspiration and help you discover new interests. You might also find that journaling about your desires helps you connect with your inner world. For some, negative thoughts or beliefs about sex can get in the way of desire. Therapies like Cognitive Behavioral Therapy (CBT) can be incredibly effective at helping you change these thought patterns and build a healthier, more positive view of your sexuality. Exploring your desires is a personal journey, and using these tools can make it a deeply rewarding one. If you would like to discuss medical options, ask your clinician about the evidence and risks first. The O-Shot, for example, has been studied for its role in sexual function, but evidence is limited.
 
 ## When Should You See a Professional About Female Arousal Problems?
 
 You should consider speaking with a healthcare professional when ongoing changes in arousal or sexual desire cause personal distress, affect your relationship, or occur alongside symptoms such as vaginal dryness, pain, or other physical changes. You do not need to wait until the problem becomes severe to ask for help.
+
+The [Mayo Clinic's guide to female sexual dysfunction](https://www.mayoclinic.org/diseases-conditions/female-sexual-dysfunction/symptoms-causes/syc-20372547) discusses evaluation and treatment approaches, including lifestyle changes, counseling, and options for vaginal discomfort.
 
 ### Recognize When Low Arousal Needs Attention
 
