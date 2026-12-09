@@ -7,7 +7,7 @@ excerpt: >-
   treatment helps with bladder leaks, pelvic floor strength, and confidence.
 category: Pelvic & Urinary
 publishedAt: "2025-12-24T20:59:53Z"
-updatedAt: "2026-02-10T09:23:07Z"
+updatedAt: "2026-12-10T09:23:07Z"
 readTime: 22
 wordCount: 5116
 featuredImage: >-
@@ -20,17 +20,21 @@ Living with bladder leaks or pelvic weakness can quietly shrink your world, maki
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+# Quick Summary
 
-- **Emsella does the pelvic floor work for you**: The treatment delivers the power of 11,000 perfectly executed Kegels in a single 30-minute session, strengthening your muscles while you relax fully clothed.
-- **The benefits go beyond bladder control**: A stronger pelvic floor can also lead to improved sexual satisfaction, better core stability, and a renewed sense of confidence in your daily activities.
-- **Expect a convenient process with no downtime**: A full treatment course is typically six sessions over three weeks, and you can return to your normal routine immediately after each appointment.
+- **Emsella uses electromagnetic energy to stimulate the pelvic floor.** You sit fully clothed on a chair while the treatment triggers deep muscle contractions. Emsella is FDA-cleared for the treatment of urinary incontinence, and results vary by patient.
+- **A typical course is six sessions.** Each session lasts about 28 minutes, scheduled twice a week over three weeks.
+- **Most patients have no downtime.** You can usually return to your normal routine right after an appointment.
+- **It is not right for everyone.** Pregnancy, metal implants, and certain medical conditions can rule out treatment, so a consultation comes first.
+- **Treatment is usually self-pay.** Emsella is typically not covered by insurance.
 
-## What is Emsella and How Does It Work?
+# What Is Emsella and How Does It Work?
 
-If you’ve ever felt that frustrating little leak when you laugh, sneeze, or jump, you know how much it can impact your confidence. For years, the standard advice has been to do Kegel exercises, but let’s be honest—it’s hard to know if you’re doing them right, and even harder to stay consistent. Emsella is a groundbreaking treatment that takes the guesswork and effort out of strengthening your pelvic floor. Think of it as an incredibly powerful, automated workout for the muscles that matter most for bladder control and core stability, all while you sit back and relax.
+Emsella is a non-invasive treatment that uses high-intensity focused electromagnetic (HIFEM) energy to stimulate your pelvic floor muscles while you sit fully clothed on a specialized chair. It is designed to strengthen the pelvic floor and restore neuromuscular control. Emsella is FDA-cleared for the treatment of urinary incontinence. Results vary by patient.
 
-The best part? You remain fully clothed and simply sit on a specialized chair for the entire session. This non-invasive approach uses advanced technology to restore neuromuscular control, effectively rehabilitating your pelvic floor muscles without any surgery or downtime. It’s a straightforward and comfortable way to address the root cause of incontinence and reclaim your freedom. Dr. Berman offers Emsella Incontinence Therapy as a way to help women regain control and live without worry. It’s a true game-changer for anyone who wants to get back to living life on their own terms, free from the constant concern about bladder leaks.
+For years, the standard advice for bladder leaks has been Kegel exercises, but it is hard to know if you are doing them right, and harder to stay consistent. Emsella takes the guesswork out of the process. The treatment requires no surgery, and most patients have no downtime. FDA clearance means the device met FDA requirements to be marketed for that indication.
+
+Dr. Berman offers Emsella Incontinence Therapy for women dealing with bladder leaks. To compare what the treatment can and cannot do, read our [Emsella chair benefits guide](/emsella-chair-benefits-guide/).
 
 ### The Tech That Powers the Emsella Chair
 
@@ -52,9 +56,11 @@ If you’ve ever experienced a little leak when you laugh, cough, or jump, you�
 
 This isn’t just about managing bladder leaks. A strong pelvic floor is fundamental to your core stability, comfort, and sexual health. Whether you’re looking to get back to your favorite high-impact workout without worry, feel more confident day-to-day, or enhance your sexual satisfaction, Emsella can help. It’s a proactive step toward restoring function and improving your quality of life. Many women who are in good general health find this treatment to be a perfect fit for their wellness goals, helping them feel strong and in control of their bodies again.
 
-### How Common Are Pelvic Floor Issues?
+# How Common Are Pelvic Floor Issues?
 
-It’s easy to feel isolated when dealing with something as personal as bladder leaks, but these issues are far more widespread than you might think. Research shows that pelvic floor disorders affect a significant portion of the female population. In fact, studies indicate that at least one in three women will experience a pelvic floor disorder at some point in her life. It’s not just a condition that affects older women, either; it can impact women at various stages of life. The feeling of a weak pelvic floor or unexpected leaks is a shared experience for millions, yet it often remains a silent struggle. Understanding just how common this is can be the first step toward seeking a solution and realizing you don’t have to simply accept it as your new normal.
+Very common. Bladder leaks can feel isolating, but they are far more widespread than most people think, and they affect women at various stages of life.
+
+According to the [National Institute of Diabetes and Digestive and Kidney Diseases](https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/definition-facts), part of the NIH, approximately half of all women experience urinary incontinence, and women are more likely to develop it during and after pregnancy, childbirth, and menopause. Stress incontinence is leaking during activities like coughing, laughing, or running, while urgency incontinence is leaking after a sudden, strong need to urinate. Understanding how common this is can be the first step toward seeking help, and you do not have to accept it as your new normal.
 
 ### Common Causes of Pelvic Floor Weakness
 
@@ -111,11 +117,13 @@ One of the best things about Emsella is that it’s known for having very few si
 
 Fitting treatment into a busy schedule is a real concern, but Emsella is designed for convenience. Each session lasts about 30 minutes—short enough to fit into a lunch break. To achieve the best possible results, a full course of treatment is typically recommended. This usually involves six sessions scheduled twice a week over three consecutive weeks. This structured plan ensures your pelvic floor muscles get the consistent strengthening they need for lasting improvement. Following this schedule helps you get the most out of the full range of services designed to support your wellness goals.
 
-## When Will You See Results from Emsella?
+# When Will You See Results from Emsella?
 
-One of the most common questions about any new treatment is, “When will I see results?” With Emsella, the answer is often sooner than you might think. Because the technology works to strengthen your pelvic floor muscles from the inside out, many women report feeling a difference within just a few sessions. The process is designed to be both effective and efficient, delivering noticeable improvements without a lengthy recovery period.
+Some women notice a difference within a few sessions, and results continue to build in the weeks after your final session. Results vary by patient.
 
-The key to achieving these results is consistency. Following a structured treatment plan allows your pelvic floor to build strength progressively, leading to lasting changes in bladder control and pelvic support. Think of it like a highly targeted workout program for a crucial set of muscles—one you can do fully clothed in under 30 minutes. From your first session to long-term maintenance, the goal is to restore your confidence and help you feel more like yourself again.
+Consistency matters. A typical course is six sessions of about 28 minutes, scheduled twice a week over three weeks, which lets your pelvic floor build strength gradually. In a [2024 study in Therapeutics and Clinical Risk Management](https://pubmed.ncbi.nlm.nih.gov/39640007/), 35 women received six HIFEM sessions on the Emsella chair, twice weekly for 28 minutes, and their incontinence symptom scores improved at one month. The study was small and had no control group, so more research is needed.
+
+To learn what you may feel during and after treatment, see our guide to [Emsella chair side effects](/emsella-chair-side-effects/).
 
 ### The Data Behind Emsella’s Success
 
@@ -190,14 +198,33 @@ Your journey will begin with an initial consultation, which is a crucial step in
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Frequently Asked Questions
 
-**Does the Emsella treatment hurt?** Not at all. You will feel a distinct tingling sensation and the strong contractions of your pelvic floor muscles, but it isn’t painful. The intensity is adjustable to ensure you remain comfortable throughout the entire session. Most people find the sensation unusual at first but quickly get used to it and can relax, read, or use their phone during the treatment.
+# Frequently Asked Questions
 
-**How soon will I notice a difference in my symptoms?** While every woman’s body responds differently, many report feeling a subtle improvement after just two or three sessions. The results are cumulative, meaning they build upon each other. You can expect to see the most significant improvements in bladder control and pelvic strength in the weeks following the completion of your full treatment plan.
+## Does the Emsella treatment hurt?
+Most women describe a tingling sensation and strong, but not painful, pelvic floor contractions. The intensity can be adjusted so you stay comfortable.
 
-**Is there any downtime after a session?** There is absolutely no downtime required. You can immediately return to your daily routine right after your 30-minute appointment. This is a completely non-invasive procedure, so you can head back to work, run errands, or even go to the gym without any restrictions or recovery time.
+## Is Emsella FDA-approved?
+Emsella is FDA-cleared for the treatment of urinary incontinence. FDA clearance means the device met FDA requirements to be marketed for that indication. Results vary by patient.
 
-**Can Emsella also improve my sexual health?** Yes, this is a significant benefit for many women. A stronger pelvic floor directly contributes to enhanced sexual wellness. By toning these essential muscles, the treatment can increase sensation and muscle control, which often leads to more satisfying intimacy and stronger orgasms.
+## How soon will I notice a difference?
+Some women notice a change after a few sessions. Results are cumulative, and you may see more improvement in the weeks after your full treatment plan.
 
-**How is this different from just doing Kegel exercises at home?** Think of Emsella as the most effective pelvic floor workout possible. While Kegels are helpful, it’s difficult to isolate the right muscles and perform them with enough intensity to create real change. Emsella uses technology to induce thousands of deep, powerful contractions—far more than you could achieve manually—ensuring the entire pelvic floor is strengthened efficiently and effectively.
+## Is there any downtime after a session?
+No downtime for most patients. Because the treatment is non-invasive, you can usually return to your daily routine right after your appointment. Mild muscle soreness is possible and usually fades within a day or two.
+
+## Who should avoid Emsella?
+Emsella is not recommended if you are pregnant, have a pacemaker, defibrillator, or metal implant, or have certain medical conditions such as malignant tumors, hemorrhagic conditions, or severe heart disorders. Your provider will review your medical history first.
+
+## How is Emsella different from Kegel exercises at home?
+Kegels can help, but it is hard to isolate the right muscles and keep up the effort. Emsella uses electromagnetic energy to trigger deep pelvic floor contractions without any effort on your part.
+
+## Does insurance cover Emsella?
+Emsella is typically not covered by insurance. Ask for a full breakdown of costs, including price per session and the total package, at your consultation.
+
+# Conclusion
+
+Bladder leaks are common, and you do not have to accept them as your new normal. Emsella is a non-invasive option that uses electromagnetic energy to stimulate the pelvic floor. It is FDA-cleared for the treatment of urinary incontinence, and results vary by patient.
+
+The best way to find out whether it fits your symptoms and health history is a consultation. You can [schedule a consultation with Dr. Jennifer Berman](/contact/) to talk through your options.
+
