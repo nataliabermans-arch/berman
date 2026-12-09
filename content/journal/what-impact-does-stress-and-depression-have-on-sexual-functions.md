@@ -5,7 +5,7 @@ italicWord: Functions
 excerpt: 'How stress, relationship health and depression interact to shape women''s overall sexual function — and what the research reveals.'
 category: Uncategorized
 publishedAt: "2019-11-12T00:00:00Z"
-updatedAt: "2026-12-08T05:43:09Z"
+updatedAt: "2026-12-10T05:43:09Z"
 readTime: 4
 wordCount: 1001
 featuredImage: >-
@@ -25,27 +25,37 @@ Research has examined the impact of individual quality of life issues on sexual 
 
 Our study sought to look at the interplay of issues such as depression, general stress, sexual distress, and relationship health with each other and with sexual function in the context of women experiencing sexual function complaints.
 
-## **Sexual function and depression**
+# Quick Summary
 
-![Sexual function and depression](/wp-content/uploads/2019/11/Artboard-2.png)
+- **Depression and sexual function are closely linked.** In our 2001 study of 31 women with sexual function complaints, depression was associated with every measure we tested, including sexual function, sexual distress, general stress, and relationship health.
+- **Relationship health matters.** Women with healthier relationships had fewer sexual function problems, while women with negative relationship health had more depression and general stress.
+- **Sexual distress is not the same as general stress.** The women in our study had high sexual distress but low general stress, and general stress did not correlate with any sexual function score.
+- **Orgasm stood apart.** It correlated only with depression and was the one area unaffected by the state of the relationship.
+- **The study was small.** Our sample was 31 women seeking treatment, so the findings cannot be generalized to all women.
 
-It is difficult to determine which begins first — depression or sexual dysfunction. Some studies suggest there are high rates of sexual dysfunction in those who have mood disorders. Types of dysfunction associated with depression include low desire and orgasmic disorder. The use of anti-depressants make the situation more complicated because of their sexual side effects. Some studies show that the incidence of sexual function side effects is as high as 50%, while other studies show no difference in sexual function between those who are taking anti-depressants and those who are not.
+# Does Depression Affect Sexual Function?
 
-## **Sexual function and marriage**
+Yes, the two are closely linked, and it is difficult to tell which begins first. Depression is associated with sexual problems such as low desire and orgasmic disorder, and antidepressants can add sexual side effects that complicate the picture.
 
-![Sexual function and marriage](/wp-content/uploads/2019/11/Artboard-3.png)
+Some studies suggest high rates of sexual dysfunction in people who have mood disorders. According to a [2018 review of women's sexual dysfunction and psychiatric disorders](https://pmc.ncbi.nlm.nih.gov/articles/PMC5900810), available through the NIH's PubMed Central, mental health impairment is the most important risk factor for female sexual dysfunction. The same review reports that sexual side effects of antidepressants are very common, with a 2013 meta-analysis finding rates of 50% to 70%, and it describes the cause-and-effect relationship as unclear.
 
-Again, some studies say there is no connection between sexual function and the state of the marriage; others say they are inextricably intertwined. Researchers Sager (1976) and Hayden (1999) found marital discord and sexual dysfunction to be so connected that it was impossible to analyze them separately. 
+If you are taking an antidepressant and notice changes in desire or orgasm, talk with your prescribing clinician before changing your medication.
 
-Couples seeking therapy were different as well. Those in general couple’s therapy were more antagonistic and less affectionate than those who sought therapy specifically for their sexual problems (Frank et al., 1977). Couple’s therapy is a form of talk therapy, with the goal of resolving conflict in a relationship. Sex therapy is also talk therapy, but is directed at solving sexual difficulties or sometimes a very specific sexual problem such as lack of libido, lack of arousal, or early ejaculation. Rust (1988) found that the relationship between marital discord and sexual function was much closer in men with impotence or erectile dysfunction than in women with orgasmic disorder or vaginismus.
+# Is Sexual Function Connected to Relationship Health?
 
-## **Sexual function and stress**
+Often, but studies disagree on how closely. Some find no connection between sexual function and the state of a marriage, while others find the two so intertwined that they are impossible to analyze separately. In our study, women with healthy relationships had fewer sexual function problems, while women with negative relationship health had more depression and general stress.
 
-![Sexual function and stress](/wp-content/uploads/2019/11/Artboard-4.png)
+Couple's therapy and sex therapy are both forms of talk therapy, but they have different goals. Couple's therapy aims to resolve conflict in a relationship. Sex therapy is directed at sexual difficulties, or at a very specific problem such as lack of libido or lack of arousal. Orgasm was the one area in our study that was unaffected by the state of the relationship.
 
-There are relatively few studies that show the impact of stress on a woman’s sexual function. However, it seems likely that stress must impact negatively on the female sexual experience. In a recent survey of 1000 adults, stress was ranked as the number one detractor from sexual enjoyment (26%) above other potential detractors such as children, work and boredom.
+For practical ideas on how emotional connection can support desire, see our guide on [the psychology of creating desire in a woman](/create-desire-woman-psychology/).
 
-There may be a connection between stress, testosterone levels and female sexual function. This connection is becoming increasingly clear. 
+# Does Stress Affect Sexual Function?
+
+It may, but there are relatively few studies, and the results are mixed. In our study, general stress did not correlate with any of the Female Sexual Function Index sub-scores, which suggests that women may experience general stress differently than sexual stress.
+
+According to a [2013 study of chronic stress and sexual function in women in The Journal of Sexual Medicine](https://pubmed.ncbi.nlm.nih.gov/23841462/), women with high chronic stress showed lower genital arousal while watching an erotic film than women with average stress, although their self-reported arousal did not differ. The study was small, with 30 women. A 2001 survey of 1,000 adults also ranked stress as the top detractor from sexual enjoyment. There may be a connection between stress, testosterone levels, and female sexual function, but more research is needed.
+
+To see how stress and emotions shape arousal, read our guide to [the psychology of female arousal](/psychology-of-female-arousal/).
 
 We studied 31 women who had a variety of overlapping sexual function complaints including hypoactive sexual desire disorder, problems with orgasm, arousal and lubrication issues, low sexual satisfaction and pain. They each completed five questionnaires regarding overall sexual function, sexual distress, perceived general stress, relationship health, and depression. A high score indicated positive functioning, for example, a 6 on the arousal scale would indicate that arousal was not a problem and a 6 on the pain scale would indicate no pain at all associated with sex. Generally, the lower the score, the higher the incidence of a sexual function problem. Overall, scores were low for all measures and on overall function. This particular group of women seemed to have a high incidence of orgasmic dysfunction.
 
@@ -55,16 +65,33 @@ Depression was associated with all the measures of sexual function, sexual distr
 
 General stress did not correlate with any of the Female Sexual Function Index sub-scores. This may be further evidence that women may experience general stress differently than sexual stress. Orgasm also proved to be an interesting case, correlating only with depression. As well, it was the only category unaffected by the state of the relationship – evidence that it may be a somewhat unique aspect of female sexual function. Women did not appear to be experiencing as much distress over orgasm complaints, suggesting that perhaps this aspect of the sexual experience is seen as less central than others.
 
-Women who reported low levels of desire did not seem to be distressed by this – it is the classic picture of the patient whose low libido is not a problem for her, but is a problem for her partner. Arousal, an aspect of sexual function that incorporates both physical and emotional factors, correlated with all quality of life measures except for general stress. 
+Women who reported low levels of desire did not seem to be distressed by this – it is the classic picture of the patient whose low libido is not a problem for her, but is a problem for her partner. Arousal, an aspect of sexual function that incorporates both physical and emotional factors, correlated with all quality of life measures except for general stress.
 
-## **Conclusion**
+# Frequently Asked Questions
 
-The small number of patients in this study certainly had an impact. There may have been other correlations that we simply couldn’t detect. Our sample represented women seeking treatment for sexual function complaints and therefore, cannot necessarily be generalized to women as a whole. The variables we addressed are all quite related and difficult to consider in isolation.
+## Which comes first, depression or sexual dysfunction?
+It is difficult to determine. The two are closely linked, and antidepressants can add sexual side effects that make the picture more complicated.
 
-In future research, it will be beneficial to study the causal relationships among the variables using control groups or controlled interventions. Using a larger population of women in order to separate out those who are taking antidepressants will give us different results. We could also subdivide women into groups based on primary sexual complaint (e.g., hypoactive sexual desire disorder vs. pain) and see if quality of life measures differ among the groups. (November 2001)
+## What kinds of sexual problems are linked to depression?
+Low desire and orgasmic disorder are the types most associated with depression. In our study, depression was associated with every measure of sexual function we tested.
 
-_(with Marie Miles, BA and Patty Niezen, RNP)_
+## Does a healthy relationship mean fewer sexual problems?
+In our study, women with good relationship health had fewer sexual function problems. Orgasm was the exception, as it was unaffected by the state of the relationship.
 
-11/2001
+## Does general stress affect sexual function?
+In our study, general stress did not correlate with any sexual function score. Women may experience general stress differently than sexual stress.
 
-## Want More Information?
+## Why did the women in the study have high sexual distress but low general stress?
+That is a difference between sexual distress and other quality of life measures. Women with low desire did not always feel distressed by it. It is the classic picture of a patient whose low libido is a problem for her partner but not for her.
+
+## Do these findings apply to all women?
+Not necessarily. The study included 31 women seeking treatment for sexual function complaints, so the results cannot be generalized to all women.
+
+
+# Conclusion
+
+Depression, relationship health, and sexual distress are closely related and hard to consider in isolation. The small number of patients in our study limited what we could detect, and our sample was women seeking treatment for sexual function complaints.
+
+Future research should study cause and effect using control groups or controlled interventions, use a larger group that separates out women taking antidepressants, and divide women by primary complaint, such as hypoactive sexual desire disorder versus pain.
+
+If sexual function concerns are affecting your well-being, you can [schedule a consultation with Dr. Jennifer Berman](/contact/) to talk through your symptoms and options.
