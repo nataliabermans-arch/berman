@@ -8,7 +8,7 @@ excerpt: >-
   relationship.
 category: Sexual Health
 publishedAt: "2026-01-08T10:50:18Z"
-updatedAt: "2026-12-07T06:02:13Z"
+updatedAt: "2026-12-09T06:02:13Z"
 readTime: 37
 wordCount: 8477
 featuredImage: >-
