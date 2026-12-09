@@ -5,7 +5,7 @@ italicWord: Part
 excerpt: 'A growing number of women are requesting delivery by elective cesarean section without an accepted “medical indication,” and physicians were in the past...'
 category: Pelvic & Urinary
 publishedAt: "2018-08-31T00:00:00Z"
-updatedAt: "2026-01-02T16:46:58Z"
+updatedAt: "2026-12-10T16:46:58Z"
 readTime: 8
 wordCount: 1922
 featuredImage: "https://bermansexualhealth.com/wp-content/uploads/2023/02/Preg-Blog-I.jpg"
@@ -18,33 +18,44 @@ tags:
 author: "Dr. Jennifer Berman, MD"
 ---
 
-A growing number of women are requesting delivery by elective cesarean section without an accepted “medical indication,” and physicians were in the past either uncertain how to respond or unwilling to perform elective C-Sections.
+# Why Are More Women Choosing Elective Cesarean Sections?
 
-The reason being that it was believed that the risk of surgery outweighed the benefit to the fetus and the mother. This trend is now changing due to the fact that cesarean delivery is much safer now than in the past and to the recognition that most studies looking at the risks of cesarean section were biased, due to fact that women in studies more likely to have been selected for an elective cesarean sections as well as non elective C-Sections.
+A growing number of women are requesting an elective cesarean without a medical indication, and views among physicians are changing. In the past, doctors were uncertain how to respond or unwilling to perform them, because the risks of surgery were believed to outweigh the benefit to the mother and baby.
 
-Thus, the occurrence of poor maternal or neonatal outcomes occur predominantly in emergent C- sections as opposed to planned c section under a well controlled setting. A study was done in the international randomized Term Breech Trial involving 2088 women which found that the risk of perinatal or neonatal death or of serious neonatal morbidity was significantly lower in the planned cesarean group, with no significant increase in the risk of maternal death or serious maternal morbidity. This is exciting news for women as elective C-Sections can now be covered by insurance.
+That view is shifting for two reasons. Cesarean delivery has become safer over time, and many earlier studies of cesarean risks may have been biased because they mixed planned and emergency cesareans. Poor maternal and newborn outcomes occur mostly in emergency cesareans, not in planned ones in a controlled setting.
+
+The [Term Breech Trial, published in The Lancet in 2000](https://pubmed.ncbi.nlm.nih.gov/11052579/), followed 2,088 women whose babies were in breech position. It found that serious problems for the newborn were significantly lower with a planned cesarean, without a significant increase in serious maternal problems. Because that trial studied breech babies only, it does not show the same result for every elective cesarean. Insurance coverage varies, so check with your insurer.
 
 This time it’s going to be different! I won’t have as much trouble with pain or a prolonged process. I have an appointment scheduled, so Ill be fully prepared. Above all, I hope to avoid incontinence and prolapse problem’s later in my life. Ive elected to have my baby by caesarean section.
 
-## **Before the C-Section Procedure:**
+# Quick Summary
 
-This is my personal choice and yet, many in the health care community see it as a controversial one. Interestingly, 31 percent of the female ob-gyn’s interviewed in the British medical journal Lancet (1997) said they would choose elective Cesarean section for themselves for no medical reason whatsoever. More and more women are choosing to have elective c-sections. It’s the country’s most common surgery with nearly one in four babies being born this way.
+- **This is Dr. Berman's personal story.** It explains why she chose an elective cesarean and what recovery was like. It reflects her personal opinions and is not medical advice.
+- **Her reasons were a difficult first delivery and her work as a urologist.** She had experienced bladder leakage after her first delivery and had seen patients with incontinence and prolapse.
+- **Both delivery methods carry risks.** Vaginal delivery can affect the pelvic floor, while a cesarean is major surgery with its own risks.
+- **Recovery varies.** Dr. Berman's pain eased after about two weeks, but not every woman has the same experience.
+- **Talk to your own doctor.** Delivery decisions depend on your health and circumstances.
 
-So why am I choosing to have a c-section? There are two main reasons. First, I had a very difficult time with the delivery of my son, Max in December, 1999. I was in labor for 18 hours, which was made more difficult by the fact that I had an epidural too early, which in turn caused the birth process to slow down.
+# Why Did I Choose an Elective Cesarean?
 
-Max was supposed to have been a seven-pound baby, but was actually nine pounds, eight ounces. His head and shoulders got stuck in the birth canal and he suffered fetal distress. Given my body habitus, he should have been delivered c-section, but I persevered and delivered vaginally.
+I had two main reasons: a very difficult first delivery, and my work as a urologist. This is my personal choice, and many in the health care community still see it as a controversial one.
 
-My second reason for choosing c-section stems from the work I’ve done as a urologist. During a reconstructive surgery fellowship last year, I saw women who suffered the effects of incontinence and prolapse. These effects are directly related to vaginal delivery.
+I was in labor for 18 hours with my son, Max, in December 1999, and it was made harder because I had an epidural too early, which slowed the birth process. Max was expected to weigh seven pounds but weighed nine pounds, eight ounces. His head and shoulders got stuck in the birth canal and he suffered fetal distress. Given my body habitus, he should have been delivered by cesarean, but I persevered and delivered vaginally. I experienced incontinence for seven months afterward, and it began to recur during this pregnancy.
 
-In cases where women are predisposed to incontinence and prolapse, doctors are willing to perform c-section. I experienced incontinence for seven months after Max’s birth and it began to recur during this pregnancy.
+My second reason comes from my work. During a reconstructive surgery fellowship, I saw women who suffered the effects of incontinence and prolapse, which are associated with vaginal delivery. In cases where women are predisposed to these problems, doctors are willing to perform a cesarean. I did not want to risk more incontinence or prolapse in the future.
 
-Had I seen patients with such problems before Max was born, I would have elected to have a c-section with him, too. I decided that I didn’t want to risk more incontinence or prolapse in the future.
+My choice is not unusual among obstetricians. According to [a BMJ discussion of obstetricians' personal preferences for mode of delivery](https://pmc.ncbi.nlm.nih.gov/articles/PMC1113715), 31% of female obstetricians in London with an uncomplicated pregnancy would choose an elective cesarean for themselves. That group does not represent all women. If you have bladder leaks after childbirth, read our guide to [incontinence treatment options for women](/incontinence-treatment-options-women/).
 
-In the past, conventional wisdom held that a woman should only have a c-section in cases of emergency: fetal distress, a baby in breech (feet first) position, mother’s blood pressure, preeclampsia, and other health concerns. Vaginal births were ?mother nature’s way; it is also the way most obstetricians and midwives have been taught. In some cases, women who had caesarians felt inadequate, thinking they’d somehow failed to do things the ?right way.?
+# What Are the Risks of Vaginal Delivery and Elective Cesarean?
 
-Now, however, women and their doctors are turning to c-section to reduce the inherent risks of vaginal delivery. These risks include damage to the [pelvic floor](/services/pelvic-urinary/), urinary and rectal incontinence, vaginal tearing, and pain. Complications from episiotomy (the cutting of the perineum, the area between the vagina and the anus) can cause scarring and lead to painful intercourse. In cases of vacuum or forceps delivery, these risks to baby and mother increase.
+Both carry risks. Vaginal delivery can affect the pelvic floor, and a cesarean is major surgery.
 
-Even elective c-section, with its measure of control, is not without risks. It is major surgery that has the potential to cause excessive blood loss, infection, deep vein thrombosis, bowel and bladder damage. The baby can experience respiratory distress syndrome if it is born too early. The recovery period for c-section can be longer than for vaginal delivery and there can be accompanying sexual dysfunction due to adhesions.
+In the past, the conventional wisdom was that a woman should have a cesarean only in an emergency, such as fetal distress, a breech baby, high blood pressure, or preeclampsia. Vaginal birth was seen as "mother nature's way," and some women who had cesareans felt inadequate, as if they had failed to do things the "right way."
+
+Now, women and their doctors are weighing the risks of vaginal delivery. These include damage to the pelvic floor, urinary and rectal incontinence, vaginal tearing, and pain. Complications from episiotomy, the cutting of the perineum, can cause scarring and lead to painful intercourse, and these risks increase with vacuum or forceps delivery.
+
+An elective cesarean, with its measure of control, is not without risks. It can cause excessive blood loss, infection, deep vein thrombosis, and bowel and bladder damage. The baby can have respiratory distress syndrome if born too early. Recovery can be longer than with vaginal delivery, and adhesions can sometimes lead to sexual dysfunction. These are my personal opinions, so speak with your doctor about your options. If pelvic floor symptoms continue after delivery, see our [pelvic floor rehab routine for bladder control](/bladder-control-incontinence-guide/).
+
 
 Note: Be aware that these are my personal opinions. If you are interested in c-section as an option for yourself, speak with your doctor.
 
@@ -91,3 +102,30 @@ My mood has also improved since that interview. With my son, Max, I was very tea
 The family has adjusted fairly well. Max has developed his own 12-step program of reacting to the new addition. At first, he was overwhelmed, quite and observing. That turned into an obsession that he, and only he, was permitted to hold Isabelle all the time. From there he became a little aggressive and needy; he interrupted breast-feeding time and would tap on Isabelle’s head a bit harder than necessary. Now, he has graduated to complete indifference! All this behavior is normal, I hope!
 
 Now I’m beginning to get back into my routine and working full time at my clinic at UCLA. I will continue to let you know how things are going, particularly how my sex life has changed, if at all! Oh, and thank you to the many who have sent best wishes. We all appreciated that.
+
+# Frequently Asked Questions
+
+## Why do some women choose an elective cesarean?
+Reasons include a difficult earlier delivery and concern about pelvic floor problems such as incontinence and prolapse. Dr. Berman chose one for both of these reasons.
+
+## What are the risks of vaginal delivery?
+Risks include damage to the pelvic floor, urinary and rectal incontinence, vaginal tearing, and pain. Episiotomy can cause scarring, and vacuum or forceps delivery increases these risks.
+
+## What are the risks of an elective cesarean?
+It is major surgery and can cause excessive blood loss, infection, deep vein thrombosis, and bowel and bladder damage. Recovery can also be longer than with vaginal delivery.
+
+## How long did recovery take?
+Dr. Berman's pain, discomfort, and swelling began to subside about two weeks after delivery, and she resumed driving and exercise by about three weeks. Recovery varies from woman to woman.
+
+## What if I feel very sad or anxious after giving birth?
+It is natural to feel anxious and upset after such a big change. If those feelings last after several weeks, tell your doctor so you can be evaluated, and do not brush them off.
+
+## Is this medical advice?
+No. These are Dr. Berman's personal opinions. If you are interested in a cesarean, speak with your doctor.
+
+# Conclusion
+
+Choosing between vaginal delivery and an elective cesarean is a personal decision, and both carry risks. For Dr. Berman, a difficult first delivery and her experience treating incontinence and prolapse shaped her choice.
+
+If you are planning a delivery and are concerned about your pelvic floor, you can [schedule a consultation with Dr. Jennifer Berman](/contact/) to talk through your options.
+
