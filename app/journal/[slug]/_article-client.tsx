@@ -1482,8 +1482,14 @@ export default function ArticleClient({
 
             <motion.div {...fadeUp(0.28, 16)} className="article-hero-meta">
               <ArticleByline
-                dateTime={article.updatedAt || article.publishedAt}
-                dateLabel={formatDate(article.updatedAt || article.publishedAt)}
+                publishedAt={article.publishedAt}
+                publishedDateLabel={formatDate(article.publishedAt)}
+                updatedAt={article.updatedAt}
+                updatedDateLabel={
+                  article.updatedAt
+                    ? formatDate(article.updatedAt)
+                    : undefined
+                }
                 readTime={article.readTime}
               />
             </motion.div>

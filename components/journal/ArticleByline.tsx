@@ -57,12 +57,16 @@ function PersonIcon() {
  * The author button opens a short About popup linking to the full bio.
  */
 export default function ArticleByline({
-  dateTime,
-  dateLabel,
+  publishedAt,
+  publishedDateLabel,
+  updatedAt,
+  updatedDateLabel,
   readTime,
 }: {
-  dateTime: string;
-  dateLabel: string;
+  publishedAt: string;
+  publishedDateLabel: string;
+  updatedAt?: string;
+  updatedDateLabel?: string;
   readTime: number;
 }) {
   const [open, setOpen] = useState(false);
@@ -100,8 +104,14 @@ export default function ArticleByline({
       >
         <span style={pill}>
           <CalendarIcon />
-          <time dateTime={dateTime}>{dateLabel}</time>
+          <time dateTime={publishedAt}>Published {publishedDateLabel}</time>
         </span>
+        {updatedAt && updatedDateLabel ? (
+          <span style={pill}>
+            <CalendarIcon />
+            <time dateTime={updatedAt}>Updated {updatedDateLabel}</time>
+          </span>
+        ) : null}
         <span style={pill}>
           <ClockIcon />
           {readTime} min read
