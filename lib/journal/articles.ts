@@ -1,8 +1,8 @@
 import "server-only";
 
+import matter from "gray-matter";
 import fs from "node:fs";
 import path from "node:path";
-import matter from "gray-matter";
 import type { MigratedPostFrontmatter } from "./manifest-schema";
 import {
   PAGE_SIZE,
@@ -10,12 +10,12 @@ import {
   type JournalArticleSummary,
 } from "./types";
 
+export { JOURNAL_CATEGORIES, PAGE_SIZE } from "./types";
 export type {
   JournalArticle,
   JournalArticleSummary,
   JournalCategory,
 } from "./types";
-export { PAGE_SIZE, JOURNAL_CATEGORIES } from "./types";
 
 const CONTENT_DIR = path.join(process.cwd(), "content", "journal");
 
@@ -62,7 +62,8 @@ function loadAll(): JournalArticle[] {
     }
     articles.push({
       ...frontmatter,
-      featuredImage: rewriteLegacyUploadUrls(frontmatter.featuredImage),
+      // featuredImage: rewriteLegacyUploadUrls(frontmatter.featuredImage),
+      featuredImage: rewriteLegacyUploadUrls("/images/blog/blog-image.jpg"),
       body: rewriteLegacyUploadUrls(parsed.content) ?? parsed.content,
     });
   }
