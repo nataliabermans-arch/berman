@@ -24,13 +24,7 @@ const spreadsheetRedirects = [
       "https://bermansexualhealth.com/services/sexual-health/",
     permanent: true,
   },
-      {
-    source: "/antidepressants-and-sexual-side-effects-in-women-insights-with-dr-jennifer-berman/",
-    destination:
-      "https://bermansexualhealth.com/services/sexual-health/",
-    permanent: true,
-  },
-        {
+ {
     source: "/aviva-labiaplasty-cost-california/",
     destination:
       "https://bermansexualhealth.com/vaginal-rejuvenation-expert/",
