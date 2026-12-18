@@ -5,8 +5,8 @@ italicWord: Anatomy
 excerpt: >-
   Compare ThermiVa vs laser vaginal rejuvenation, including technology, proposed treatment goals, clinical evidence, FDA considerations, and patient questions.
 category: Sexual Health
-publishedAt: "2026-11-03T00:00:00Z"
-updatedAt: "2026-11-03T16:22:10Z"
+publishedAt: "2026-12-17T00:00:00Z"
+updatedAt: "2026-12-17T16:22:10Z"
 readTime: 23
 wordCount: 5210
 featuredImage: >-
