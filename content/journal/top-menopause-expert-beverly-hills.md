@@ -8,7 +8,7 @@ excerpt: >-
   perimenopause.
 category: Menopause & Hormones
 publishedAt: "2026-03-19T19:01:52Z"
-updatedAt: "2026-03-19T19:01:52Z"
+updatedAt: "2026-12-19T19:01:52Z"
 readTime: 20
 wordCount: 4602
 featuredImage: >-
@@ -21,15 +21,26 @@ Finding the right doctor to guide you through menopause can feel like searching 
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Seek out specialized expertise**: Your doctor should be board-certified in a relevant field like gynecology and have a practice focused specifically on women’s health. This ensures they have the deep knowledge required to offer the most effective and current care for menopause.
-- **Insist on a personalized treatment plan**: Since menopause is a unique experience, your care should be too. A top expert will discuss a full range of options, from [bioidentical hormone](/services/menopause-hormones/)s to non-hormonal therapies, to create a strategy that addresses your specific symptoms and goals.
-- **Choose a doctor you can partner with**: Finding the right expert is about more than just credentials; it’s about finding someone you trust. Look for a physician who listens carefully and communicates clearly, so you feel comfortable and supported throughout your menopause journey.
+- A top menopause expert in Beverly Hills should be board-certified in a relevant field such as obstetrics and gynecology and have a practice focused on women's health.
+- Your care should be personalized, with a full range of options from bioidentical hormones to non-hormonal therapies.
+- Dr. Jennifer Berman offers menopause and hormone care in Beverly Hills, including BHRT and advanced therapies for sexual and urinary tract health.
+- A specialist can address hot flashes, night sweats, vaginal dryness, mood swings, sleep issues, and weight gain.
+- Your first consultation includes a comprehensive health review, a hormone level and symptom evaluation, and a personalized treatment plan.
+- Look for a doctor who listens, communicates clearly, and offers a convenient location for ongoing care.
 
-## What to Look for in a Beverly Hills Menopause Expert
+## What Should You Look for in a Beverly Hills Menopause Expert?
 
-Finding the right menopause expert is about more than just getting a prescription; it’s about finding a partner who will listen to you and guide you through this significant life transition. The right specialist will understand the nuances of your symptoms and work with you to create a plan that fits your body and your lifestyle. When you start your search in a place like Beverly Hills, you have many options, so it helps to know what qualities to prioritize. Look for a doctor with impeccable credentials, a deep focus on women’s wellness, and a flexible, comprehensive approach to care.
+Look for a board-certified doctor with specialized training in menopause, a practice focused on women's health, and a flexible, comprehensive approach to care. The right expert is a partner who listens to you and creates a plan that fits your body and your lifestyle.
+
+Here are the qualities to prioritize:
+
+- **Board certification and specialized training:** Certification in a relevant field like obstetrics and gynecology is non-negotiable. Beyond that, look for advanced fellowship training or a practice focused on hormonal health and urogynecology.
+- **A focus on women's health:** A specialist in menopause and sexual health is immersed in the latest research and treatments every day, so they can address everything from hot flashes to changes in libido or pelvic health.
+- **A comprehensive approach:** A top expert discusses both hormonal and non-hormonal options, from Bioidentical Hormone Replacement Therapy to non-invasive procedures for vaginal health, while considering your medical history, lifestyle, and personal preferences.
+
+To learn more about one of these options, read our guide to [bioidentical hormones and menopause symptoms](/bioidentical-hormones-menopause-symptoms/).
 
 ### Board Certification and Specialized Training
 
@@ -117,9 +128,19 @@ Hormone replacement isn’t the only path forward, and it’s important to know 
 
 It’s also helpful to understand the difference between local and systemic treatments. Think of it this way: are you trying to solve a specific issue in one area, or do you need relief from symptoms affecting your whole body? Dr. Berman notes, “Local therapies can target specific symptoms, such as vaginal dryness, while systemic hormone therapies address a broader range of symptoms throughout the body.” For example, a local estrogen cream can work wonders for vaginal health without affecting the rest of your body, while a systemic patch or pill can help with hot flashes, night sweats, and mood swings.
 
-## What to Expect at Your First Consultation
+## What Should You Expect at Your First Menopause Consultation?
 
-Taking the first step to address your menopause symptoms is simply a conversation. Your first consultation is all about you: your experiences, your health, and your goals. It’s a dedicated time for a specialist to listen and understand what you’re going through so you can build a path forward together. This is the beginning of a partnership focused on helping you feel your best. You’ll leave with a clearer understanding of what’s happening in your body and a concrete plan to manage your symptoms.
+Expect a conversation that is all about you: a comprehensive health review, an evaluation of your hormone levels and symptoms, and a personalized treatment plan. You will leave with a clearer understanding of what is happening in your body and a concrete plan to manage your symptoms.
+
+Here is how the visit typically unfolds:
+
+- **A comprehensive health review:** You will discuss your medical history, lifestyle, and the specific symptoms you have been experiencing. This complete picture of your well-being is the foundation for a plan built around you.
+- **Hormone level and symptom evaluation:** Your specialist connects your symptoms to what is happening hormonally, which may include blood tests to identify imbalances contributing to hot flashes, mood swings, or low libido.
+- **A personalized treatment plan:** You and your specialist collaborate on a strategy based on your symptoms, hormone levels, and lifestyle. It might include bioidentical hormone therapy, nutritional guidance, or other advanced treatments.
+
+According to [research on hormone therapy available through the National Institutes of Health's PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC6014967/), hormone therapy is the most effective therapy for menopausal symptoms, and the choice of prescription depends on patient and physician preferences.
+
+Learn more about [what to expect at your first perimenopause appointment](/book-consultation-perimenopause-treatment/).
 
 ### Your Comprehensive Health Review
 
@@ -133,9 +154,17 @@ Next, your specialist will connect your symptoms to what’s happening hormonall
 
 After gathering this information, you and your specialist will collaborate on a personalized treatment plan. This isn’t a one-size-fits-all prescription; it’s a strategy designed just for you, considering your symptoms, hormone levels, and lifestyle. Your plan might include bioidentical hormone therapy, nutritional guidance, or other advanced treatments. The goal is to find the right mix to help you feel like yourself again. Dr. Berman highlights that a personalized approach is the best way to move through this transition with confidence, ensuring you get the most effective care for your individual needs.
 
-## How to Choose the Right Menopause Expert for You
+## How Do You Choose the Right Menopause Expert for You?
 
-Finding the right doctor to guide you through menopause is a deeply personal decision. This isn’t just about managing symptoms; it’s about finding a partner who listens, understands, and supports you in feeling your best. The right expert will make you feel seen and heard, creating a treatment plan that fits your body, your lifestyle, and your goals. Think of this as building a long-term relationship. You want someone you can trust and speak with openly about everything from hot flashes to changes in your sex life. Taking the time to find the right fit ensures you get the care you deserve and can approach this new chapter with confidence. When you have a true expert in your corner, you’re not just treating symptoms, you’re investing in your long-term health and happiness.
+Choose a doctor who is board-certified in a relevant field, whose treatment philosophy matches yours, and whose office is convenient enough for ongoing care. Most importantly, choose someone who makes you feel seen and heard, because you want a long-term partner you can speak with openly about everything from hot flashes to changes in your sex life.
+
+Keep these three steps in mind:
+
+- **Review credentials and certifications:** Look for board certification in a field like gynecology or urology, plus a stated focus on menopause and sexual health. A urogynecologist like Dr. Jennifer Berman has specialized expertise in the pelvic floor and urinary systems, which are often affected during menopause.
+- **Understand their treatment philosophy:** Decide whether you want someone who primarily prescribes medication or a more holistic provider who includes lifestyle and wellness. A great expert sees the big picture and builds a personalized plan for all your concerns.
+- **Consider location and accessibility:** Menopause care is ongoing, with follow-up appointments and check-ins. A convenient location and office hours that fit your schedule make consistent care easier.
+
+The [FDA's Office of Women's Health](https://www.fda.gov/consumers/womens-health-topics/menopause) advises women to get help, ask questions, and talk with a health care provider about whether treatment is right for them when menopause symptoms interfere with daily activities.
 
 ### Review Credentials and Certifications
 
@@ -180,12 +209,28 @@ Dr. Berman’s expertise in hormone management and sexual medicine provides a sa
 
 ## Frequently Asked Questions
 
-**What’s the difference between seeing my regular gynecologist and a menopause specialist?** While your regular gynecologist is fantastic for routine care, a menopause specialist has a deeper focus on the complexities of hormonal health during this specific life stage. They are immersed in the latest research and a wider range of treatments, from advanced hormone therapies to solutions for sexual health. This specialized expertise allows them to create a more nuanced and comprehensive plan for your unique symptoms.
+### What's the difference between seeing my regular gynecologist and a menopause specialist?
 
-**What if I don’t want to take hormones? Are there other options?** Absolutely. Hormone therapy is an effective option for many, but it is not the only path. A great specialist will work with you to explore all possibilities, including non-hormonal medications, lifestyle strategies, and targeted therapies that address specific concerns like vaginal dryness or incontinence. The most important thing is finding a treatment plan that you feel confident and comfortable with.
+While your regular gynecologist is fantastic for routine care, a menopause specialist has a deeper focus on the complexities of hormonal health during this specific life stage. They are immersed in the latest research and a wider range of treatments, from advanced hormone therapies to solutions for sexual health. This specialized expertise allows them to create a more nuanced and comprehensive plan for your unique symptoms.
 
-**How do I know which type of hormone therapy is right for me?** This is a decision you and your doctor will make together. The choice between different approaches, such as bioidentical or traditional hormone therapy, depends entirely on your individual health profile, symptoms, and personal preferences. A thorough consultation, which may include testing your hormone levels, will help your specialist recommend the path that best suits your body’s needs.
+### What if I don't want to take hormones? Are there other options?
 
-**My symptoms are more about my mood and sleep than hot flashes. Can a specialist still help?** Yes, definitely. Menopause is a holistic experience, and its effects go far beyond hot flashes. Hormonal fluctuations can significantly impact your mood, sleep patterns, anxiety levels, and even your mental clarity. A menopause expert understands these connections and can help you find solutions that support your emotional and mental well-being right alongside any physical symptoms.
+Absolutely. Hormone therapy is an effective option for many, but it is not the only path. A great specialist will work with you to explore all possibilities, including non-hormonal medications, lifestyle strategies, and targeted therapies that address specific concerns like vaginal dryness or incontinence. The most important thing is finding a treatment plan that you feel confident and comfortable with.
 
-**What should I prepare for my first consultation?** The best preparation is to simply think through your experiences. It can be helpful to make a few notes about the symptoms you’re having, when they started, and how they impact your daily life. Be ready to talk about your health history and what you hope to achieve. This initial conversation is all about you, and being open will help your doctor create the most effective plan possible.
+### How do I know which type of hormone therapy is right for me?
+
+This is a decision you and your doctor will make together. The choice between different approaches, such as bioidentical or traditional hormone therapy, depends entirely on your individual health profile, symptoms, and personal preferences. A thorough consultation, which may include testing your hormone levels, will help your specialist recommend the path that best suits your body's needs.
+
+### My symptoms are more about my mood and sleep than hot flashes. Can a specialist still help?
+
+Yes, definitely. Menopause is a holistic experience, and its effects go far beyond hot flashes. Hormonal fluctuations can significantly impact your mood, sleep patterns, anxiety levels, and even your mental clarity. A menopause expert understands these connections and can help you find solutions that support your emotional and mental well-being right alongside any physical symptoms.
+
+### What should I prepare for my first consultation?
+
+The best preparation is to think through your experiences. It can be helpful to make a few notes about the symptoms you're having, when they started, and how they impact your daily life. Be ready to talk about your health history and what you hope to achieve. This initial conversation is all about you, and being open will help your doctor create the most effective plan possible.
+
+## Conclusion
+
+Choosing the right menopause expert is a deeply personal decision, and it is one of the most important you will make for your well-being during this transition. Look for a doctor who is board-certified, focused on women's health, and committed to a personalized plan that addresses your physical symptoms and emotional changes. In Beverly Hills, Dr. Jennifer Berman offers comprehensive care for perimenopause and menopause in a safe, supportive space where you can discuss your concerns without judgment.
+
+If you are ready for a partner in your menopause care, you can [book an appointment with Dr. Jennifer R. Berman, MD](/contact/).
