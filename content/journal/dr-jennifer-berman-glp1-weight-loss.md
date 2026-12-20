@@ -8,7 +8,7 @@ excerpt: >-
   guidance.
 category: Menopause & Hormones
 publishedAt: "2026-03-08T00:35:47Z"
-updatedAt: "2026-03-08T00:35:47Z"
+updatedAt: "2026-12-21T00:35:47Z"
 readTime: 23
 wordCount: 5241
 featuredImage: >-
@@ -21,11 +21,16 @@ If you’ve felt like you’re doing everything right with diet and exercise but
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Focus on hormonal health for effective weight loss**: Dr. Berman’s program is designed specifically for women, addressing how your unique hormonal profile impacts weight to create a truly personalized and sustainable plan.
-- **Use GLP-1s to reset your body’s signals**: These medications are a powerful tool that helps regulate your appetite and metabolism, making it easier to build healthy eating and exercise habits that stick.
-- **Prioritize medical supervision for safe and lasting results**: A successful journey requires professional guidance, from the initial health assessment to ongoing monitoring, to ensure your treatment is effective and right for your body.
+- For many women, hormonal shifts tied to menopause, PCOS, or other life stages make weight management feel impossible, even with good diet and exercise.
+- GLP-1 medications (glucagon-like peptide-1) are FDA-approved medications used to treat type 2 diabetes and manage weight. They mimic a natural hormone your body releases after you eat.
+- GLP-1s slow stomach emptying so you feel full longer, and they signal your brain to reduce hunger and cravings.
+- Dr. Berman's program combines GLP-1 medications with a hormone evaluation, personalized nutrition and exercise guidance, and, when appropriate, bioidentical hormone therapy.
+- Candidates typically have a BMI of 30 or higher, or a BMI of 27 or higher with a weight-related condition such as high blood pressure or diabetes.
+- Research shows people on GLP-1 medications can lose between 15% and 25% of body weight after a year. Common side effects are digestive and usually mild.
+- Medical supervision, regular check-ins, and lifestyle changes are essential for safe, lasting results.
+
 
 ## Dr. Berman’s Approach to GLP-1 Weight Loss
 
@@ -47,9 +52,9 @@ Your safety and success are the top priorities. Before starting the program, you
 
 ## What Are GLP-1 Medications?
 
-If you’ve been following health news, you’ve likely heard about GLP-1 medications. So, what are they? GLP-1s (glucagon-like peptide-1) are a class of FDA-approved medications used to treat type 2 diabetes and manage weight. These aren’t your typical diet pills. Instead, they work by mimicking a natural hormone your body produces after you eat. This hormone plays a key role in regulating your appetite and blood sugar.
+GLP-1s (glucagon-like peptide-1) are a class of FDA-approved medications used to treat type 2 diabetes and manage weight. They work by mimicking a natural hormone your body produces after you eat, which plays a key role in regulating your appetite and blood sugar.
 
-When used as part of a medically supervised plan, GLP-1s can be a powerful tool for achieving significant and sustainable weight loss. They are designed to work with your body’s own systems, not against them. At our practice, we see these medications as one component of a larger, personalized strategy for women’s health, helping you not only lose weight but also build a foundation for long-term wellness. By addressing the biological factors that influence hunger and metabolism, we can create a more effective path to your health goals.
+These are not typical diet pills. When used as part of a medically supervised plan, GLP-1s can be a powerful tool for significant and sustainable weight loss, because they are designed to work with your body's own systems, not against them. At our practice, we see these medications as one component of a larger, personalized strategy for women's health. That strategy often includes [hormone therapy for women](/hormone-therapy-for-women/) when hormonal shifts are part of the picture. By addressing the biological factors that influence hunger and metabolism, we can create a more effective path to your health goals and a foundation for long-term wellness.
 
 ### How GLP-1s Work in Your Body
 
@@ -81,7 +86,15 @@ While GLP-1s are a breakthrough for many, they aren’t suitable for everyone. Y
 
 ## What Results Can You Expect?
 
-Starting any new health journey brings up a lot of questions, and the biggest one is usually, “What results can I actually expect?” When it comes to a GLP-1 program, the answer is about so much more than the number on the scale. It’s about creating sustainable changes that improve your long-term health and how you feel every day. This is your opportunity to reset your relationship with food and your body’s metabolism in a way that feels supportive, not restrictive. With an expert like Dr. Berman guiding you, you get a clear, medically supervised path forward. This isn’t just about a prescription; it’s a comprehensive approach that considers your unique body, your hormonal health, and your lifestyle to create a plan that truly works for you. The goal is to help you feel more energized, confident, and in control of your health by addressing the root causes of weight gain. Together, we’ll set realistic goals and celebrate your progress. Let’s walk through what you can anticipate in terms of your timeline, managing potential side effects, and making your results last for good.
+Research shows people on GLP-1 medications can lose between 15% and 25% of their body weight after a year, and the results are about much more than the number on the scale. Your timeline depends on your unique body and how you respond.
+
+A GLP-1 program is meant to create sustainable changes that improve your long-term health and how you feel every day. A scoping review on [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC12908505) found that GLP-1 receptor agonists were associated with greater weight loss and a decrease in central adiposity (belly fat) in menopausal and postmenopausal women. With a medically supervised plan, you can expect:
+
+- **A steady timeline:** Progress is gradual, not overnight, as the medication helps regulate appetite and metabolism.
+- **Manageable side effects:** The most common ones are digestive, such as nausea, mild stomach pain, or changes in bowel habits, and they typically fade as your body adjusts. Treatment starts at a low dose and increases gradually.
+- **Results that last:** Medication combined with continued medical guidance and lifestyle changes creates a foundation for sustainable results.
+
+Dr. Berman's approach considers your hormonal health and lifestyle, so the plan addresses the root causes of weight gain. You can also read about [treatments to restore hormones during perimenopause](/treatments-to-revive-and-restore-hormones-during-perimenopause/) to understand how hormones fit into the picture.
 
 ### Your Weight Loss Timeline
 
@@ -95,11 +108,17 @@ It’s completely normal to have concerns about side effects. The most common on
 
 The ultimate goal is not just to lose weight but to maintain it for life. GLP-1 medications are a powerful tool because they help reset your body’s metabolic patterns and support healthier eating habits. This isn’t about willpower alone; it’s about changing your body’s chemistry to work with you. When you combine the medication with continued medical guidance and lifestyle adjustments, you create a foundation for sustainable results. Dr. Berman’s program focuses on this long-term vision, providing the expert care and support you need to manage your weight and overall health for years to come.
 
-## How Is Dr. Berman’s Program Different?
+## How Is Dr. Berman's Program Different?
 
-When you hear about new weight loss medications, it’s easy to think they’re all the same. But the medication itself is only one part of the equation. A successful, sustainable health journey requires a plan that sees you as a whole person, not just a number on a scale. Dr. Berman’s approach is built around this philosophy. It’s a medically supervised program designed specifically for women, integrating deep knowledge of hormonal health with the latest advancements in weight management.
+Dr. Berman's program is a medically supervised plan designed specifically for women. It combines weight management with hormonal health, so the medication is only one part of the plan.
 
-This isn’t about a quick fix or a one-size-fits-all prescription. Instead, it’s a partnership. Dr. Berman and her team work with you to understand your body’s unique needs, creating a safe, supportive, and effective path toward lasting results. The goal isn’t just to help you lose weight; it’s to help you feel your best by improving your metabolic health from the inside out. This comprehensive approach ensures you have the guidance and tools you need to not only achieve your goals but also maintain them for years to come. It’s the difference between simply taking a medication and participating in a program that addresses the root causes of weight gain, from hormonal imbalances to metabolic function, all under the care of a physician who specializes in women’s health.
+When you hear about new weight loss medications, it is easy to think they are all the same. A sustainable health journey requires a plan that sees you as a whole person, not just a number on a scale. What sets this program apart:
+
+- **Designed for women:** It integrates deep knowledge of hormonal health with the latest advances in weight management.
+- **A partnership:** Dr. Berman and her team work with you to understand your body's unique needs and create a safe, supportive path toward lasting results.
+- **Root causes, not a quick fix:** The program addresses causes of weight gain from hormonal imbalances to metabolic function, under the care of a physician who specializes in women's health.
+
+This matters because hormones and weight are closely connected. A cohort study published in Menopause and available on [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC11209769/) found that postmenopausal women taking semaglutide who also used hormone therapy had an improved weight loss response, though this is an observational finding and more research is needed. The goal is not only to help you lose weight but to improve your metabolic health from the inside out and help you maintain your results for years to come.
 
 ### Connecting Weight Loss with Hormone Health
 
@@ -200,14 +219,35 @@ The best way to get clear answers about your candidacy, the treatment process, a
 
 [SCHEDULE A CONSULTATION](/contact/)
 
+
 ## Frequently Asked Questions
 
-**How is this program different from just getting a prescription for a weight loss shot?** This program is a comprehensive, medically supervised plan, not just a prescription service. The GLP-1 medication is one tool within a larger strategy that includes a thorough medical and hormonal evaluation, personalized nutrition and exercise guidance, and continuous monitoring with Dr. Berman. We focus on addressing the root causes of weight gain to create sustainable health improvements, rather than just focusing on the number on the scale.
+### How is this program different from just getting a prescription for a weight loss shot?
 
-**Will this treatment help if my weight gain is related to hormones, like with PCOS or menopause?** Yes, absolutely. This is where Dr. Berman’s expertise in women’s hormonal health is so valuable. The program is specifically designed to address the metabolic challenges that come with conditions like PCOS and the hormonal shifts of menopause. By integrating GLP-1 treatment with a deep understanding of your unique hormonal profile, we can create a plan that works with your body to restore balance and achieve more effective, lasting results.
+It is a comprehensive, medically supervised plan, not just a prescription. The GLP-1 medication is one tool within a larger strategy that includes a medical and hormonal evaluation, personalized nutrition and exercise guidance, and continuous monitoring with Dr. Berman.
 
-**Do I have to stay on GLP-1 medications forever to keep the weight off?** The ultimate goal is to help you maintain your results for life. GLP-1 medications are a powerful tool to help reset your body’s metabolic patterns and make it easier to build healthy, sustainable habits. Dr. Berman works with you to create a long-term strategy. For many patients, this involves using the medication to reach their goal weight while establishing new lifestyle routines, with a plan to eventually taper off under medical guidance.
+### Will this treatment help if my weight gain is related to hormones, like menopause or PCOS?
 
-**What if I’m worried about side effects like nausea?** It’s completely normal to have questions about side effects. While some people experience mild gastrointestinal issues like nausea when starting, these are typically temporary and manageable. We address this proactively by starting you on a low dose and increasing it gradually. Dr. Berman and her team will monitor you closely and provide strategies to minimize any discomfort, ensuring your experience is as smooth as possible.
+The program is designed to address the metabolic challenges that come with conditions like PCOS and the hormonal shifts of menopause. By combining GLP-1 treatment with an understanding of your hormonal profile, the plan works with your body to restore balance.
 
-**Am I a good candidate if I only want to lose 10-15 pounds?** GLP-1s are medical treatments, not cosmetic solutions, and they are prescribed based on specific health criteria. Generally, candidates have a BMI of 30 or higher, or a BMI of 27 or more with a weight-related health condition like high blood pressure. The program is designed for individuals whose weight impacts their overall metabolic health. The best way to determine if it’s right for you is to schedule a consultation to discuss your specific health profile and goals with Dr. Berman.
+### Do I have to stay on GLP-1 medications forever to keep the weight off?
+
+The goal is to help you maintain your results for life. For many patients, the medication is used to reach a goal weight while new lifestyle routines are established, with a plan to eventually taper off under medical guidance.
+
+### What if I am worried about side effects like nausea?
+
+Mild gastrointestinal effects like nausea are common when starting, and they are typically temporary and manageable. Treatment starts at a low dose that increases gradually, and Dr. Berman's team monitors you closely.
+
+### Am I a good candidate if I only want to lose 10 to 15 pounds?
+
+GLP-1s are medical treatments, not cosmetic solutions. Candidates generally have a BMI of 30 or higher, or a BMI of 27 or higher with a weight-related condition like high blood pressure. A consultation is the best way to see whether it is right for you.
+
+## Conclusion
+
+Stubborn weight during menopause is not a failure of willpower. Hormonal shifts affect your metabolism, appetite, and where your body stores fat, which is why a one-size-fits-all diet so often fails. GLP-1 medications can be a powerful tool, but the medication alone is not the answer. Lasting results come from a medically supervised program that addresses the hormonal and metabolic roots of weight gain.
+
+That is the idea behind combining hormone health with GLP-1 treatment. Dr. Berman's program starts with a thorough evaluation of your medical history, hormone levels, and metabolic health. From there, it builds a personalized plan that can include GLP-1 medications, dietary and exercise guidance, and, when appropriate, bioidentical hormone therapy. Regular check-ins let your plan adjust as your body responds.
+
+Safety and realistic expectations matter. GLP-1s are not for everyone, especially if you have a personal or family history of conditions like medullary thyroid carcinoma or pancreatitis. Mild digestive side effects are common at first and usually fade. Medication works best alongside nutrition, strength training, and habits you can keep for life, and cost and insurance coverage should be discussed openly before you begin.
+
+If you are ready for a plan built around your hormones and your body, learn more about [menopause and hormone therapy at Dr. Berman's practice](/services/menopause-hormones/) and book a consultation with Dr. Jennifer R. Berman, MD.
