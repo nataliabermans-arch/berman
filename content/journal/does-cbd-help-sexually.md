@@ -5,7 +5,7 @@ italicWord: Sexually
 excerpt: 'When it comes to CBD oil, there are many benefits. Recently CBD oil has gained popularity because of its sexual health benefits. Many women feel that CBD...'
 category: Sexual Health
 publishedAt: "2019-03-13T00:00:00Z"
-updatedAt: "2025-02-17T20:14:26Z"
+updatedAt: "2026-12-21T20:14:26Z"
 readTime: 2
 wordCount: 500
 featuredImage: "https://bermansexualhealth.com/wp-content/uploads/2023/02/cbd-oil.jpg"
