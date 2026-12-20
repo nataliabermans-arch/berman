@@ -7,7 +7,7 @@ excerpt: >-
   strengthen your pelvic floor and improve bladder control—no surgery needed.
 category: Aesthetic & Regenerative
 publishedAt: "2026-05-05T14:53:46Z"
-updatedAt: "2026-05-05T14:53:46Z"
+updatedAt: "2026-12-20T14:53:46Z"
 readTime: 16
 wordCount: 3707
 featuredImage: >-
@@ -20,15 +20,17 @@ The idea of a chair that treats incontinence while you sit and read a book might
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Emsella does the Kegels for you**: The treatment uses advanced electromagnetic energy to create thousands of deep muscle contractions, strengthening your entire [pelvic floor](/services/pelvic-urinary/) far more effectively than you could on your own.
-- **Fit treatment into your busy life**: Sessions are quick (about 30 minutes), completely non-invasive, and require zero downtime, so you can get back to your day immediately without any interruptions.
-- **Find out if it’s right for you**: Emsella is an FDA-cleared and effective treatment for many, but it isn’t a fit for everyone. A personal consultation is the best way to confirm you’re a good candidate and create a plan tailored to your health goals.
+- The Emsella chair is an FDA-cleared, non-invasive treatment that uses high-intensity focused electromagnetic (HIFEM) energy to trigger thousands of deep pelvic floor muscle contractions.
+- Each session lasts about 28 to 30 minutes, you stay fully clothed, and there is no downtime.
+- A typical plan is six sessions, twice a week over three weeks, and many women notice improvements after just a few sessions.
+- It can help with stress, urge, and mixed urinary incontinence, but it is not right for everyone.
+- It is not recommended if you are pregnant or have certain metal implants, such as a pacemaker, copper IUD, or artificial hip, so a consultation is essential.
 
 ## What Is the Emsella Chair and How Does It Work?
 
-If you’re dealing with bladder leaks or pelvic floor weakness, you might feel like your options are limited to endless Kegels or invasive procedures. But there’s a groundbreaking, non-surgical treatment that’s changing the game for women’s health. It’s called the Emsella chair, and it offers a simple, effective way to strengthen your pelvic floor from the inside out. You just sit back, relax (fully clothed!), and let the technology do the work.
+The Emsella chair is an FDA-cleared, non-invasive treatment that uses high-intensity focused electromagnetic (HIFEM) energy to trigger thousands of deep pelvic floor muscle contractions while you sit fully clothed for about 30 minutes. The energy passes through your clothes and skin to stimulate the motor neurons in your pelvic floor, causing contractions that are stronger and more rapid than anything you could achieve with Kegels alone. Over a series of sessions, this re-educates your muscles and restores the neuromuscular control your bladder needs. A study listing in the NIH's ClinicalTrials.gov registry describes Emsella as [a device cleared by the FDA for entirely non-invasive electromagnetic stimulation of the pelvic floor to rehabilitate weak muscles and restore neuromuscular control in male and female urinary incontinence](https://clinicaltrials.gov/study/NCT04031014). To learn more about the technology behind the treatment, read our guide on [how the Emsella chair works](/how-does-emsella-chair-work/).
 
 ### Understanding HIFEM Technology
 
@@ -64,7 +66,7 @@ Your schedule is busy, and you don’t have time for a lengthy recovery. With Em
 
 ## How Effective Is Emsella for Incontinence?
 
-When you’re dealing with urinary incontinence, you want a solution that actually works. It’s not just about managing symptoms; it’s about reclaiming your freedom and confidence. The good news is that Emsella has a strong track record of success, offering a real, science-backed path to relief. Unlike pads or pills that only offer temporary fixes, Emsella addresses the root cause of the problem: a weakened pelvic floor. This treatment uses advanced technology to do the work for you, strengthening the exact muscles that support your bladder.
+Emsella is effective for many women with urinary incontinence, and many report noticeable improvements after just a few sessions. It works by strengthening the pelvic floor muscles that support your bladder, which addresses the root cause of leaks instead of only managing symptoms like pads or pills do. In a study of 75 women with stress, urge, or mixed urinary incontinence published in the NIH's PubMed Central archive, [six HIFEM treatments of 28 minutes each were found to safely and effectively treat a wide range of patients](https://pmc.ncbi.nlm.nih.gov/articles/PMC6851770). A typical plan involves six sessions, twice a week over three weeks, and improvements usually build gradually with each session. Individual results vary, so a consultation is the best way to confirm whether Emsella is right for you.
 
 It’s a targeted, powerful approach that delivers noticeable results without surgery or downtime. Women who have completed the treatment often report a dramatic reduction in leaks and a renewed sense of control over their bodies. They can laugh, sneeze, and exercise without the constant worry that used to hold them back. It’s about getting back to living your life on your own terms, and Emsella provides an effective way to do just that. The process is simple and comfortable, allowing you to sit back and let the technology handle the heavy lifting. This makes it an accessible option for women at various stages of life who are ready to move past the limitations of incontinence.
 
@@ -72,9 +74,15 @@ It’s a targeted, powerful approach that delivers noticeable results without su
 
 It’s completely normal to be skeptical of new treatments, but Emsella is backed by solid science. This technology is FDA-cleared for treating incontinence, which means it has been rigorously reviewed for both safety and effectiveness. The treatment works by using High-Intensity Focused Electromagnetic (HIFEM) energy to stimulate deep pelvic floor muscles. This process triggers thousands of powerful muscle contractions in a single session, far more than you could ever achieve with Kegels alone. These contractions rebuild muscle strength and restore the support your bladder needs to function properly. Think of it as an intense, targeted workout for your pelvic floor, all while you sit comfortably and fully clothed.
 
-### What Types of Incontinence Can Emsella Treat?
+## What Types of Incontinence Can Emsella Treat?
 
-One of the best things about Emsella is its versatility. It’s an effective treatment for incontinence of all major types, so you don’t have to worry if you’re a candidate. It can help if you experience stress incontinence, which is when you leak a little after coughing, laughing, or jumping. It’s also designed to treat urge incontinence, that sudden, intense need to go to the bathroom that can be hard to control. Many women experience a combination of both, known as mixed incontinence, and Emsella is proven to help with that, too. By strengthening the entire pelvic floor, it provides comprehensive support to improve bladder control across the board.
+Emsella can treat the three major types of urinary incontinence: stress, urge, and mixed. Because it strengthens the entire pelvic floor, it supports better bladder control across all three.
+
+- **Stress incontinence:** Leaking a little after coughing, laughing, sneezing, or jumping.
+- **Urge incontinence:** A sudden, intense need to go to the bathroom that can be hard to control.
+- **Mixed incontinence:** A combination of stress and urge symptoms.
+
+Emsella is a good fit for many women, including mothers restoring their pelvic floor after childbirth and women who notice changes in bladder control during menopause. It is also used for men who experience incontinence. However, it is not recommended if you are pregnant or have certain metal implants, such as a pacemaker, defibrillator, copper IUD, or artificial hip. Before booking, review our [Emsella contraindications and safety checklist](/emsella-contraindications-safety) to make sure treatment is right for you.
 
 ### When Will You See Results?
 
@@ -155,12 +163,21 @@ She will create a personalized treatment plan tailored to your specific needs, e
 
 ## Frequently Asked Questions
 
-**How is Emsella different from just doing Kegels at home?** Think of it as the difference between a casual walk and a session with a world-class personal trainer. While Kegels are certainly beneficial, they often only engage a small portion of your pelvic floor muscles. The Emsella chair uses advanced electromagnetic energy to create thousands of deep, comprehensive contractions across the entire pelvic floor in a single session, strengthening the muscles far more effectively than you could on your own.
+### How is Emsella different from just doing Kegels at home?
+Think of it as the difference between a casual walk and a session with a world-class personal trainer. While Kegels are certainly beneficial, they often only engage a small portion of your pelvic floor muscles. The Emsella chair uses advanced electromagnetic energy to create thousands of deep, comprehensive contractions across the entire pelvic floor in a single session, strengthening the muscles far more effectively than you could on your own.
 
-**What does the treatment actually feel like?** It’s a unique sensation, but it isn’t painful. You’ll feel a tingling in your pelvic region along with distinct muscle contractions. Most women describe it as a strange but tolerable feeling that they quickly get used to. You remain fully clothed and can simply relax, read, or listen to music while the chair does all the work for you.
+### What does the treatment actually feel like?
+It's a unique sensation, but it isn't painful. You'll feel a tingling in your pelvic region along with distinct muscle contractions. Most women describe it as a strange but tolerable feeling that they quickly get used to. You remain fully clothed and can simply relax, read, or listen to music while the chair does all the work for you.
 
-**Will I need more treatments in the future to maintain the results?** The results from your initial series of treatments are long-lasting because you are genuinely rebuilding muscle strength. However, just like any other muscle in your body, the pelvic floor is affected by aging and lifestyle. Many women are happy with their results for a long time, while others choose to come in for a single maintenance session every so often to keep their pelvic floor in top shape.
+### Will I need more treatments in the future to maintain the results?
+The results from your initial series of treatments are long-lasting because you are genuinely rebuilding muscle strength. However, just like any other muscle in your body, the pelvic floor is affected by aging and lifestyle. Many women are happy with their results for a long time, while others choose to come in for a single maintenance session every so often to keep their pelvic floor in top shape.
 
-**Can I get Emsella if I have an IUD?** This is a great question and depends on the type of IUD you have. The treatment is not recommended for women with a copper IUD because the electromagnetic energy can interact with the metal. However, if you have a hormonal IUD, which is made of plastic, the treatment is generally considered safe. It’s essential to discuss your full health history during your consultation to confirm you’re a good candidate.
+### Can I get Emsella if I have an IUD?
+This is a great question and depends on the type of IUD you have. The treatment is not recommended for women with a copper IUD because the electromagnetic energy can interact with the metal. However, if you have a hormonal IUD, which is made of plastic, the treatment is generally considered safe. It's essential to discuss your full health history during your consultation to confirm you're a good candidate.
 
-**Is this treatment only for women who have had children?** Not at all. While pregnancy and childbirth are common reasons for pelvic floor weakness, they are far from the only ones. Many women seek Emsella to address incontinence caused by menopause, hormonal changes, or the natural aging process. It’s an effective solution for any woman looking to strengthen her pelvic floor and regain control, regardless of whether she has given birth.
+### Is this treatment only for women who have had children?
+Not at all. While pregnancy and childbirth are common reasons for pelvic floor weakness, they are far from the only ones. Many women seek Emsella to address incontinence caused by menopause, hormonal changes, or the natural aging process. It's an effective solution for any woman looking to strengthen her pelvic floor and regain control, regardless of whether she has given birth.
+
+## Conclusion
+
+The Emsella chair offers a simple, non-invasive way to strengthen your pelvic floor and take back control from bladder leaks. In about 30 minutes per session, with no downtime, it uses HIFEM energy to do the work of thousands of Kegel-like contractions while you sit comfortably and fully clothed. It can help with stress, urge, and mixed incontinence, but it is not right for everyone, which is why a personal consultation matters. If you are ready to find out whether Emsella fits your goals, explore our [Pelvic Floor & Urinary Health program](/services/pelvic-urinary/) and book a consultation with Dr. Jennifer R. Berman to create a plan built around you.
