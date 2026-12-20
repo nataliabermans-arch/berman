@@ -7,7 +7,7 @@ excerpt: >-
   affects them, and what to expect from this non-surgical treatment.
 category: Vaginal Rejuvenation
 publishedAt: "2026-05-05T14:47:31Z"
-updatedAt: "2026-05-05T14:47:31Z"
+updatedAt: "2026-12-19T14:47:31Z"
 readTime: 19
 wordCount: 4263
 featuredImage: >-
@@ -20,15 +20,29 @@ Feeling self-conscious or experiencing physical discomfort from the size or shap
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Aviva is a non-surgical alternative**: It uses radiofrequency energy to remodel tissue from the inside, giving you significant results without the scars or lengthy recovery associated with traditional surgery.
-- **Your final results appear gradually**: The most significant improvements unfold over three to six months as your body produces new collagen, creating a durable and long-lasting outcome.
-- **Longevity is influenced by your lifestyle**: While the treatment creates a lasting change, your results are also affected by natural aging, hormonal shifts, and overall health, so a healthy lifestyle helps maintain your outcome.
+- Aviva is a non-surgical labiaplasty alternative. It uses radiofrequency (RF) energy to remodel and tighten labial tissue from within, with no incisions, stitches, or scars.
+- Results appear gradually. Swelling settles over the first few weeks, and the best results typically emerge around three to six months as new collagen forms.
+- Aviva results are long-lasting rather than permanent in the surgical sense. Many women enjoy the benefits for two to ten years.
+- Surgical labiaplasty is permanent because tissue is physically removed. Aviva remodels your own tissue instead.
+- Natural aging, hormonal shifts (pregnancy, childbirth, menopause), and lifestyle all influence how long results last.
+- Recovery is quick. Most women return to normal activities within one to two days.
+- A touch-up treatment is an option years later if you want a refresh.
 
 ## What Is Aviva and How Does It Work?
 
-If you’re exploring options for labiaplasty, you’ve likely come across both surgical and non-surgical choices. Aviva stands out as a leading non-surgical alternative, offering a way to reshape and reduce the labia without the need for incisions or a lengthy recovery. It’s a minimally invasive procedure designed for women who want to address aesthetic concerns and improve their comfort and confidence. Instead of cutting away tissue, Aviva uses advanced technology to remodel it from within, delivering significant, natural-looking results. This approach is changing the conversation around [vaginal rejuvenation](/services/vaginal-rejuvenation/), providing a powerful option that fits into a modern, busy lifestyle. Let’s get into how this innovative treatment actually works.
+Aviva is a non-surgical labiaplasty alternative that reshapes and reduces the labia using radiofrequency (RF) energy, with no incisions and no lengthy recovery.
+
+If you are exploring labiaplasty, you will find both surgical and non-surgical choices. Aviva is a minimally invasive procedure for women who want to address aesthetic concerns and improve their comfort and confidence. Instead of cutting away tissue, it uses advanced technology to remodel the tissue from within, delivering significant, natural-looking results.
+
+- **Gentle, controlled heat:** The device delivers RF energy to the labial tissue and warms it to a precise temperature.
+- **Collagen stimulation:** The warmth triggers your body's natural healing response and the production of new collagen.
+- **Natural tightening:** As collagen builds, the tissue contracts and tightens, changing its size and shape without surgery.
+
+This approach is changing the conversation around [vaginal rejuvenation](/services/vaginal-rejuvenation/), offering a powerful option for a modern, busy lifestyle.
+
+Research in [NIH's PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC5418869) describes RF thermal energy as denaturing dermal collagen, which induces tissue remodeling and tightening in the treated area.
 
 ### How Radiofrequency Technology Works
 
@@ -40,7 +54,18 @@ The biggest distinction between Aviva and traditional labiaplasty is that Aviva 
 
 ## How Long Do Aviva Results Last?
 
-One of the biggest questions women have when considering Aviva is, “How long will my results actually last?” It’s a completely valid question. You’re investing in yourself, and you want to know that the outcome will be worth it. The great news is that Aviva is designed to create significant, lasting change. While everyone’s body is different, the results are impressively durable because the treatment works with your body’s natural healing processes. Let’s break down what you can expect in terms of the timeline and how long you can enjoy the benefits.
+For many women, Aviva results last several years, anywhere from two to ten years, with the best results appearing about three to six months after treatment.
+
+Everyone's body is different, but the results are durable because the treatment works with your body's natural healing processes. Here is what to expect:
+
+- **First few weeks:** Some swelling is normal, and the new shape and contour appear as it subsides.
+- **Three to six months:** New collagen continues to form, and the tissue firms up and remodels from within.
+- **Years afterward:** Because Aviva prompts your body to remodel its own tissue, the changes are stable and durable.
+
+The benefits are not only about appearance. Studies show that pain during intimacy or exercise can drop dramatically after the procedure.
+
+Hormonal changes can influence how your results age over time. You can read more about [menopause and hormone care](/services/menopause-hormones/) with Dr. Berman.
+
 
 ### When Will You See Results?
 
@@ -52,7 +77,20 @@ Once your final results are in, you can expect them to be remarkably long-lastin
 
 ## Is Aviva a Permanent Solution?
 
-When you’re considering a procedure like Aviva, one of the biggest questions is about the results: are they forever? It’s a great question, and the answer helps to understand the difference between a “permanent” fix and a “long-lasting” improvement. While the changes Aviva creates are significant and durable, it’s helpful to know exactly what to expect for the years to come. Let’s break down what that means for you and your results.
+Aviva results are long-lasting, but not permanent in the way surgical labiaplasty is.
+
+Understanding the difference helps you set realistic expectations:
+
+- **Surgical labiaplasty:** Tissue is physically removed and does not regenerate, so the alteration is permanent.
+- **Aviva:** Radiofrequency energy remodels your own tissue, tightening skin and stimulating collagen. The effects are substantial and last for years.
+- **What still changes:** Your body continues its natural aging process. Pregnancy and hormonal shifts can also influence changes over time, just as they would naturally.
+
+The tissue that is tightened and reshaped is structurally remodeled, so it does not simply revert to its previous state. It is best to think of Aviva as a significant reset for your intimate wellness rather than a one-time, forever fix.
+
+One study of RF treatment for the labia, available through [NIH's PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7209841/), reported promising results but noted that larger randomized studies are still needed.
+
+If hormonal changes are a concern for you, you can learn more about [menopause and hormone care](/services/menopause-hormones/).
+
 
 ### Permanent vs. Long-Lasting: What’s the Difference?
 
@@ -171,12 +209,32 @@ Your consultation is the perfect time to ask anything and everything on your min
 
 ## Frequently Asked Questions
 
-**How is Aviva different from a surgical labiaplasty?** The main difference is the method. A surgical labiaplasty involves cutting away tissue, which results in a permanent change but also requires significant recovery time and leaves scars. Aviva uses radiofrequency energy to heat and remodel the tissue from within, encouraging it to tighten naturally. This means there are no incisions, no scars, and you can get back to your life almost immediately.
+### How is Aviva different from a surgical labiaplasty?
 
-**Is the Aviva procedure painful?** The treatment area is numbed with local anesthesia, so you should feel comfortable throughout the procedure. Afterward, it’s common to experience some mild swelling and tenderness for a few days. Most women find that this is easily managed with over-the-counter pain relievers and is much less intense than the recovery from a surgical procedure.
+The main difference is the method. Surgical labiaplasty cuts away tissue, which creates a permanent change but requires significant recovery time and leaves scars. Aviva uses radiofrequency energy to heat and remodel tissue from within, so there are no incisions or scars and you can get back to your life almost immediately.
 
-**How much downtime should I plan for after the treatment?** This is one of the best parts about Aviva. The recovery is incredibly quick. Most women are able to return to work and their normal daily activities within just one to two days. We generally advise holding off on strenuous exercise for a short period, but you won’t need to plan for weeks of downtime.
+### Is the Aviva procedure painful?
 
-**Are the results from Aviva permanent?** The changes Aviva creates in the tissue are considered permanent because the tissue is remodeled on a structural level. However, it’s important to remember that your body will continue to age naturally. Factors like hormonal shifts or future pregnancies can also affect your body over time. So, while the results are very durable and last for years, they will age gracefully along with you.
+The treatment area is numbed with local anesthesia, so you should feel comfortable during the procedure. Afterward, mild swelling and tenderness for a few days is common. Most women manage it with over-the-counter pain relievers, and it is much less intense than surgical recovery.
 
-**When will I see my final results?** You may notice some immediate tightening right after the procedure, but the full effect takes time to develop. Aviva works by stimulating your body to build new collagen, a process that happens over several months. Most women see their optimal, final results appear about three to six months after their treatment is complete.
+### How much downtime should I plan for after Aviva?
+
+Most women return to work and normal daily activities within one to two days. Strenuous exercise is generally best avoided for a short period, but you do not need to plan for weeks of downtime.
+
+### Are the results from Aviva permanent?
+
+Aviva remodels tissue on a structural level, so the results are very durable and last for years. They are not permanent in the same way surgery is, because your body keeps aging naturally. Hormonal shifts and future pregnancies can also affect your body over time.
+
+### When will I see my final results?
+
+You may notice some immediate tightening, but the full effect takes time. Aviva stimulates your body to build new collagen over several months, and most women see their optimal results about three to six months after treatment.
+
+## Conclusion
+
+So, is Aviva labiaplasty permanent? The honest answer is that it is long-lasting, not permanent in the way surgery is. Surgical labiaplasty removes tissue for good. Aviva uses radiofrequency energy to prompt your body to rebuild and tighten its own tissue, and many women enjoy the results for years, with some reporting up to a decade.
+
+What you give up in permanence, you gain in comfort and convenience. There are no incisions, no stitches, and no scars. The procedure is done in-office with local anesthesia, usually in under an hour, and most women are back to normal life within one to two days. Your final result takes patience, because the collagen-building process continues for three to six months before the full effect appears.
+
+Longevity also depends on you. Your body will keep aging, and pregnancy, childbirth, and menopause can shift hormones and affect tissue over time. Healthy habits like a nutrient-rich diet, hydration, regular exercise, and not smoking support your results. If you ever want a refresh, a touch-up treatment is available as an option, not a requirement.
+
+The best way to know what to expect for your own body is a personal consultation. Dr. Berman can give you an outlook based on your anatomy and goals. [Schedule a consultation with Dr. Jennifer R. Berman, MD](/contact/) to talk through your options.
