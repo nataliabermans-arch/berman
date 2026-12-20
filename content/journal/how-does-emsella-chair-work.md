@@ -8,7 +8,7 @@ excerpt: >-
   wellness.
 category: Sexual Health
 publishedAt: "2026-01-06T14:05:40Z"
-updatedAt: "2026-02-18T09:55:14Z"
+updatedAt: "2026-12-19T09:55:14Z"
 readTime: 19
 wordCount: 4376
 featuredImage: >-
@@ -21,11 +21,13 @@ Let’s talk about your [pelvic floor](/services/pelvic-urinary/). It’s about 
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Strengthen Your Pelvic Floor Effortlessly**: Emsella is a non-invasive, comfortable treatment that addresses urinary incontinence and improves sexual health by doing the work for you—all while you remain fully clothed.
-- **Go Beyond Kegels with Advanced Technology**: A single 30-minute session provides the equivalent of over 11,000 perfectly performed Kegels, using targeted technology to deliver a deeper, more effective muscle workout than you could achieve alone.
-- **Get a Personalized Plan for Lasting Results**: The most significant improvements come from completing a full series of treatments tailored to your specific needs, with a simple maintenance plan to help you enjoy the benefits long-term.
+- The Emsella chair is a non-invasive, FDA-cleared treatment that uses high-intensity focused electromagnetic (HIFEM) energy to strengthen your pelvic floor while you sit fully clothed.
+- A single session lasts about 30 minutes and is equivalent to over 11,000 perfectly performed Kegels.
+- Emsella is effective for stress, urge, and mixed urinary incontinence, and studies show an average 64% improvement in urinary incontinence.
+- A typical plan is six sessions over three weeks, followed by a maintenance session every three to six months. A full series usually costs between $1,800 and $2,100 and is typically not covered by insurance.
+- There is no downtime, but Emsella is not suitable during pregnancy or with metal implants such as pacemakers, defibrillators, hip replacements, or copper IUDs.
 
 ## What Is the Emsella Chair and How Can It Help?
 
@@ -59,9 +61,11 @@ The benefits of a strong pelvic floor extend beyond bladder control and into the
 
 ## How Does the Emsella Chair Work?
 
-It might sound too good to be true—a treatment for incontinence and pelvic floor weakness that you can do fully clothed while reading a magazine. But the Emsella chair is a real, FDA-cleared medical device that uses advanced technology to do the hard work for you. It’s a completely non-invasive way to strengthen your pelvic floor muscles from the inside out, helping you regain control and confidence.
+The Emsella chair uses high-intensity focused electromagnetic (HIFEM) energy to stimulate deep pelvic floor muscle contractions while you sit fully clothed for about 30 minutes.
 
-The process is straightforward. You simply sit on the Emsella chair for a session that lasts about 30 minutes. The chair generates a powerful but gentle electromagnetic field that stimulates deep muscle contractions. Think of it as an intense workout for your pelvic floor, but without any effort on your part. This process helps re-educate your muscles, restoring the strength and support needed for bladder control and improved sexual function. It’s a simple, comfortable, and highly effective solution for a common but frustrating problem.
+It is a real, FDA-cleared medical device and a completely non-invasive way to strengthen your pelvic floor muscles from the inside out. The chair generates a powerful but gentle electromagnetic field that passes through your clothes and skin and triggers deep, involuntary contractions. These are called supramaximal contractions, which are stronger than the voluntary ones you perform during Kegels. One session is equivalent to over 11,000 perfectly performed Kegels. This process helps re-educate your muscles and restore neuromuscular control, the strength and support needed for bladder control. To learn more about what a visit looks like, read our [Emsella treatment explained](/emsella-treatment-explained) guide.
+
+According to a study on PubMed, the electromagnetic field [triggers supramaximal muscle contractions](https://pubmed.ncbi.nlm.nih.gov/39640007/), and the women in that study received six 28-minute sessions, twice a week.
 
 ### The Tech Behind the Treatment: What Is HIFEM?
 
@@ -91,11 +95,13 @@ You can expect a unique but comfortable sensation during your treatment. As the 
 
 Each Emsella session is quick and efficient, lasting just under 30 minutes—perfect to schedule during a lunch break. While you may notice improvements after just one session, the most effective results come from a series of treatments. A typical plan involves six sessions, scheduled twice a week for three weeks. Dr. Berman will work with you to create a personalized approach tailored to your specific needs and wellness goals, ensuring you get the best possible outcome from your treatment series.
 
-## Does Emsella Really Work? A Look at the Results
+## Does Emsella Really Work?
 
-One of the first questions anyone asks about a new treatment is, “Will it actually work for me?” It’s a completely fair question, and when it comes to Emsella, the answer is very encouraging. This isn’t a treatment that asks you to wait months for a sign of progress. Instead, it’s designed to deliver noticeable improvements that help you regain control and confidence relatively quickly.
+For many women, yes. Studies show an average 64% improvement in urinary incontinence, and many women notice fewer leaks after just two or three sessions.
 
-The key is understanding that results build over time. While many women feel a difference early on, completing the full treatment plan is what creates significant, lasting change. Think of it like a fitness program—each session strengthens your pelvic floor, building on the progress of the last. Below, we’ll walk through what the timeline looks like, the kind of results you can anticipate, and how to keep enjoying the benefits long after your initial sessions are complete. This will give you a clear picture of what to expect on your path to better pelvic health.
+Emsella is effective for stress, urge, and mixed urinary incontinence. Results build over time, so the most significant and lasting improvements come from completing the full treatment plan, typically six sessions twice a week for three weeks. Think of it like a fitness program, where each session strengthens your pelvic floor and builds on the progress of the last. To maintain your results, a single follow-up session every three to six months is usually enough. Individual results vary, so your plan is personalized with Dr. Berman.
+
+According to a multicenter study on PubMed, [61 of 75 women reported a significant reduction of their symptoms](https://pubmed.ncbi.nlm.nih.gov/31172580/) after six HIFEM treatments.
 
 ### When Will You See Emsella Results?
 
@@ -151,9 +157,13 @@ You have several options for addressing pelvic floor issues, from physical thera
 
 When comparing Emsella to pelvic floor physical therapy (PFPT), it’s less about which one is “better” and more about which approach fits your needs. PFPT is a highly personalized treatment where a trained therapist assesses your body, posture, and lifestyle to create a custom plan. It often involves hands-on techniques and exercises designed to teach you how to properly engage and relax your pelvic floor muscles. Emsella, on the other hand, provides a powerful, passive workout that gives your muscles a much stronger stimulation than you could achieve with manual exercises alone. It’s an excellent way to build foundational strength quickly and efficiently. For some, the best strategy is a combination of both: using Emsella to build muscle tone and then working with a physical therapist to learn how to use that newfound strength in your daily life.
 
-### How Much Does Emsella Cost?
+## How Much Does Emsella Cost?
 
-When considering any new treatment, the cost is naturally a big part of the conversation. Because Emsella is generally considered an elective procedure for improving quality of life, it’s typically not covered by insurance. A full treatment cycle, which usually includes six sessions, often costs between $1,800 and $2,100, though this can vary. This package is designed to deliver the best results, with sessions typically scheduled twice a week for three weeks. After your initial series, you might consider occasional maintenance sessions to keep your pelvic floor strong. The best way to get a clear understanding of the investment is to schedule a consultation. Dr. Berman can create a personalized treatment plan and provide specific pricing based on your individual needs.
+A full Emsella treatment cycle of six sessions often costs between $1,800 and $2,100, though this can vary, and it is typically not covered by insurance because it is considered an elective procedure.
+
+The package is designed to deliver the best results, with sessions typically scheduled twice a week for three weeks. After your initial series, you may want occasional maintenance sessions, usually one every three to six months, to keep your pelvic floor strong. Before you book, it also helps to know [who should avoid Emsella](/emsella-contraindications-safety) so your consultation goes smoothly.
+
+The best way to get a clear understanding of the investment is to schedule a consultation. Dr. Berman can create a personalized treatment plan and provide specific pricing based on your individual needs.
 
 ## Why Choose Dr. Berman for Your Emsella Treatment
 
@@ -174,14 +184,34 @@ From the moment you walk in, our team ensures you feel comfortable and informed.
 
 [SCHEDULE A CONSULTATION](/contact/)
 
+
 ## Frequently Asked Questions
 
-**Is the Emsella treatment painful?** Not at all. You can expect to feel a distinct tingling sensation and the contractions of your pelvic floor muscles, but it isn’t painful. Most women describe it as a unique feeling, like a series of gentle taps, but it’s generally very tolerable. You remain fully clothed and can relax with a book or your phone during the entire session.
+### How does the Emsella chair work?
+It uses high-intensity focused electromagnetic (HIFEM) energy to create deep pelvic floor muscle contractions while you sit fully clothed for about 30 minutes.
 
-**Can I go back to my normal activities right after a session?** Yes, absolutely. One of the best things about Emsella is that there is no downtime. As soon as your 30-minute session is over, you can get up and continue with your day, whether that means heading back to work, running errands, or even going to the gym. There are no post-treatment restrictions.
+### Is the Emsella treatment painful?
+No. You feel a tingling sensation and the contractions of your pelvic floor muscles, which many women describe as a series of gentle taps or vibrations.
 
-**How is this different from surgery for incontinence?** Emsella offers a completely non-invasive alternative to surgical procedures. While surgery often involves incisions, anesthesia, and a recovery period, Emsella strengthens your pelvic floor muscles from the outside in without any of that. It addresses the root cause of the issue—muscle weakness—by stimulating deep contractions, all while you simply sit on a chair.
+### How many Emsella sessions will I need?
+A typical plan is six sessions, scheduled twice a week for three weeks. Dr. Berman will personalize your plan to your needs and goals.
 
-**Will I see improvements in my sexual health too?** It’s very likely. The same pelvic floor muscles that support your bladder are also essential for sexual function. By strengthening these muscles, Emsella can increase blood flow and nerve sensitivity in the pelvic region. Many women report heightened sensation, stronger orgasms, and an overall improvement in their sexual satisfaction after completing their treatments.
+### Does Emsella really work?
+Studies show an average 64% improvement in urinary incontinence. Many women notice fewer leaks after two or three sessions, and the most significant benefits come after the full series.
 
-**How do I know if Emsella is the best choice for me?** The only way to know for sure is to have a conversation with an expert. Emsella is a fantastic option for many women dealing with stress or urge incontinence, but a personalized consultation is key. Dr. Berman can assess your specific symptoms and health history to determine if this treatment aligns with your wellness goals and will give you the results you’re looking for.
+### How much does Emsella cost?
+A full six-session treatment cycle often costs between $1,800 and $2,100, though this can vary. It is typically not covered by insurance.
+
+### Can I go back to my normal activities right after a session?
+Yes. There is no downtime, so you can return to work, errands, or even the gym right after your session.
+
+### How long do Emsella results last?
+Results are designed to be long-lasting. For most women, a single maintenance session every three to six months is enough to preserve them.
+
+### Who should not get Emsella?
+Emsella is not suitable if you are pregnant or have metal implants such as pacemakers, defibrillators, or hip replacements. Certain IUDs, particularly copper ones, can also be a contraindication. A consultation with Dr. Berman can confirm whether it is safe for you.
+
+## Conclusion
+
+The Emsella chair offers a non-invasive, comfortable way to strengthen your pelvic floor and regain control of your bladder, with no downtime. If you're ready to see whether it's right for you, you can [schedule a consultation with Dr. Jennifer R. Berman through our pelvic and urinary health services](https://bermansexualhealth.com/services/pelvic-urinary/) page.
+
