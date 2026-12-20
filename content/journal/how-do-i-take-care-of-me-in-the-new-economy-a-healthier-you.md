@@ -5,7 +5,7 @@ italicWord: Healthier
 excerpt: 'And if that wasn’t enough, a large white elephant looming in every living room: a broken healthcare system that is absolutely contributing to the malaise...'
 category: Sexual Health
 publishedAt: "2025-05-22T01:21:57Z"
-updatedAt: "2025-05-22T01:21:57Z"
+updatedAt: "2026-12-19T01:21:57Z"
 readTime: 5
 wordCount: 1160
 originalUrl: >-
