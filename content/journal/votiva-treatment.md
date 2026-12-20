@@ -5,7 +5,7 @@ italicWord: TREATMENT
 excerpt: 'InMode’s Votiva system is a safe, effective treatment for feminine health that offers immediate results with continued improvements over time.'
 category: Vaginal Rejuvenation
 publishedAt: "2023-03-11T01:51:35Z"
-updatedAt: "2025-12-14T05:35:57Z"
+updatedAt: "2026-12-20T05:35:57Z"
 readTime: 2
 wordCount: 299
 featuredImage: >-
