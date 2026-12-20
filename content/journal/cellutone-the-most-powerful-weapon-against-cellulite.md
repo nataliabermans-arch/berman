@@ -5,7 +5,7 @@ italicWord: Cellulite
 excerpt: 'Did you know that cellulite is completely normal?An estimated 80%-98% of the US population have some appearance of cellulite. It is characterized as a...'
 category: Uncategorized
 publishedAt: "2021-01-21T00:00:00Z"
-updatedAt: "2025-02-17T19:51:40Z"
+updatedAt: "2026-12-20T19:51:40Z"
 readTime: 2
 wordCount: 333
 originalUrl: >-
