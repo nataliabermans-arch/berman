@@ -7,7 +7,7 @@ excerpt: >-
   therapy to advanced in-office procedures, with expert, compassionate care.
 category: Sexual Health
 publishedAt: "2026-04-21T00:33:30Z"
-updatedAt: "2026-04-21T00:33:30Z"
+updatedAt: "2026-12-20T00:33:30Z"
 readTime: 16
 wordCount: 3773
 featuredImage: >-
@@ -20,11 +20,13 @@ Deciding to seek help for low libido is a powerful act of self-care. It’s an a
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
+## Quick Summary
 
-- **Recognize that low libido is complex**: Your sex drive is influenced by a combination of hormones, stress, and physical health, so identifying your specific triggers is the first step toward feeling better.
-- **Modern treatments go beyond a single pill**: Effective solutions are tailored to you and can range from hormone replacement therapy to FDA-approved medications and in-office procedures that enhance physical sensation.
-- **Seek specialized care for a clear diagnosis**: A consultation with a women’s health expert provides a safe space to discuss your concerns and get a comprehensive evaluation, including hormone testing, to create a truly personalized and effective treatment plan.
+- Low libido in women can have hormonal, emotional, relationship, medication-related, and physical causes.
+- The best treatment depends on the root cause, and options include Bioidentical Hormone Replacement Therapy, FDA-approved medications, and in-office procedures like the O-Shot, G-Shot, Forma V, Morpheus 8-V, and Emsella.
+- A specialist in female sexual wellness can offer a wider range of tools than general care, including hormone testing and a personalized plan.
+- Nutrition, exercise, stress management, and sleep support your sex drive but do not replace medical care.
+- Your first consultation includes a health history, a comprehensive evaluation, and a clear breakdown of treatment options and costs.
 
 ### Hormonal Shifts and Menopause
 
@@ -40,7 +42,7 @@ Your overall physical health sets the stage for your sex drive. Chronic conditio
 
 ## What Are the Best Low Libido Treatments in Beverly Hills?
 
-If you’re struggling with low libido, please know you’re not alone, and there are so many effective ways to get your spark back. The key is finding a personalized approach that addresses the root cause of your concerns. In Beverly Hills, women have access to a range of advanced treatments that go far beyond a one-size-fits-all solution. From balancing hormones to innovative in-office procedures, a specialist can help you find the path back to a fulfilling sex life.
+The best low libido treatment depends on the root cause, and the main options in Beverly Hills include Bioidentical Hormone Replacement Therapy (BHRT), in-office procedures like the O-Shot, G-Shot, and Forma V, and targeted treatments like Morpheus 8-V and Emsella. There is no one-size-fits-all solution, so the most effective plan is one built around what is actually affecting your desire. According to a review in the NIH's PubMed Central archive, [hypoactive sexual desire disorder is the most commonly identified sexual problem among women, and two approved medications are available alongside off-label treatments](https://pmc.ncbi.nlm.nih.gov/articles/PMC8673442), which shows why a proper evaluation matters before choosing a treatment. If hormones are behind your symptoms, especially during perimenopause and menopause, you can explore [hormone therapy for low libido](/hormone-therapy-low-libido/) to see how restoring balance may help bring your desire back naturally.
 
 ### Bioidentical and Biote Hormone Therapies
 
@@ -56,7 +58,7 @@ A comprehensive approach to sexual wellness also considers related physical conc
 
 ## How to Find the Right Low Libido Specialist
 
-Finding the right doctor to discuss your sexual health with can feel like a huge step, but it’s the most important one you can take. You need more than just a physician; you need a partner who specializes in female sexual wellness and understands the intricate connection between your body, mind, and hormones. The right specialist will listen without judgment, offer a range of modern solutions, and create a personalized plan that aligns with your comfort level and goals. This isn’t about a quick fix, but about finding a path back to feeling like yourself again.
+The right low libido specialist is a doctor who focuses on female sexual wellness, listens without judgment, and understands the connection between your body, mind, and hormones. Look for someone who offers a range of modern solutions and builds a personalized plan around your comfort level and goals. Emotional intimacy and communication matter just as much as physical health, and research in the NIH's PubMed Central archive notes that [mood and feelings toward a partner show some of the strongest links to women's sexual desire](https://pmc.ncbi.nlm.nih.gov/articles/PMC3474615), so a specialist who explores both sides can give you a clearer path forward. Dr. Jennifer Berman is a nationally recognized urologist whose entire practice is dedicated to helping women through evidence-based care and education.
 
 ### Dr. Jennifer Berman’s Expertise in Sexual Health
 
@@ -96,7 +98,7 @@ Your treatment journey doesn’t end after one appointment. Regaining your vital
 
 ## Can Lifestyle Changes Improve Your Libido?
 
-While medical treatments offer powerful solutions for low libido, the choices you make every day can create a strong foundation for your sexual health. Think of lifestyle adjustments as a way to support your body and mind, helping you feel more energized, connected, and receptive to desire. These changes aren’t a replacement for professional medical care, but they can work alongside treatments to help you feel your best.
+Yes, lifestyle changes can support your libido by improving your energy, mood, and hormone balance, but they work best alongside professional medical care, not in place of it. Nutrition, regular exercise, stress management, and quality sleep are the four areas with the biggest impact. A balanced diet of whole foods supports hormonal balance, moderate exercise increases blood flow and lifts your mood, and seven to nine hours of sleep helps keep stress hormones like cortisol in check. If you are going through a life transition, you can also read our guide to [navigating sexual health during menopause](navigating-sexual-health-during-menopause/) for more practical ways to support your desire. Before trying any supplement, talk with a specialist like Dr. Berman to make sure it is safe and right for your situation.
 
 Integrating healthier habits can have a ripple effect, improving your mood, energy levels, and overall well-being, all of which are closely linked to your sex drive. By focusing on areas like nutrition, exercise, stress management, and self-care, you are taking active, empowering steps toward reclaiming your vitality. It’s about creating an internal environment where desire can thrive naturally. This holistic approach recognizes that your sexual wellness is connected to every other part of your life. Making these adjustments can help you feel more in tune with your body, which is a powerful step in itself. Let’s explore some practical strategies you can start implementing today.
 
@@ -137,12 +139,21 @@ Financial concerns shouldn’t prevent you from getting the care you deserve. We
 
 ## Frequently Asked Questions
 
-**Is a low sex drive just a normal part of getting older?** While it’s true that hormonal shifts during perimenopause and menopause can affect libido, a low sex drive isn’t something you simply have to accept as a part of aging. Your desire is influenced by a mix of factors, including your emotional well-being, physical health, stress levels, and relationship dynamics. A specialist can help you identify the specific causes and create a plan to restore your vitality, no matter your age.
+### Is a low sex drive just a normal part of getting older?
+While it's true that hormonal shifts during perimenopause and menopause can affect libido, a low sex drive isn't something you simply have to accept as a part of aging. Your desire is influenced by a mix of factors, including your emotional well-being, physical health, stress levels, and relationship dynamics. A specialist can help you identify the specific causes and create a plan to restore your vitality, no matter your age.
 
-**With so many options, how will I know which treatment is right for me?** That’s exactly why the first step is a thorough consultation. There is no single best treatment for everyone. The right approach for you depends entirely on the root cause of your low libido. After a detailed discussion and a comprehensive evaluation, which may include hormone testing, we can determine if the cause is hormonal, related to physical sensitivity, or something else. From there, we can explore the options, from hormone therapy to in-office procedures, that are best suited to your unique needs.
+### With so many options, how will I know which treatment is right for me?
+That's exactly why the first step is a thorough consultation. There is no single best treatment for everyone. The right approach for you depends entirely on the root cause of your low libido. After a detailed discussion and a comprehensive evaluation, which may include hormone testing, we can determine if the cause is hormonal, related to physical sensitivity, or something else. From there, we can explore the options, from hormone therapy to in-office procedures, that are best suited to your unique needs.
 
-**What if my low libido is more about stress or my relationship than a physical issue?** This is a very common and important part of the conversation. Your mental and emotional state is deeply connected to your sexual health. A comprehensive approach to treatment always considers the whole person, not just physical symptoms. During your consultation, we can talk openly about stress, body image, or relationship challenges. Addressing these factors is often a key piece of the puzzle in restoring your desire and overall well-being.
+### What if my low libido is more about stress or my relationship than a physical issue?
+This is a very common and important part of the conversation. Your mental and emotional state is deeply connected to your sexual health. A comprehensive approach to treatment always considers the whole person, not just physical symptoms. During your consultation, we can talk openly about stress, body image, or relationship challenges. Addressing these factors is often a key piece of the puzzle in restoring your desire and overall well-being.
 
-**How quickly can I expect to see results from treatment?** The timeline for results really depends on the treatment plan we create for you. If you begin hormone replacement therapy, you might start to notice gradual improvements in your mood, energy, and desire over several weeks as your body adjusts. For in-office procedures designed to enhance sensation, some women report feeling a difference more quickly. The goal is always sustainable, long-term improvement, which includes follow-up care to ensure your treatment is working effectively.
+### How quickly can I expect to see results from treatment?
+The timeline for results really depends on the treatment plan we create for you. If you begin hormone replacement therapy, you might start to notice gradual improvements in your mood, energy, and desire over several weeks as your body adjusts. For in-office procedures designed to enhance sensation, some women report feeling a difference more quickly. The goal is always sustainable, long-term improvement, which includes follow-up care to ensure your treatment is working effectively.
 
-**Are treatments like the O-Shot or Forma V painful?** Patient comfort is a top priority. These procedures are designed to be minimally invasive and are generally very well-tolerated. For treatments like the O-Shot or Morpheus 8-V, a topical numbing cream is applied beforehand to ensure you are comfortable throughout the process. Your doctor will walk you through every step so you know exactly what to expect and can feel completely at ease.
+### Are treatments like the O-Shot or Forma V painful?
+Patient comfort is a top priority. These procedures are designed to be minimally invasive and are generally very well-tolerated. For treatments like the O-Shot or Morpheus 8-V, a topical numbing cream is applied beforehand to ensure you are comfortable throughout the process. Your doctor will walk you through every step so you know exactly what to expect and can feel completely at ease.
+
+## Conclusion
+
+Low libido is common, but it is not something you have to accept. The right treatment starts with finding the root cause, whether it is hormonal, emotional, physical, or a mix of all three, and a specialist in female sexual wellness can guide you through options from hormone therapy to in-office procedures. Healthy habits like good nutrition, exercise, stress management, and sleep can support your results along the way. If you are ready to feel like yourself again, explore the [Sexual Health & Intimacy program](/services/sexual-health/) and book a consultation with Dr. Jennifer R. Berman to create a plan built around you.
