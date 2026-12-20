@@ -8,7 +8,7 @@ italicWord: Clarity
 excerpt: 'Have you ever walked into a room and forgotten why you were there? Or reread the same sentence three times because your brain just… wont lock in?'
 category: Aesthetic & Regenerative
 publishedAt: "2025-07-16T16:14:24Z"
-updatedAt: "2026-12-190T05:32:54Z"
+updatedAt: "2026-12-19T05:32:54Z"
 readTime: 3
 wordCount: 613
 featuredImage: >-
