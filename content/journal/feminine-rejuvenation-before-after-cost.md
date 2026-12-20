@@ -8,7 +8,7 @@ excerpt: >-
   goals.
 category: Vaginal Rejuvenation
 publishedAt: "2026-01-21T09:28:58Z"
-updatedAt: "2026-02-17T09:33:02Z"
+updatedAt: "2026-12-21T09:33:02Z"
 readTime: 18
 wordCount: 4119
 featuredImage: >-
