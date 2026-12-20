@@ -5,7 +5,7 @@ italicWord: Lightly
 excerpt: 'There has been a lot in the media these days about “sexual addiction,? but I think what we’re reading and hearing is more about generating heat than...'
 category: Press
 publishedAt: "2025-05-22T01:39:03Z"
-updatedAt: "2025-05-22T01:39:19Z"
+updatedAt: "2026-12-20T01:39:19Z"
 readTime: 5
 wordCount: 1204
 originalUrl: >-
@@ -13,17 +13,23 @@ originalUrl: >-
 author: "Dr. Jennifer Berman, MD"
 ---
 
+## Quick Summary
+
+- Sexual compulsions are often a self-destructive way of coping with childhood wounds, such as abuse, neglect, or a lack of safety, love, trust, and empathy.
+- Many people with sexual compulsions are not "horrible people." They are often reacting to pain caused by the people closest to them in childhood.
+- Children who are abused or neglected have few ways to soothe overwhelming fear and pain, and sexual behavior can become a calming escape.
+- Two common pathways interact: a higher-end natural sex drive combined with early self-soothing, and a learned distrust of emotional dependence on others.
+- Many people with sexual compulsions are high-functioning at work but lack the coping skills for everyday disappointments.
+
 There has been a lot in the media these days about “sexual addiction,?\* but I think what we’re reading and hearing is more about generating heat than light. Sexual compulsions are nothing to neither laugh at nor make light of. Here’s a startling, different perspective:
 
 Perhaps, if you understand the genesis of the addiction to unhealthy sexual behavior, you might find yourself feeling sympathetic toward sexual addicts! Certainly, sexual compulsions are not positive behaviors and they cause terrific personal, interpersonal, and societal problems. But that’s not what I want to write about now. As a professional therapist, who treats men and women suffering from sexual compulsions, I hope I can draw a realistic picture of the “typical sexual addict.” Most sex addicts? are not horrible people, certainly not cold-blooded murderers or sexual offenders who deserve to be punished. Actually, many people with sexual compulsions are reacting, in a self-destructive manner, to having been severely wounded by the people closest to them– their parents, uncles, aunts, or siblings.
 
 I have seen studies reporting that 72% of sexual addicts had been physically abused in childhood, with another 81% having been sexually abused, and 97% suffering from prior emotional abuse. These statistics are completely compatible with my clinical experience.
 
-**Raised in What World?**
+## What Causes Sexual Compulsions?
 
-Children are supposed to be raised in an environment where their basic needs are consistently met; not just for food and shelter, but also for safety, love, touch, trust, empathy, and self esteem. Each of these Milestones of Sexual Development (Zoldbrod, 1998) is a building block for healthy sexual development.
-
-This is how children learn that it’s safe to love other people, to depend on other people. This is how they learn to reach out to others and connect in friendships and relationships. And it’s what creates the motivation, as they grow up and mature sexually, to be brave enough to fall in love, to want to combine being emotionally and sexually dependent on another person.
+Sexual compulsions often develop as a way of coping with painful childhood experiences, especially when a child's basic needs for safety, love, touch, trust, empathy, and self-esteem were not consistently met. Each of these needs is a Milestone of Sexual Development (Zoldbrod, 1998) and a building block for healthy sexual development. When they are in place, children learn that it is safe to love and depend on other people, which gives them the courage to fall in love and become emotionally and sexually close to another person as adults. When they are missing, that foundation is damaged. Studies cited by clinicians who treat sexual compulsions report high rates of physical, sexual, and emotional abuse in the histories of people with sexual addiction, and a systematic review of 21 studies in the NIH's PubMed Central archive found that [child sexual abuse has been associated with compulsive sexual behavior](https://pmc.ncbi.nlm.nih.gov/articles/PMC7787260). The message of being treated as worthless or unlovable can stay with a person for life, and you can read more about how self-image shapes intimacy in our guide on [body image and sexual function](/body-image-and-sexual-function-dr-jennifer-bermans-advice).
 
 When sexual addicts reveal their family history in treatment, their childhood stories are often hair-raising and horrifying, even to seasoned mental health professionals. Yet patients treat their pasts as completely normal. They are in denial… Patients seeking help for sexual addiction are full of shame and depression over their out of control behavior, but they are completely mystified by its origins.
 
@@ -43,18 +49,36 @@ _In Gary’s family, children obeyed and did not disagree. On the checklist of a
 
 Gary’s story illustrates some common factors in the development of sexual compulsions. Children who grow up in homes where they are abused or neglected have no way of coping with the overwhelming fear, hate, hopelessness, longing and pain which they experience. When they’re upset, their parents aren’t holding them and soothing them. The parents are often the abusers.
 
-**How to Cope**
+## Why Do More Men Than Women Become Sexually Compulsive?
 
-Young men like Gary have very few inner resources to cope with what is happening to them, and they need some way to regulate their emotions. If you can imagine being treated like Gary, then perhaps you can allow yourself to feel how angry or depressed or helpless you would feel on a daily basis. The meta-message of being treated the way Gary was is, “You’re worthless, not lovable.” It’s a message that abused children carry inside themselves throughout their adult lives.
+One clinical explanation is that boys naturally discover the pleasure of touching their penis, since they have to touch it to urinate, so masturbation and later sexual fantasy can become the one soft, calming, and pleasurable activity in a painful childhood. Sexual compulsion affects both men and women, and there are two common pathways that interact:
 
-There is a good reason why more males than females become sexually compulsive. Little boys tend to discover the pleasures of touching their penis, because boys have to touch their penises to urinate. For boys like Gary, masturbation, and later sexual fantasy, becomes the one soft, calming, pleasurable activity in a very bleak life.
+- **Early self-soothing:** Many people who become sexually compulsive are likely born with a sex drive at the higher end of the normal spectrum. When they are exposed to violence, aggression, profound emotional neglect, or sexual abuse, many use masturbation in childhood to soothe themselves.
+- **Learned distrust:** Children raised in these environments learn not to trust other people or the world in general. They avoid becoming emotionally and sexually dependent on one person, like putting "too many eggs in one basket," so a sexuality built on casual encounters, prostitution, or cybersex can feel safer than emotional intimacy.
 
-There are two common pathways to becoming a sex addict, and they interact. First of all, it’s likely that many of those who become sexually compulsive were born with a sexual drive at the higher end of the normal spectrum and when exposed to violence, aggression, profound emotional neglect or sexual abuse, many of these men and women, in childhood, used masturbation to soothe themselves.
+To better understand how wide the range of normal sexual desire can be, read our guide on [understanding libido and sexual desire](/lack-of-libido/).
 
-Secondly, growing up in these kinds of environments, children learn not to trust other people or the world in general. Consciously or unconsciously, they don’t want to
+## Can Someone With a Sexual Compulsion Still Be High-Functioning?
 
-allow themselves to become emotionally and sexually dependent on one other person. It’s putting “too many eggs in one basket.” So developing a sexuality which avoids emotional intimacy with others in favor of casual encounters, prostitution, or cybersex makes sense.
+Yes. Many people with sexual compulsions are quite high-functioning in other areas of life, particularly work, but they lack the coping skills to handle the day-to-day disappointments of the world. From the outside, they may look successful and stable, like a married father with a steady career. Inside, many are numbing painful memories through compulsive sexual behavior, and some also drink or take drugs to avoid looking at that pain. Because many people carry shame about their behavior but cannot see where it comes from, a trauma-informed evaluation matters. A 2025 review in PubMed found that [psychotherapy and cognitive-behavioral therapy are the preferred treatment methods for compulsive sexual behavior disorder](https://pubmed.ncbi.nlm.nih.gov/40677854/), and that care works best when it addresses biological, psychological, and social factors together.
 
-**High function, But**
+## Frequently Asked Questions
 
-Many people with sexual addictions are quite high functioning in other areas of their life, particularly work. But they just don’t have the coping mechanisms to deal with the day-to-day disappointments of the world.
+### What causes sexual compulsions?
+Sexual compulsions often develop as a way of coping with childhood wounds, especially abuse, neglect, or a lack of safety, love, trust, and empathy. Children who grow up in these environments have few ways to handle overwhelming fear, hopelessness, and pain, and sexual behavior can become a source of comfort.
+
+### Are people with sexual compulsions bad people?
+No. Most people with sexual compulsions are not horrible people, and many are reacting in a self-destructive way to being deeply hurt by those closest to them. Their behavior can cause serious personal, interpersonal, and societal problems, but understanding where it comes from can help you feel more sympathy for the people who struggle with it.
+
+### Why do people with sexual compulsions often avoid emotional intimacy?
+Children who grow up with abuse or neglect learn not to trust other people. As adults, they may avoid depending on one person emotionally and sexually, so casual encounters, prostitution, or cybersex can feel safer than a close relationship.
+
+### Can someone with a sexual compulsion still be successful?
+Yes. Many people with sexual compulsions are high-functioning, especially at work, but they often lack the coping skills to deal with everyday disappointments. Some also use alcohol or drugs to avoid looking at painful experiences.
+
+### Why is it hard for people to talk about their past?
+Many people with sexual compulsions are full of shame about their behavior but mystified by its origins. They often treat painful childhood experiences as normal or "forget" the details because remembering is too painful, which is why a thorough and specific screening in therapy matters.
+
+## Conclusion
+
+Sexual compulsions are nothing to take lightly, but understanding where they come from can open the door to compassion and real help. For many people, they begin as a way to cope with childhood abuse, neglect, or a lack of safety and trust, and they can exist alongside a successful career and a seemingly stable life. If you or someone you care about is struggling, a qualified mental health professional can help explore the roots of the behavior and build healthier coping skills. You can also explore our [Sexual Health & Intimacy program](/services/sexual-health/) and book a consultation with Dr. Jennifer R. Berman to discuss your concerns in a confidential, supportive setting.
