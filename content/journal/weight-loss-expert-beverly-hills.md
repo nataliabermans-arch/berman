@@ -7,7 +7,7 @@ excerpt: >-
   specialist for personalized, effective weight management and lasting results.
 category: Aesthetic & Regenerative
 publishedAt: "2026-04-21T00:35:21Z"
-updatedAt: "2026-04-21T00:35:21Z"
+updatedAt: "2026-12-21T00:35:21Z"
 readTime: 16
 wordCount: 3613
 featuredImage: >-
@@ -20,15 +20,30 @@ If you’ve tried every diet and workout plan without seeing lasting results, yo
 
 [SCHEDULE A CONSULTATION](/contact/)
 
-## Key Takeaways
 
-- **Seek an expert in women’s health**: Lasting weight management for women often depends on addressing hormonal factors, so find a specialist who looks beyond generic diet plans to create a strategy based on your unique physiology.
-- **Verify the program is medically sound**: A safe and effective journey requires professional oversight, including a thorough health evaluation, ongoing monitoring, and expert management of any treatments.
-- **Use your consultation to confirm alignment**: Your first meeting is the perfect time to ask direct questions about the specialist’s approach, expected results, and all associated costs to ensure you find a partner you trust.
+## Quick Summary
+
+- For many women, especially during perimenopause and menopause, stubborn weight is a matter of biology and hormones, not willpower.
+- Look for a board-certified specialist with a strong medical background and a focus on women's health and hormones.
+- The best programs are personalized, medically supervised, and built around your unique health profile.
+- Common treatments include medically supervised GLP-1 medications, hormone therapy (including bioidentical hormones), in-depth medical and genetic testing, and lifestyle coaching.
+- A good program starts with a full health evaluation, builds a tailored plan, and includes ongoing monitoring and adjustments.
+- Medical weight loss programs usually include fees for an initial consultation, ongoing medication, and follow-up care, and many are not covered by insurance.
+- Use your first consultation to ask about the specialist's approach, expected results, and all costs.
+
 
 ## What to Look for in a Beverly Hills Weight Loss Expert
 
-Choosing a weight loss expert in Beverly Hills means finding a true partner for your health journey. You need someone who understands that for women, managing weight is often about more than just diet and exercise. The right specialist looks at the complete picture of your health to create a plan that delivers lasting results. Here are the key qualities to look for in an expert who can guide you effectively.
+Look for a board-certified specialist with a strong medical background who focuses on women's health and hormones and builds a personalized plan for you.
+
+Choosing a weight loss expert in Beverly Hills means finding a true partner for your health journey. For women, managing weight is often about more than diet and exercise, so the right specialist looks at the complete picture of your health. The key qualities are:
+
+- **Credentials and board certification:** A strong medical background and board certification show a high level of expertise, especially in female physiology.
+- **A focus on women's health and hormones:** Hormonal balance affects your metabolism, energy, and where your body stores fat.
+- **A personalized approach:** Your plan should be tailored to your health profile, lifestyle, and goals, not a one-size-fits-all program.
+
+To see what this looks like in practice, you can read about Dr. Berman's [weight loss program](/weight-loss-program/).
+
 
 ### Credentials and Board Certifications
 
@@ -62,9 +77,11 @@ Every woman’s body is different, and your weight loss program should reflect t
 
 A truly effective weight loss plan goes beyond simple calorie counting. It involves a deep understanding of your body’s unique biology. The best programs use a combination of advanced medical treatments to address the root causes of weight gain, from hormonal shifts to metabolic function, creating a strategy that works with your body, not against it.
 
-### Medically Supervised GLP-1 Medications
+## Medically Supervised GLP-1 Medications
 
-You’ve likely heard about GLP-1 medications like Ozempic and Wegovy. These weekly injections are powerful tools that help regulate appetite and blood sugar, making it easier to stick to a healthy eating plan. While they are a well-studied and effective tool for weight management, they work best under the guidance of a medical professional who understands your unique health profile. A specialist can help you find the right dosage, manage any potential side effects, and ensure the treatment is a safe and effective part of your overall weight loss plan.
+GLP-1 medications are weekly injections that help regulate appetite and blood sugar, and they work best under the guidance of a medical professional who understands your health profile.
+
+You have likely heard of GLP-1 medications like Ozempic and Wegovy. Wegovy (semaglutide) is the version approved for weight management, while Ozempic is approved for type 2 diabetes. According to the [FDA](https://www.fda.gov/news-events/press-announcements/fda-approves-new-medication-chronic-weight-management), GLP-1-based medicines such as Zepbound are approved for chronic weight management in adults with obesity, or those who are overweight with a weight-related condition, and they are meant to be used with a reduced-calorie diet and increased physical activity. A specialist can help you find the right dosage, manage potential side effects, and make sure the treatment is a safe and effective part of your overall plan. You can read more about [Dr. Berman's approach to GLP-1 weight loss](/dr-jennifer-berman-glp1-weight-loss/).
 
 ### Hormone Therapy to Optimize Metabolism
 
@@ -96,7 +113,9 @@ A personalized weight loss plan isn’t static. Your body changes, and your prog
 
 ## What Results Can You Expect?
 
-When you commit to a medically supervised weight loss program, you’re investing in more than just a number on the scale. You’re working toward a healthier, more vibrant version of yourself. While every woman’s body is different, a personalized plan helps you achieve meaningful, lasting changes. Let’s look at what you can realistically expect.
+Results vary, but a personalized, medically supervised plan aims for meaningful, lasting changes in both weight and overall health markers like blood pressure, cholesterol, and A1C.
+
+When you commit to a medically supervised program, you are investing in more than a number on the scale. Every woman's body is different, so your timeline and results will depend on your goals and how your body responds. The [CDC](https://www.cdc.gov/healthy-weight-growth/losing-weight) notes that people who lose weight gradually and steadily, about 1 to 2 pounds per week, are more likely to keep it off, and that even a modest weight loss of about 5% can improve blood pressure, cholesterol, and blood sugar levels. A primary goal of some medical programs is a loss of at least 15%, a milestone linked to significant improvements in heart health. Most patients follow a program for three to six months, depending on their goals.
 
 ### Weight Loss and Overall Health Benefits
 
@@ -151,14 +170,36 @@ Choosing a specialist who prioritizes this personalized approach means you’re 
 
 [SCHEDULE A CONSULTATION](/contact/)
 
+
 ## Frequently Asked Questions
 
-**How is a medical weight loss program different from a regular diet?** A regular diet typically focuses on one thing: calorie restriction. A medical weight loss program, on the other hand, starts with a deep look at your unique body chemistry. Instead of giving you a generic meal plan, a specialist uses comprehensive lab work and a full health evaluation to understand your specific hormonal profile and metabolic function. The plan is then built around you, often combining nutrition, targeted medications, and hormone therapy to address the root causes of weight gain.
+### How is a medical weight loss program different from a regular diet?
 
-**Why is balancing hormones so important for weight loss in women?** For women, hormones are central to how our bodies use energy and store fat. As we get older, shifts in estrogen, progesterone, and even testosterone can slow down our metabolism and make it incredibly difficult to lose weight, even with a perfect diet and exercise routine. Addressing these hormonal imbalances is often the missing piece of the puzzle. When your hormones are balanced, your body is better able to respond to your efforts, making sustainable weight loss achievable.
+A regular diet focuses mainly on calorie restriction. A medical weight loss program starts with a deep look at your body chemistry, using lab work and a full health evaluation to understand your hormonal profile and metabolic function. The plan is then built around you, often combining nutrition, targeted medications, and hormone therapy.
 
-**I’ve tried so many diets that failed. What makes this approach more likely to work?** It’s completely understandable to feel skeptical after trying things that didn’t work. The key difference here is that this approach isn’t based on willpower; it’s based on science. Instead of asking you to just try harder, a medical expert first figures out _why_ your body is holding onto weight. By identifying and treating underlying issues like hormonal imbalances or metabolic slowdowns, the program works with your body’s biology, not against it.
+### Why is balancing hormones important for weight loss in women?
 
-**Will I have to stay on medication forever to keep the weight off?** The goal of a medically supervised program is to create lasting change, not long-term dependency on medication. Treatments like GLP-1s are powerful tools that help you build momentum and establish healthier habits in a way that feels manageable. The program’s core focus is on providing you with the nutritional guidance, lifestyle support, and metabolic reset needed to maintain your results long after you’ve finished the initial treatment phase.
+Hormones are central to how women's bodies use energy and store fat. Shifts in estrogen, progesterone, and testosterone with age can slow metabolism and make weight loss difficult, even with a good diet and exercise routine. When hormones are balanced, your body responds better to your efforts.
 
-**What does the process look like after my first consultation?** Your first consultation is just the beginning of a supportive partnership. After your initial health evaluation, you’ll receive a completely personalized plan. From there, you’ll have regular check-ins with your specialist to monitor your progress, discuss how you’re feeling, and make any necessary adjustments to your treatment. This ongoing guidance ensures your plan remains effective and that you feel supported every step of the way.
+### I have tried many diets that failed. What makes this approach more likely to work?
+
+This approach is based on science, not willpower. A medical expert first figures out why your body is holding on to weight, such as hormonal imbalances or a metabolic slowdown, and then builds a plan that works with your biology.
+
+### Will I have to stay on medication forever to keep the weight off?
+
+The goal of a medically supervised program is lasting change, not long-term dependency. Medications like GLP-1s help you build momentum and healthier habits, while the program's core focus is nutritional guidance, lifestyle support, and a metabolic reset to maintain your results.
+
+### What happens after my first consultation?
+
+After your initial health evaluation, you receive a personalized plan. You then have regular check-ins with your specialist to monitor progress, discuss how you feel, and adjust your treatment as needed.
+
+## Conclusion
+
+Finding the best weight loss expert in Beverly Hills is about more than finding a famous name. For women, weight is often tied to hormones, metabolism, and life stages like perimenopause and menopause, so a generic diet plan rarely works. The right specialist looks at your complete health picture and builds a plan around your unique biology.
+
+When you compare options, look for strong credentials and board certification, a clear focus on women's health and hormones, and a personalized, medically supervised program. A trustworthy program starts with a full health evaluation and lab work, includes a tailored plan that may combine nutrition, exercise, GLP-1 medications, and hormone therapy, and offers ongoing monitoring so your plan can adapt as your body changes.
+
+Be realistic about expectations and cost. Results vary, progress is best when it is steady, and most programs have separate fees for consultations, medication, and follow-up care that insurance often does not cover. A good provider will be transparent about all of this from the start and welcome your questions.
+
+If you are ready for a plan built around your body, learn more about [Dr. Berman's aesthetic and regenerative medicine program](/services/aesthetic-regenerative/) and book a consultation with Dr. Jennifer R. Berman, MD.
+
