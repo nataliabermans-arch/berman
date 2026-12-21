@@ -7,7 +7,7 @@ excerpt: >-
   and how to plan for your treatment with this straightforward price guide.
 category: Aesthetic & Regenerative
 publishedAt: "2026-04-21T00:35:32Z"
-updatedAt: "2026-04-21T00:35:32Z"
+updatedAt: "2026-12-21T00:35:32Z"
 readTime: 21
 wordCount: 4925
 featuredImage: >-
