@@ -7,7 +7,7 @@ excerpt: >-
   potential benefits, side effects, and what to expect from your appointment.
 category: Sexual Health
 publishedAt: "2026-04-24T16:25:48Z"
-updatedAt: "2026-04-24T16:25:48Z"
+updatedAt: "2026-12-21T16:25:48Z"
 readTime: 18
 wordCount: 4230
 featuredImage: >-
