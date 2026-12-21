@@ -7,7 +7,7 @@ excerpt: >-
   during treatment, real results, and tips for improving pelvic wellness.
 category: Sexual Health
 publishedAt: "2026-05-06T15:21:46Z"
-updatedAt: "2026-05-06T15:21:46Z"
+updatedAt: "2026-12-21T15:21:46Z"
 readTime: 19
 wordCount: 4429
 featuredImage: >-
