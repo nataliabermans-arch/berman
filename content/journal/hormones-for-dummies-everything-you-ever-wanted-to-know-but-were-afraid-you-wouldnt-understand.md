@@ -8,7 +8,7 @@ excerpt: >-
   for your mood, energy, and overall health in this easy-to-understand guide.
 category: Sexual Health
 publishedAt: "2019-01-26T00:00:00Z"
-updatedAt: "2026-01-07T05:39:38Z"
+updatedAt: "2026-12-21T05:39:38Z"
 readTime: 15
 wordCount: 3387
 originalUrl: >-
