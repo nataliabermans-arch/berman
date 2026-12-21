@@ -7,7 +7,7 @@ excerpt: >-
   personal risk and what every woman should know before starting HRT.
 category: Menopause & Hormones
 publishedAt: "2025-12-31T20:06:28Z"
-updatedAt: "2026-02-11T08:44:04Z"
+updatedAt: "2026-12-21T08:44:04Z"
 readTime: 39
 wordCount: 9014
 featuredImage: >-
