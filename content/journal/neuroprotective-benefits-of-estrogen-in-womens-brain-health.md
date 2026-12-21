@@ -7,7 +7,7 @@ excerpt: >-
   balance can help protect memory, focus, and cognitive health in women.
 category: Uncategorized
 publishedAt: "2024-09-25T09:41:27Z"
-updatedAt: "2026-01-03T05:36:22Z"
+updatedAt: "2026-12-21T05:36:22Z"
 readTime: 19
 wordCount: 4284
 featuredImage: >-
