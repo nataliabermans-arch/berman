@@ -8,7 +8,7 @@ italicWord: Depression
 excerpt: 'Depression often co-exists with sexual dysfunction, and the medical treatment of depression can further worsen sexual symptoms or cause de-novo sexual...'
 category: Uncategorized
 publishedAt: "2025-05-15T00:53:34Z"
-updatedAt: "2026-01-21T05:33:19Z"
+updatedAt: "2026-12-21T05:33:19Z"
 readTime: 4
 wordCount: 956
 originalUrl: >-
