@@ -7,7 +7,7 @@ excerpt: >-
   session details, and real benefits for pelvic floor health and confidence.
 category: Pelvic & Urinary
 publishedAt: "2026-05-06T15:22:18Z"
-updatedAt: "2026-05-06T15:22:18Z"
+updatedAt: "2026-12-21T15:22:18Z"
 readTime: 16
 wordCount: 3715
 featuredImage: >-
