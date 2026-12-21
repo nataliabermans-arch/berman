@@ -5,7 +5,7 @@ italicWord: Perimenopause
 excerpt: 'Most, if not all, women are at least somewhat familiar with the changes that occur during menopause. But what about taking Hormones During Perimenopause?...'
 category: Menopause & Hormones
 publishedAt: "2022-12-09T17:18:13Z"
-updatedAt: "2025-12-24T05:40:16Z"
+updatedAt: "2026-12-21T05:40:16Z"
 readTime: 2
 wordCount: 440
 originalUrl: >-
