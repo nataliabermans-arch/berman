@@ -12,7 +12,7 @@ wordCount: 5210
 featuredImage: >-
   https://bermansexualhealth.com/wp-content/uploads/2023/02/3D-model-of-the-clitoris.jpg
 originalUrl: >-
-  https://bermansexualhealth.com/3d-model-of-the-clitoris-exposes-pleasurable-female-anatomy/
+  https://bermansexualhealth.com/vaginal-rejuvenation-devices-at-home/
 author: "Dr. Jennifer Berman, MD"
 ---
 
