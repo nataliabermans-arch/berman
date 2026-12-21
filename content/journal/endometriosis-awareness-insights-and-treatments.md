@@ -5,7 +5,7 @@ italicWord: Berman
 excerpt: 'Dr. Jennifer Berman highlights the significance of endometriosis awareness, stressing the need for early diagnosis to reduce its debilitating effects....'
 category: Uncategorized
 publishedAt: "2024-08-29T06:47:25Z"
-updatedAt: "2026-02-07T08:31:32Z"
+updatedAt: "2026-12-21T08:31:32Z"
 readTime: 9
 wordCount: 1991
 featuredImage: "https://bermansexualhealth.com/wp-content/uploads/2025/04/Jennifer.webp"
