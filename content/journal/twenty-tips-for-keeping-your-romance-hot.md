@@ -8,7 +8,7 @@ excerpt: >-
   relationship.
 category: Menopause & Hormones
 publishedAt: "2019-11-08T00:00:00Z"
-updatedAt: "2026-01-01T05:34:14Z"
+updatedAt: "2026-12-21T05:34:14Z"
 readTime: 13
 wordCount: 3016
 featuredImage: >-
