@@ -5,7 +5,7 @@ italicWord: Life
 excerpt: 'If you had asked me 5 years ago whether I thought that meditation was an integral component of health and wellness I probably would have shrugged and...'
 category: Menopause & Hormones
 publishedAt: "2018-09-25T00:00:00Z"
-updatedAt: "2025-02-17T21:39:50Z"
+updatedAt: "2026-12-21T21:39:50Z"
 readTime: 6
 wordCount: 1408
 featuredImage: >-
