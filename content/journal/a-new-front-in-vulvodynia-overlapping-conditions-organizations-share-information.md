@@ -8,7 +8,7 @@ italicWord: Information
 excerpt: "Millions of Americans suffer from chronic fatigue syndrome, endometriosis, interstitial cystitis, irritable bowel syndrome, temporomandibular joint and..."
 category: Press
 publishedAt: "2025-05-15T01:13:21Z"
-updatedAt: "2026-12-19T01:13:21Z"
+updatedAt: "2026-12-21T01:13:21Z"
 readTime: 2
 wordCount: 217
 featuredImage: "/images/blog/blog-image.jpg"
