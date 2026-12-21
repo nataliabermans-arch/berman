@@ -10,7 +10,7 @@ excerpt: >-
   health.
 category: Menopause & Hormones
 publishedAt: "2026-02-27T06:26:25Z"
-updatedAt: "2026-02-27T06:26:25Z"
+updatedAt: "2026-12-21T06:26:25Z"
 readTime: 5
 wordCount: 1116
 featuredImage: >-
