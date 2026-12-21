@@ -5,7 +5,7 @@ italicWord: Libido
 excerpt: 'A fulfilling relationship is a beautiful tapestry woven with love, trust, intimacy, and of course, a healthy sex life. But what happens when the spark...'
 category: Uncategorized
 publishedAt: "2024-04-25T18:02:55Z"
-updatedAt: "2026-01-11T05:33:20Z"
+updatedAt: "2026-12-21T05:33:20Z"
 readTime: 4
 wordCount: 1027
 featuredImage: "https://bermansexualhealth.com/wp-content/uploads/2025/04/featured-images.webp"
