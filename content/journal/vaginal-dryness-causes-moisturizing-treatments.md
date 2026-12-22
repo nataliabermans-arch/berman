@@ -28,12 +28,6 @@ Let’s dive into what causes vaginal dryness and how we can help you regain you
 - Reduced estrogen levels during menopause, after childbirth, and while breastfeeding can affect natural vaginal lubrication.
 - Certain antihistamines, antidepressants, and hormonal contraceptives may contribute to vaginal dryness.
 - Stress and anxiety can interfere with sexual arousal and natural lubrication.
-- Diabetes, autoimmune disorders, chemotherapy, and radiation therapy may also contribute to vaginal dryness.
-- V-Tone, FormaV, and EmFemme 360 are discussed as treatment options in this article, but their effectiveness for vaginal dryness should be evaluated based on clinical evidence rather than promotional claims.
-
-## Minimal Downtime and Fast Recovery
-
-Recovery from Aviva is significantly faster and easier than surgical alternatives. Most patients experience only mild swelling or tenderness for a few days and can return to their normal daily routines within 24 to 48 hours, needing only to avoid strenuous workouts, swimming, and sexual activity for about one to two weeks.
 
 ## What Causes Vaginal Dryness?
 
@@ -65,9 +59,6 @@ Hormonal changes associated with vaginal dryness may occur during:
 - **Menopause:** Declining estrogen levels during menopause can cause changes in vaginal tissue and natural lubrication.
 - **After childbirth:** Hormonal changes following childbirth may contribute to reduced vaginal moisture.
 - **Breastfeeding:** Estrogen levels can remain lower during breastfeeding, potentially contributing to vaginal dryness.
-
-These hormonal changes can affect women differently. The extent of vaginal dryness may depend on individual hormone levels and other contributing factors.
-
 According to [MedlinePlus](https://medlineplus.gov/ency/article/000892.htm), estrogen helps maintain healthy vaginal tissues, and reduced estrogen levels can cause vaginal dryness and inflammation.
 
 Women experiencing vaginal dryness alongside menopausal hormonal changes can also learn more about the [Menopause & Hormone Therapy program](/services/menopause-hormones/).
