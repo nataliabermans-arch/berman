@@ -18,6 +18,42 @@ const spreadsheetRedirects = [
       "https://bermansexualhealth.com/perimenopause-weight-loss-beverly-hills/",
     permanent: true,
   },
+
+  {
+    source: "/aviva-labiaplasty-before-after/",
+    destination:
+      "https://bermansexualhealth.com/is-aviva-labiaplasty-permanent/",
+    permanent: true,
+  },
+
+    {
+    source: "/aviva-scarless-labiaplasty-cost/",
+    destination:
+      "https://bermansexualhealth.com/is-aviva-labiaplasty-permanent/",
+    permanent: true,
+  },
+
+    {
+    source: "/aviva-labiaplasty-cost-california/",
+    destination:
+      "https://bermansexualhealth.com/is-aviva-labiaplasty-permanent/",
+    permanent: true,
+  },
+
+    {
+    source: "/aviva-procedure-before-after/",
+    destination:
+      "https://bermansexualhealth.com/is-aviva-labiaplasty-permanent/",
+    permanent: true,
+  },
+  
+  {
+    source: "/aviva-labiaplasty-reviews-guide/",
+    destination:
+      "https://bermansexualhealth.com/is-aviva-labiaplasty-permanent/",
+    permanent: true,
+  },
+  
     {
     source: "/female-sexual-dysfunction/",
     destination:
