@@ -40,6 +40,14 @@ Aviva delivers controlled RF heat to the labial tissue. The warmth is intended t
 
 The FDA has not cleared or approved energy-based devices for vaginal “rejuvenation” or vaginal cosmetic procedures. In 2018, the [FDA warned about these uses](https://www.fda.gov/newsevents/newsroom/pressannouncements/ucm615130.htm), citing serious risks and inadequate evidence. Ask any provider what their device is cleared to treat, what the risks are, and what other options you have.
 
+## Who Is Dr. Jennifer Berman?
+
+Dr. Jennifer Berman is a urologist with more than 25 years in practice and the founder and director of Berman Women’s Wellness in Beverly Hills. She earned her MD at Boston University, completed her residency at the University of Maryland and a fellowship at UCLA, and co-founded UCLA’s Female Sexual Medicine Center.
+
+## Why See a Urologist About Intimate Concerns?
+
+Urologists are trained in urinary health, and Dr. Berman’s work also centers on female sexual medicine. Symptoms such as discomfort, pain during sex, or bladder leakage can overlap, so it helps to discuss them together. A consultation starts with your symptoms and goals, not with a particular device.
+
 ## What Care Does Dr. Berman Offer?
 
 Dr. Berman’s practice focuses on the whole picture of women’s health:
