@@ -193,6 +193,9 @@ During a private consultation, Dr. Berman will take the time to answer all of yo
 
 You deserve to feel vibrant and confident, and you don’t have to figure it out alone. If you’re ready to explore how the O-Shot® can revitalize your intimate life, we encourage you to schedule a consultation with Dr. Berman today. It’s the first step toward reclaiming your well-being.
 
+## Functional and Sexual Health Benefits
+
+Beyond aesthetic tightening of the labia minora and labia majora, Aviva relieves everyday physical discomfort, chafing, and irritation caused by tight clothing, exercise, or intimacy. It also helps tighten the vaginal opening, improves natural lubrication, reduces menopausal vaginal dryness, and enhances clitoral sensitivity and overall sexual satisfaction.
 
 [SCHEDULE A CONSULTATION](/contact/)
 
