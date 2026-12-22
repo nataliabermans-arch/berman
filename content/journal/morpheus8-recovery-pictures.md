@@ -244,6 +244,9 @@ Morpheus8 results appear over time, so patience is key. While initial side effec
 
 Once your skin has fully healed and your beautiful results are visible, the focus shifts to maintenance. The number one rule is sun protection. Daily use of a broad-spectrum sunscreen with at least SPF 30 is non-negotiable, as sun exposure is the fastest way to break down new collagen. You can reintroduce your favorite skincare products, but a consistent routine that supports skin health will go a long way. A healthy lifestyle also plays a crucial role; staying hydrated, eating a balanced diet, and avoiding smoking will help preserve your skin’s vitality. Committing to these simple habits ensures your Morpheus8 results continue to look fresh and vibrant long after your final session.
 
+## Non-Surgical Alternative to Labiaplasty
+
+Often referred to as a "scarless labiaplasty," Aviva provides a minimally invasive alternative to traditional surgical labiaplasty. Because it requires no scalpels, tissue excision, or stitches, patients can achieve smoother, tighter, and more symmetrical labial contours without the permanent scarring or risks associated with conventional surgery.
 
 [SCHEDULE A CONSULTATION](/contact/)
 
