@@ -65,10 +65,7 @@ hormonal imbalance.
 Patients frequently ask, “What role do GLP-1 agonists play in PCOS care?” These  
 medications—such as semaglutide (Wegovy, Ozempic) and tirzepatide (Zepbound,  
 Mounjaro)—are especially helpful for those struggling with insulin resistance, weight  
-gain, or poor muscle mass. They help regulate appetite, promote weight loss, and  
-improve insulin signaling.
-
-GLP-1 agonists are part of a broader category of **peptide therapies**, which use naturally occurring proteins to support key systems in the body.
+gain, or poor muscle mass.
 
 **Peptides: Targeted for Decreasing Inflammation**
 
@@ -147,8 +144,7 @@ support, or detox strategies. Dr. Berman uses the Menopause Biotype to personali
 treatment protocols for her PCOS patients with:  
 • Persistent PCOS symptoms in midlife  
 • Unexplained weight gain or fatigue  
-• Mood swings unresponsive to conventional medications  
-• Low libido or postmenopausal sexual dysfunction
+
 
 This precision-medicine approach ensures women with PCOS aren’t left guessing—or given  
 blanket hormone therapies that miss the mark.
