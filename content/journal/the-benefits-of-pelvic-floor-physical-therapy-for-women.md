@@ -27,6 +27,10 @@ There are also helpful exercises and techniques that patients can use tangential
 
 Due to the pelvic physical therapist’s ability to see the big picture within the region, they have an advantage in both diagnosing and treating problems that arise in this and other areas within the musculoskeletal system, as well as other conditions that are often overlooked or misdiagnosed by general practitioners. After getting past any initial discomfort with the hands-on process, it can potentially have lasting and far-reaching effects in eradicating pelvic pain and like conditions.
 
+**Gradual and Long-Lasting Results**
+
+While some initial tissue tightening is noticeable shortly after the procedure, full results develop gradually over 3 to 6 months as the body builds new collagen and remodels the tissue. A single treatment session usually delivers natural-looking, long-lasting improvements that can endure for years.
+
 **Questions:**
 
 **What is a sphincterotomy and how does it work? Will it stop the pain I’m experiencing from IC?**  
