@@ -153,8 +153,6 @@ Because the results are long-lasting but not permanent, many women choose to sch
 
 The O-Shot involves injections of platelet-rich plasma (PRP) into sensitive genital tissue, so it should not automatically be considered risk-free simply because the PRP comes from the patient's own blood. Early research has reported generally mild side effects in some studies, but the available evidence is not sufficient to establish the long-term safety and effectiveness of every O-Shot technique or treatment protocol.
 
-Patients should understand the possible risks, the limitations of current research, and the alternatives before deciding whether to undergo the procedure.
-
 ### Understanding Common O-Shot Safety Claims
 
 One common claim is that the O-Shot is completely safe because it uses PRP derived from the patient's own blood. Using autologous PRP may reduce certain concerns associated with introducing an unrelated donor's blood or a synthetic filler. However, it does not eliminate the risks associated with blood collection, processing, injections, or the treatment itself.
@@ -168,8 +166,6 @@ Patients should ask the provider to explain the available clinical evidence, the
 Possible short-term effects of injections may include tenderness, swelling, bruising, spotting, or discomfort around the treatment area. The frequency and duration of these effects may vary, and the available studies are not large enough to rule out less common or longer-term complications.
 
 Patients should seek medical advice if they experience worsening pain, fever, heavy bleeding, unusual discharge, increasing swelling, or other concerning symptoms after treatment.
-
-Before proceeding, ask the provider what complications have been reported, how they are managed, and who to contact if a problem develops after the appointment.
 
 ### Is the O-Shot Right for You?
 
@@ -191,11 +187,6 @@ The O-Shot® is a groundbreaking, non-surgical treatment that uses the healing p
 
 During a private consultation, Dr. Berman will take the time to answer all of your questions—from how to prepare for the appointment to what your recovery will look like. Her practice is built on providing compassionate, expert care that empowers women to take control of their sexual and urinary tract health. You’ll leave your appointment feeling fully informed and supported.
 
-You deserve to feel vibrant and confident, and you don’t have to figure it out alone. If you’re ready to explore how the O-Shot® can revitalize your intimate life, we encourage you to schedule a consultation with Dr. Berman today. It’s the first step toward reclaiming your well-being.
-
-## Functional and Sexual Health Benefits
-
-Beyond aesthetic tightening of the labia minora and labia majora, Aviva relieves everyday physical discomfort, chafing, and irritation caused by tight clothing, exercise, or intimacy. It also helps tighten the vaginal opening, improves natural lubrication, reduces menopausal vaginal dryness, and enhances clitoral sensitivity and overall sexual satisfaction.
 
 [SCHEDULE A CONSULTATION](/contact/)
 
