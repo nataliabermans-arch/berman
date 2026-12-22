@@ -37,8 +37,6 @@ Vaginal dryness commonly occurs when estrogen levels decrease, particularly duri
 
 A decrease in estrogen can cause vaginal tissues to become thinner, less elastic, and drier. This may lead to itching, irritation, discomfort, and pain during intimacy. These changes are commonly associated with genitourinary syndrome of menopause.
 
-Menopause is not the only possible cause. Vaginal dryness may also develop after childbirth, during breastfeeding, or as a side effect of certain medications, including some allergy medicines and antidepressants. Stress may also contribute to the experience of dryness.
-
 Patients considering vaginal rejuvenation procedures should also understand the available evidence and potential limitations. Our article on [vaginal rejuvenation safety](/is-vaginal-rejuvenation-safe/) discusses important considerations before choosing a treatment.
 
 When Should You Seek Medical Help for Vaginal Dryness?
@@ -65,8 +63,7 @@ When comparing vaginal dryness products, consider the following factors:
 - Product formulation: Choose products specifically designed for internal vaginal use rather than ordinary body creams or lotions.
 - Potential irritants: Check for fragrances, perfumes, and other ingredients that may trigger sensitivity.
 - pH and osmolality: Consider whether the product is formulated with vaginal pH and osmolality in mind.
-- Intended use: Determine whether the product is designed for regular vaginal hydration or temporary lubrication during intimacy.
-A product that works well for one woman may not provide the same experience for another. Therefore, selecting a vaginal moisturizer should involve considering your symptoms, product formulation, and personal sensitivity.
+
 
 For women also considering vaginal rejuvenation procedures, understanding the possible treatment-related concerns is important. Our overview of [vaginal rejuvenation risks and side effects](/side-effects-of-vaginal-rejuvenation/) explains why evaluating potential risks matters.
 
