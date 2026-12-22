@@ -24,7 +24,7 @@ It starts small. You cross your legs before you cough. You hesitate before telli
 
 - **It’s a Physical Issue, Not a Personal Failing**: Leaking when you sneeze or laugh is called stress urinary incontinence, and it’s caused by physical pressure on the bladder when your [pelvic floor](/services/pelvic-urinary/) muscles are weakened from things like childbirth or menopause.
 - **Actionable Steps Start Small**: You can begin regaining control with simple lifestyle adjustments, such as targeted Kegel exercises and mindful diet changes. For more powerful support, non-invasive treatments like Emsella offer a way to effectively rebuild pelvic floor strength without surgery.
-- **Know When to Seek Help**: If you find yourself avoiding activities you love or constantly worrying about leaks, it’s time to talk to a specialist. This is a treatable medical condition, and a personalized plan can help you find lasting relief and get your freedom back.
+- **Know When to Seek Help**: If you find yourself avoiding activities you love or constantly worrying about leaks, it’s time to talk to a specialist.
 
 ## What Is Stress Urinary Incontinence?
 
@@ -64,7 +64,7 @@ Your daily habits and overall health also play a significant role in bladder con
 
 It’s one thing to experience a tiny leak during a surprise sneeze, but it’s another when you start planning your life around your bladder. Many women dismiss these moments as a normal part of aging or a consequence of childbirth, but frequent leaks aren’t something you just have to live with. Paying attention to the specific situations that trigger leaks and how often they occur is the first step to understanding what’s really going on with your body.
 
-Recognizing the signs of a consistent issue is empowering. It means you can stop guessing and start finding real solutions that give you back your confidence and freedom. If you’re starting to feel like your bladder is calling the shots, it might be time to look a little closer at the symptoms. This isn’t about causing alarm; it’s about giving you the clarity you need to take control of your health.
+Recognizing the signs of a consistent issue is empowering. It means you can stop guessing and start finding real solutions that give you back your confidence and freedom. If you’re starting to feel like your bladder is calling the shots, it might be time to look a little closer at the symptoms.
 
 ### Symptoms to Watch For (Besides Sneezing)
 
@@ -158,8 +158,6 @@ Taking that first step is often the hardest part, but it’s also the most impor
 **Is it really normal to leak a little when I laugh or sneeze?** While it’s incredibly common, you shouldn’t have to accept it as your new normal. Think of it as a signal from your body. Those little leaks are a classic sign of stress urinary incontinence, which means the pelvic floor muscles that support your bladder have weakened. It’s a treatable medical condition, not just a fact of life you have to put up with.
 
 **I’ve tried Kegels, but they don’t seem to be working. What now?** You’re not alone in feeling that way. Kegels can be effective, but it’s often difficult to know if you’re doing them correctly, and it takes a lot of consistency to see results. If you’re not getting the improvement you want, it doesn’t mean you’re out of options. Modern treatments like Emsella can strengthen your pelvic floor muscles more powerfully and efficiently than you could on your own, taking the guesswork out of the process.
-
-**Does treating stress incontinence always involve surgery?** Absolutely not. This is a common misconception that stops many women from seeking help. Today, there are highly effective, non-invasive treatments that can restore bladder control without any surgery or downtime. Technologies like Emsella, V Tone, and Morpheus 8-V are designed to strengthen your muscles and rejuvenate tissue from the outside in, helping you get back to your life with confidence.
 
 **How do I know if my bladder leaks are a big enough deal to see a specialist?** The best way to gauge this is by its impact on your life. If you find yourself avoiding workouts, turning down social invitations, or feeling anxious about a sudden cough or laugh, then it’s a big enough deal. Your quality of life matters. You don’t have to wait for the problem to become severe to seek a solution that helps you feel comfortable and in control again.
 
