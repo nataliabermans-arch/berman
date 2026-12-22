@@ -47,8 +47,6 @@ According to the FDA, [it has not cleared or approved any energy-based device](h
 
 Most non-invasive methods use a specialized device to deliver controlled radiofrequency (RF) energy into the vaginal tissues, creating gentle therapeutic heat that tightens existing collagen and signals your body to make new collagen and elastin.
 
-This process aims to revitalize the tissue from the inside out, improving its strength, elasticity, and blood flow over time. Forma V is one example, using a small wand to deliver controlled RF heat to the vaginal and vulvar tissues, and you can learn more in our [Forma V and EmFemme 360 guide](/inmode-forma-guide).
-
 According to a review on PMC from the NIH, [energy-based devices using RF or laser energy](https://pmc.ncbi.nlm.nih.gov/articles/PMC6451893) induce thermal-dependent tissue remodeling and stimulate collagen production.
 
 ### Why choose a non-surgical option?
@@ -73,7 +71,7 @@ The O-Shot, or Orgasm Shot, takes a completely different and natural approach by
 
 ### Votiva: Dual-modality treatment
 
-For a truly comprehensive approach, Votiva combines two radiofrequency technologies into one powerful treatment. It uses different handpieces to address both the internal vaginal canal and the external labial tissues. This dual action allows it to tighten tissues, improve blood flow, and increase moisture from the inside out. It’s an excellent choice for women who want to address multiple concerns at once, from laxity and dryness to the external appearance of the vulva. The Votiva treatment is known for being comfortable and efficient, with no downtime required afterward, so you can get back to your day immediately.
+For a truly comprehensive approach, Votiva combines two radiofrequency technologies into one powerful treatment. It uses different handpieces to address both the internal vaginal canal and the external labial tissues. This dual action allows it to tighten tissues, improve blood flow, and increase moisture from the inside out. It’s an excellent choice for women who want to address multiple concerns at once, from laxity and dryness to the external appearance of the vulva.
 
 ### Laser Therapy: What are the options?
 
