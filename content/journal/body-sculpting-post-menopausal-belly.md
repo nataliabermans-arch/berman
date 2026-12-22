@@ -54,7 +54,7 @@ During menopause, your body goes through a major hormonal transition. The most s
 
 ### The Science Behind Stubborn Belly Fat
 
-It’s not just one thing causing this new belly fat. The hormonal shifts of menopause trigger a domino effect. Lower estrogen is directly linked to changes in fat storage, but it also contributes to a natural decrease in muscle mass. Since muscle burns more calories than fat, losing it slows down your metabolism. This means your body doesn’t burn energy as efficiently as it used to, making it easier to gain weight, especially around your middle. This new fat is often a deep, internal fat that can be much more resistant to diet and exercise.
+It’s not just one thing causing this new belly fat. The hormonal shifts of menopause trigger a domino effect. Lower estrogen is directly linked to changes in fat storage, but it also contributes to a natural decrease in muscle mass. Since muscle burns more calories than fat, losing it slows down your metabolism. This means your body doesn’t burn energy as efficiently as it used to, making it easier to gain weight, especially around your middle.
 
 ### Subcutaneous vs. Visceral Fat: What’s the Difference?
 
@@ -70,11 +70,11 @@ You may have heard of this treatment by its brand name, CoolSculpting. The scien
 
 ### Laser-Assisted Liposuction
 
-For those seeking more dramatic results, laser-assisted liposuction offers a middle ground between traditional surgery and non-invasive treatments. Procedures like TriSculpt use micro-laser technology to liquefy fat before it’s gently removed from the body. This technique is incredibly precise, allowing a specialist to target and remove stubborn fat from areas like the waist, hips, and abdomen. Because the laser helps to liquefy the fat, the removal process is typically gentler than traditional liposuction, often resulting in less recovery time. It’s an effective way to reshape and contour your midsection.
+For those seeking more dramatic results, laser-assisted liposuction offers a middle ground between traditional surgery and non-invasive treatments. Procedures like TriSculpt use micro-laser technology to liquefy fat before it’s gently removed from the body. This technique is incredibly precise, allowing a specialist to target and remove stubborn fat from areas like the waist, hips, and abdomen. Because the laser helps to liquefy the fat, the removal process is typically gentler than traditional liposuction, often resulting in less recovery time.
 
 ### Using Ultrasound and Radiofrequency Energy
 
-Other powerful, non-invasive body sculpting techniques use advanced ultrasound and radiofrequency (RF) energy. These treatments work by sending energy deep into the skin to break down fat cells, which your body then eliminates naturally. A major benefit of this approach is that the heat from the RF energy also stimulates collagen production, which helps tighten the skin in the treated area. This is especially helpful for post-menopausal women who may be concerned with skin laxity. These procedures require no incisions or anesthesia, making them a comfortable and convenient option for fat reduction and skin firming.
+Other powerful, non-invasive body sculpting techniques use advanced ultrasound and radiofrequency (RF) energy. These treatments work by sending energy deep into the skin to break down fat cells, which your body then eliminates naturally. A major benefit of this approach is that the heat from the RF energy also stimulates collagen production, which helps tighten the skin in the treated area. This is especially helpful for post-menopausal women who may be concerned with skin laxity.
 
 ### Creating a Comprehensive Contouring Plan
 
@@ -138,8 +138,6 @@ Your provider’s expertise and the clinic’s location are also important. Work
 
 It’s helpful to view body sculpting as a comprehensive program rather than a single appointment. Achieving significant, lasting results almost always requires a series of treatments. A single session can kickstart the process, but a full course of two to four sessions (or more) is usually needed to create the smooth, natural-looking contours you’re looking for.
 
-This is why the initial consultation is so important. It’s an opportunity to map out your entire journey and get a transparent overview of the total cost. By discussing a full plan upfront with an experienced provider, you can avoid any surprises and feel confident in your investment from start to finish.
-
 ## What to Know About Safety and Recovery
 
 Making the decision to invest in yourself with body sculpting is exciting, and it’s just as important to feel confident and informed about the process. Modern, non-invasive treatments are designed with your safety and comfort in mind. Knowing what to expect during recovery can help you plan ahead and feel prepared, ensuring your experience is as smooth and positive as your results. Let’s walk through what recovery looks like and how we account for the unique needs of your body after menopause.
@@ -198,7 +196,7 @@ After your treatment, what you put on your plate plays a huge role in maintainin
 
 ### The Best Exercises for Maintaining Your Results
 
-The right kind of movement is your best friend for keeping your new silhouette. A balanced routine that includes both cardio and strength training is ideal. Aerobic exercises like brisk walking, swimming, or cycling are fantastic for your heart and can help reduce visceral fat, the deep belly fat that surrounds your organs. At the same time, strength training is essential for building and maintaining lean muscle. More muscle means a higher metabolism, which helps your body burn calories more efficiently even at rest. This combination not only preserves your body sculpting results but also keeps your bones strong and your energy levels up.
+The right kind of movement is your best friend for keeping your new silhouette. A balanced routine that includes both cardio and strength training is ideal. Aerobic exercises like brisk walking, swimming, or cycling are fantastic for your heart and can help reduce visceral fat, the deep belly fat that surrounds your organs. At the same time, strength training is essential for building and maintaining lean muscle. More muscle means a higher metabolism, which helps your body burn calories more efficiently even at rest.
 
 ### Manage Stress and Prioritize Sleep
 
