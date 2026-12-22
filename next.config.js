@@ -12,6 +12,15 @@ const spreadsheetRedirects = [
       "https://bermansexualhealth.com/new-study-shows-how-womens-sex-life-declines-post-menopause/",
     permanent: true,
   },
+
+    {
+    source:
+      "/aviva-plastic-surgery-reviews/",
+    destination:
+      "https://bermansexualhealth.com/is-aviva-labiaplasty-permanent/",
+    permanent: true,
+  },
+  
   {
     source: "/perimenopause-and-weight-gain/",
     destination:
