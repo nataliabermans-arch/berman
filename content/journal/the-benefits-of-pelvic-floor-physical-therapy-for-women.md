@@ -27,10 +27,6 @@ There are also helpful exercises and techniques that patients can use tangential
 
 Due to the pelvic physical therapist’s ability to see the big picture within the region, they have an advantage in both diagnosing and treating problems that arise in this and other areas within the musculoskeletal system, as well as other conditions that are often overlooked or misdiagnosed by general practitioners. After getting past any initial discomfort with the hands-on process, it can potentially have lasting and far-reaching effects in eradicating pelvic pain and like conditions.
 
-**Gradual and Long-Lasting Results**
-
-While some initial tissue tightening is noticeable shortly after the procedure, full results develop gradually over 3 to 6 months as the body builds new collagen and remodels the tissue. A single treatment session usually delivers natural-looking, long-lasting improvements that can endure for years.
-
 **Questions:**
 
 **What is a sphincterotomy and how does it work? Will it stop the pain I’m experiencing from IC?**  
@@ -49,9 +45,6 @@ Chronic use of a Foley catheter or any catheter can often lead to urinary tract 
 **I think I have prostate stones, though my doctor doesn’t agree. What are they and can they cause bladder leaks?**  
 Prostate stones are tiny and due to prostate secretions that calcify and do not exit the gland. This can occur due to blockage of the ducts from benign prostatic hypertrophy. This increase in growth of the prostate occurs in most aging men. Because the stones are so small (often the size of a tiny bead) they can be overlooked by the doctor when running tests. Prostate stones are most common in  
 men ages 50 to 65, although they start to become common after age 40. They have similar symptoms to an enlarged prostate which include difficulties with emptying the bladder, an increase in urination frequency, as well as urinary tract infections.
-
-**Sexual Function In Women with Pelvic Floor Disorders**  
-Urinary incontinence and/or pelvic organ prolapse affects nearly a third of premenopausal women and as many as 45% of postmenopausal women. The problems associated with incontinence and prolapse impacts the social, psychological, occupational, domestic, physical and sexual well-being of women. Studies of sexual function in women with incontinence and/or pelvic organ prolapse fall into two groups: those that concentrate on vaginal anatomy and those that evaluate sexual function.
 
 ---
 
