@@ -43,7 +43,7 @@ It’s easy to assume pelvic pain comes from an organ, but often the problem lie
 
 ### Gastrointestinal Triggers
 
-Your digestive system is located right next to your reproductive and urinary organs, so it’s no surprise that problems there can cause pelvic pain. Irritable Bowel Syndrome (IBS) is a frequent trigger, leading to symptoms like cramping, bloating, gas, and pressure that you feel in your lower abdomen and pelvis. The pain can be unpredictable, sometimes flaring up with certain foods or during stressful periods. Other conditions, like chronic constipation, can also put pressure on pelvic nerves and structures, creating a constant, dull ache. If your pain seems to coincide with digestive issues, tracking your food and symptoms can provide valuable clues.
+Your digestive system is located right next to your reproductive and urinary organs, so it’s no surprise that problems there can cause pelvic pain. Irritable Bowel Syndrome (IBS) is a frequent trigger, leading to symptoms like cramping, bloating, gas, and pressure that you feel in your lower abdomen and pelvis. The pain can be unpredictable, sometimes flaring up with certain foods or during stressful periods. Other conditions, like chronic constipation, can also put pressure on pelvic nerves and structures, creating a constant, dull ache.
 
 ## Which Over-the-Counter Medications Can Help?
 
@@ -63,7 +63,7 @@ Taking more acetaminophen than recommended can cause serious liver damage. Check
 
 ### When to Use OTC Options
 
-OTC medications are generally most useful for occasional or predictable discomfort, such as menstrual cramps. They may provide temporary relief, but persistent, recurring, or unexplained pelvic pain needs medical evaluation. If you regularly depend on pain relievers, experience worsening symptoms, or do not get relief, consult your doctor instead of increasing the dose yourself.
+OTC medications are generally most useful for occasional or predictable discomfort, such as menstrual cramps. They may provide temporary relief, but persistent, recurring, or unexplained pelvic pain needs medical evaluation.
 
 ## What Prescription Medications Treat Chronic Pelvic Pain?
 
@@ -106,8 +106,6 @@ If pelvic pain develops alongside perimenopause or menopause, your doctor should
 ### Birth Control for Hormonal Regulation
 
 Hormonal contraceptives, including certain birth control pills, patches, and hormonal intrauterine devices (IUDs), can help manage pelvic pain associated with menstrual cycles and endometriosis. Depending on the formulation, they may reduce ovulation, regulate or suppress periods, and make menstrual bleeding lighter and less painful.
-
-These treatments are not suitable for everyone. Your doctor can help determine which option is appropriate based on your medical history, symptoms, and whether you plan to become pregnant.
 
 ### GnRH Agonists for Endometriosis
 
