@@ -89,8 +89,6 @@ Discussing your long-term health and family planning goals with your doctor is e
 
 There are many myths surrounding vaginal rejuvenation. A common one is that it’s purely for cosmetic reasons. In reality, many women seek treatment to address genuine medical concerns like urinary incontinence, pain during intercourse, or vaginal dryness. Another misconception is that surgery is the only option.
 
-Many effective, non-surgical treatments like Forma V and Morpheus 8-V focus on improving tissue health and function from the inside out. These options often come with less risk and downtime. The reality is that “rejuvenation” is about restoring comfort and function, not just appearance.
-
 ## How to Choose the Right Procedure for You
 
 Deciding on a vaginal rejuvenation procedure is a deeply personal choice, and there’s no one-size-fits-all answer. The right path for you depends entirely on your unique anatomy, health history, and what you hope to achieve. Think of it less like choosing an item off a menu and more like a collaborative process between you and a trusted specialist. The goal is to find a solution that aligns with your body, your comfort level, and your vision for your well-being.
@@ -163,9 +161,6 @@ This decision is yours and yours alone. The most positive outcomes happen when a
 
 Vaginal rejuvenation is an effective solution for many concerns, but it isn’t always the only one. A dedicated and ethical specialist will always discuss the full spectrum of options with you. Many common issues, such as vaginal dryness or mild incontinence, can often be addressed with non-surgical or less invasive treatments first. For example, concerns about dryness might be resolved with hormone replacement therapy, while other issues may respond well to treatments like Forma V or Votiva. Exploring these alternatives with your doctor ensures you are choosing the most appropriate and effective path for your specific needs, rather than defaulting to a one-size-fits-all solution.
 
-### Quick In-Office Procedure
-
-The entire Aviva procedure is performed in the comfort of a clinic setting and typically takes less than an hour to complete. Only local anesthesia is used to numb the treatment area, allowing patients to remain awake and comfortable without needing general anesthesia or hospital sedation.
 
 [SCHEDULE A CONSULTATION](/contact/)
 
@@ -176,7 +171,5 @@ The entire Aviva procedure is performed in the comfort of a clinic setting and t
 **What’s the main difference in recovery between surgical and non-surgical options?** The difference is quite significant. Non-surgical treatments, like those using radiofrequency energy, typically have little to no downtime. You can usually return to your daily activities right away, with only a few minor restrictions for a couple of days. Surgical procedures, however, require a more involved recovery period of about four to six weeks, during which you’ll need to avoid strenuous exercise and sexual activity to allow your body to heal properly.
 
 **Are the results of vaginal rejuvenation permanent?** The longevity of your results depends on the type of procedure and your own life circumstances. Non-surgical treatments often require maintenance sessions to preserve the effects, while surgical results are considered long-lasting. However, future events like pregnancy or the natural aging process can still alter the results over time. It’s a great topic to discuss with your doctor so you can align your expectations with your long-term goals.
-
-**Is vaginal rejuvenation just for cosmetic purposes?** Not at all. While some women do seek treatment for aesthetic reasons, a large number of patients are looking for relief from genuine medical concerns. These procedures can effectively address functional issues like stress urinary incontinence, vaginal dryness, pelvic pain, and discomfort during intercourse. The primary goal for many is to restore physical comfort and improve their overall quality of life.
 
 **How painful are these procedures?** Your comfort is a top priority. For non-surgical treatments, most women report feeling a gentle, warming sensation that is very tolerable. For surgical procedures, you will be under anesthesia and won’t feel anything during the operation itself. Afterward, any discomfort is typically managed with a personalized care plan and is most noticeable during the first few days of recovery.
