@@ -62,7 +62,7 @@ Bioidentical hormones, on the other hand, are designed to be an exact replica of
 
 The word “natural” often makes us feel something is inherently safer, but it’s a bit more complicated with hormone therapy. There are two main types of bioidentical hormones: those prepared by a drug company and approved by the FDA, and those custom-mixed by a compounding pharmacy for an individual patient.
 
-While custom compounding sounds appealingly personal, these specific formulas are not FDA-approved. This means they don’t undergo the same rigorous testing for safety, purity, and dosage consistency. Research from sources like the Mayo Clinic points out that there isn’t enough strong scientific evidence to prove that compounded bioidentical hormones are safer or more effective than conventional, FDA-approved hormone therapies. It’s a critical point to consider when weighing your options.
+While custom compounding sounds appealingly personal, these specific formulas are not FDA-approved. This means they don’t undergo the same rigorous testing for safety, purity, and dosage consistency. Research from sources like the Mayo Clinic points out that there isn’t enough strong scientific evidence to prove that compounded bioidentical hormones are safer or more effective than conventional, FDA-approved hormone therapies.
 
 ## What Are the Reported Benefits of BHRT?
 
@@ -80,8 +80,7 @@ Experiences vary widely, so these are reported outcomes rather than guarantees. 
 
 ### Find Relief from Hot Flashes and Night Sweats
 
-If you’ve ever woken up drenched in sweat or been hit with a sudden, intense wave of heat in the middle of a meeting, you know how disruptive hot flashes and night sweats can be. These are some of the most common and frustrating symptoms of menopause, caused by fluctuating estrogen levels that affect your body’s ability to regulate temperature. Many women find that BHRT offers significant relief. By stabilizing estrogen levels, this therapy can help calm your body’s internal thermostat, leading to a dramatic reduction in the frequency and intensity of these episodes.
-
+If you’ve ever woken up drenched in sweat or been hit with a sudden, intense wave of heat in the middle of a meeting, you know how disruptive hot flashes and night sweats can be. These are some of the most common and frustrating symptoms of menopause, caused by fluctuating estrogen levels that affect your body’s ability to regulate temperature. Many women find that BHRT offers significant relief.
 ### Regain Energy and Improve Sleep
 
 Constant fatigue can feel like a heavy weight, making it difficult to get through the day. Hormonal imbalances are often a key reason for this exhaustion. Night sweats can repeatedly interrupt your sleep, while low progesterone can make it hard to feel calm and relaxed at bedtime. After starting treatment, many women report sleeping soundly through the night for the first time in years. When you get the deep, restorative sleep you need, your daytime energy naturally improves. This isn’t just about feeling less tired; it’s about having the stamina to fully engage with your life again.
@@ -103,7 +102,6 @@ Here are the main considerations:
 - **Side effects:** As your body adjusts to new hormone levels, you might experience temporary symptoms like breast tenderness, bloating, or acne. A skilled practitioner can fine-tune your dosage to minimize them.
 - **FDA oversight:** FDA-approved preparations are made by drug companies, while custom-mixed formulas from compounding pharmacies are not subject to the same federal testing for safety and consistency. Choosing a reputable doctor and pharmacy is important.
 - **Long-term safety:** There is a lack of large-scale, long-term studies specifically on compounded bioidentical hormones. Your treatment should be based on your individual health profile, symptoms, and goals, with regular follow-ups and monitoring.
-- **Cancer and cardiovascular risks:** Some research suggests certain synthetic progestins in traditional HRT may be associated with a higher risk of breast cancer and blood clots. Reviewing your personal and family history with your doctor lets you weigh the benefits against your specific risks.
 
 The [FDA's Office of Women's Health](https://www.fda.gov/consumers/womens-health-topics/menopause) states that it does not have evidence that compounded "bioidentical hormones" are safe and effective, or safer or more effective than FDA-approved hormone therapy.
 
