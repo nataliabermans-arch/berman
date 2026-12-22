@@ -37,11 +37,11 @@ Estrogen doesn’t just float around aimlessly; it targets specific, high-powere
 
 #### The Hippocampus and Memory
 
-The hippocampus is your brain’s memory hub, responsible for creating and storing new memories. It’s particularly sensitive to estrogen. Studies have shown that the loss of strong, efficient brain connections in the hippocampus is directly linked to the memory problems many women report during menopause. You might notice this as difficulty recalling names, forgetting appointments, or feeling like information just isn’t “sticking” anymore. This isn’t a personal failing; it’s a physiological response to the reduction of a hormone that your hippocampus relies on to function at its best. Restoring hormonal balance can help support this vital brain region.
+The hippocampus is your brain’s memory hub, responsible for creating and storing new memories. It’s particularly sensitive to estrogen. Studies have shown that the loss of strong, efficient brain connections in the hippocampus is directly linked to the memory problems many women report during menopause. You might notice this as difficulty recalling names, forgetting appointments, or feeling like information just isn’t “sticking” anymore. This isn’t a personal failing; it’s a physiological response to the reduction of a hormone that your hippocampus relies on to function at its best.
 
 #### The Prefrontal Cortex and Focus
 
-Your prefrontal cortex is the CEO of your brain—it manages focus, planning, and decision-making. Estrogen enhances the function of this area, partly by supporting the activity of dopamine, a neurotransmitter crucial for motivation and concentration. When estrogen levels drop, dopamine signaling can become less effective, making it harder to stay on task, filter out distractions, and maintain mental clarity. If you find yourself struggling to concentrate at work or manage daily tasks that once felt easy, the changes happening in your prefrontal cortex could be the reason why. It’s a common experience that highlights estrogen’s importance for cognitive control.
+Your prefrontal cortex is the CEO of your brain—it manages focus, planning, and decision-making. Estrogen enhances the function of this area, partly by supporting the activity of dopamine, a neurotransmitter crucial for motivation and concentration. When estrogen levels drop, dopamine signaling can become less effective, making it harder to stay on task, filter out distractions, and maintain mental clarity. If you find yourself struggling to concentrate at work or manage daily tasks that once felt easy, the changes happening in your prefrontal cortex could be the reason why.
 
 ### Mechanisms of Action: Receptors and Pathways
 
@@ -62,8 +62,6 @@ Hormonal changes, such as those experienced during **menopause**, can lead to co
 One potential treatment for brain shrinkage in women is hormone therapy, which involves supplementing estrogen levels to help maintain neural connections and cognitive functions. While hormone therapy may not be suitable for every woman, it is an option to consider for those experiencing cognitive decline due to hormonal imbalances.
 
 In addition to hormone therapy, there are lifestyle interventions that women can implement to support their brain health. These interventions may include regular exercise, a healthy diet, adequate sleep, and stress management techniques. By taking a proactive approach to their brain health, women can help protect their neural connections and cognitive functions as they age.
-
-Overall, estrogen plays a crucial role in maintaining neural connections and cognitive functions in women. By understanding the connection between estrogen levels and brain health, women can take steps to support their brain health as they age. Whether through hormone therapy or lifestyle interventions, it is important for women to prioritize their brain health and seek support if they are experiencing cognitive decline due to hormonal imbalances.
 
 ### Building New Brain Connections (Synaptogenesis)
 
@@ -103,7 +101,7 @@ If you’ve found yourself struggling to find the right word or forgetting why y
 
 #### Changes in Brain Metabolism (Hypometabolism)
 
-Think of your brain as the energy-hungry command center of your body. Estrogen plays a vital role in helping your brain cells produce the energy they need to function optimally. When estrogen levels decline, so does the brain’s metabolic rate—a state known as hypometabolism. This slowdown in energy production can directly contribute to cognitive decline, affecting the very areas of the brain responsible for memory and sharp thinking. According to scientific studies, this metabolic shift is a key reason why cognitive tasks can feel more difficult during menopause. It’s not that you’ve lost your edge; it’s that your brain is working with less fuel, making it harder to perform at the level you’re used to.
+Think of your brain as the energy-hungry command center of your body. Estrogen plays a vital role in helping your brain cells produce the energy they need to function optimally. When estrogen levels decline, so does the brain’s metabolic rate—a state known as hypometabolism. This slowdown in energy production can directly contribute to cognitive decline, affecting the very areas of the brain responsible for memory and sharp thinking. According to scientific studies, this metabolic shift is a key reason why cognitive tasks can feel more difficult during menopause.
 
 #### The Difference Between Natural and Surgical Menopause
 
@@ -123,8 +121,7 @@ In addition to hormone therapy, there are lifestyle interventions that women can
 
 ### The Link to Alzheimer’s Disease
 
-The connection between estrogen and brain health becomes particularly clear when we look at Alzheimer’s disease. It’s a startling fact that nearly two-thirds of Alzheimer’s patients are women, and researchers believe hormonal changes play a significant role. The sharp decline in estrogen that occurs during menopause is thought to be a major contributor to this increased risk. This isn’t just a coincidence; it points to estrogen’s powerful neuroprotective qualities. Understanding this link is the first step in taking proactive measures to protect your cognitive health as you age, highlighting why managing hormonal transitions is about more than just hot flashes and mood swings—it’s about long-term brain wellness.
-
+The connection between estrogen and brain health becomes particularly clear when we look at Alzheimer’s disease. It’s a startling fact that nearly two-thirds of Alzheimer’s patients are women, and researchers believe hormonal changes play a significant role. The sharp decline in estrogen that occurs during menopause is thought to be a major contributor to this increased risk. This isn’t just a coincidence; it points to estrogen’s powerful neuroprotective qualities.
 #### Why Nearly Two-Thirds of Patients are Women
 
 The dramatic drop in estrogen during menopause is a key suspect behind women’s higher risk for Alzheimer’s. Estrogen isn’t just a reproductive hormone; it’s a multitasking chemical messenger that supports brain energy, protects neurons, and helps maintain cognitive function. When these levels plummet, the brain becomes more vulnerable to the changes that can lead to neurodegenerative diseases. According to research from Weill Cornell Medicine, this hormonal shift may be a primary reason why women are disproportionately affected, making the menopausal transition a critical period for brain health.
