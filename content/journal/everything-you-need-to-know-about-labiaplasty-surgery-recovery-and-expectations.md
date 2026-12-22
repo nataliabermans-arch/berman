@@ -24,10 +24,6 @@ author: "Dr. Jennifer Berman, MD"
 
 If you’ve been considering labiaplasty, you’re not alone. This procedure has become increasingly popular among women seeking both functional and aesthetic improvements. Dr. Berman is a **sexual health specialist** dedicated to providing you with comprehensive information about labiaplasty to help you make an informed decision.
 
-## What is Labiaplasty?
-
-Labiaplasty is a surgical procedure designed to alter the size or shape of the labia minora (the inner vaginal lips) or the labia majora (the outer vaginal lips). Women often seek this surgery to address physical discomfort, improve their confidence, or correct asymmetry. The reasons can vary widely, from discomfort during physical activities to dissatisfaction with the appearance of the genital area.
-
 ### The Procedure: What to Expect
 
 Labiaplasty is usually performed on an outpatient basis, meaning you can go home the same day. The surgery generally lasts between one to two hours. Your surgeon will start by using local anesthesia to numb the area, though some women opt for general anesthesia if they prefer to be completely unconscious.
@@ -39,8 +35,6 @@ There are a few techniques used in labiaplasty, including the trim method and th
 Post-surgery recovery is a crucial phase, and knowing what to expect can make the process smoother. For most women, the recovery period lasts about one to two weeks. During this time, it’s important to follow your surgeon’s aftercare instructions to ensure proper healing.
 
 Initially, you may experience swelling, bruising, and discomfort. This is normal and should subside as you heal. Over-the-counter pain medication is typically sufficient to manage any discomfort. It’s also essential to keep the area clean and avoid any activities that could strain the area, such as vigorous exercise or sexual activity, for a few weeks.
-
-Many women find that the initial discomfort fades within the first week, but complete healing can take up to six weeks. It’s crucial to attend follow-up appointments with your surgeon to monitor your recovery and address any concerns.
 
 ### Expectations: What Results Can You Anticipate?
 
