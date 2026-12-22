@@ -163,6 +163,9 @@ This decision is yours and yours alone. The most positive outcomes happen when a
 
 Vaginal rejuvenation is an effective solution for many concerns, but it isn’t always the only one. A dedicated and ethical specialist will always discuss the full spectrum of options with you. Many common issues, such as vaginal dryness or mild incontinence, can often be addressed with non-surgical or less invasive treatments first. For example, concerns about dryness might be resolved with hormone replacement therapy, while other issues may respond well to treatments like Forma V or Votiva. Exploring these alternatives with your doctor ensures you are choosing the most appropriate and effective path for your specific needs, rather than defaulting to a one-size-fits-all solution.
 
+### Quick In-Office Procedure
+
+The entire Aviva procedure is performed in the comfort of a clinic setting and typically takes less than an hour to complete. Only local anesthesia is used to numb the treatment area, allowing patients to remain awake and comfortable without needing general anesthesia or hospital sedation.
 
 [SCHEDULE A CONSULTATION](/contact/)
 
