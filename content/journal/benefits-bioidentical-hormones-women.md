@@ -146,8 +146,6 @@ Here are a few to get you started:
 - What form of BHRT (pills, creams, pellets) do you recommend for me, and why?
 - How soon might I start to feel a difference, and what does the follow-up care look like?
 
-A provider who is dedicated to your well-being will welcome your questions and provide clear, honest answers. Feeling confident in the expert care you’re receiving is just as important as the treatment itself.
-
 ## How to Get Started with Bioidentical Hormone Therapy
 
 Taking the first step toward balancing your hormones can feel like a huge relief. The process is more straightforward than you might think, and it’s all about finding a personalized solution that works for your body and your life. It generally involves three key phases: finding a trusted medical expert, working together to create a treatment plan, and regularly checking in to make sure you’re feeling your best. This isn’t about getting a quick fix; it’s about building a sustainable plan for your long-term wellness.
@@ -176,7 +174,5 @@ Bioidentical hormone therapy is a journey, not a destination. After your initial
 **How are bioidentical hormones administered?** There are several ways to receive bioidentical hormones, and the best method for you depends on your specific needs and lifestyle. Common options include pills, patches, creams, gels, and pellets that are inserted under the skin. Your doctor will discuss the pros and cons of each delivery method with you to determine which one fits seamlessly into your life and will provide the most consistent results.
 
 **How long will it take for me to feel a difference?** Every woman’s body is unique, so the timeline can vary. Some women start to notice improvements in symptoms like hot flashes and sleep quality within a few weeks, while for others, it might take a couple of months to feel the full effects. The process often involves some fine-tuning of your dosage, so consistent communication with your doctor during follow-up appointments is key to getting your balance just right.
-
-**Is this therapy only for women going through menopause?** While BHRT is most commonly associated with relieving menopause symptoms, it can also be beneficial for women in perimenopause or those experiencing hormonal imbalances for other reasons. Symptoms like fatigue, mood swings, brain fog, and low libido don’t always wait for menopause to begin. If you feel that your hormones are out of sync, it’s worth discussing whether BHRT could be a good fit for you, regardless of your age.
 
 **Are “bioidentical” and “natural” the same thing?** This is a common point of confusion. While bioidentical hormones are often made from plant sources like yams or soy, they are still synthesized in a lab to match your body’s hormones precisely. The term “bioidentical” refers to their chemical structure, not their origin. So, while they are designed to interact with your body in a natural way, they are still a man-made medical treatment.
