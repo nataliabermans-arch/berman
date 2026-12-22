@@ -48,6 +48,10 @@ Results from labiaplasty are usually very satisfying for women who are seeking t
 
 It’s important to have realistic expectations and understand that while labiaplasty can bring significant benefits, it’s not a procedure for everyone. Some women may not experience the desired results, or they might have specific concerns about the outcome. Open communication with your surgeon about your goals and expectations is key to achieving a satisfactory result.
 
+### How the Technology Works
+
+Aviva uses Radiofrequency Assisted Lipolysis (RFAL) technology to gently heat and remodel external and internal vulvar tissues. A specialized thin cannula is inserted just beneath the numbed skin through a tiny entry point to deliver controlled thermal energy, which contracts existing fibers and stimulates natural collagen and elastin production without cutting away tissue.
+
 **Contact Us Today!**
 
 Labiaplasty is a personal decision and one that should be made with careful consideration and consultation with a qualified specialist. The Berman Women’s Wellness Center is a renowned **labiaplasty center in Los Angeles** where Dr. Berman guides you through every step of the process. From initial consultation to post-surgery recovery, we are dedicated to providing expert care and support.
