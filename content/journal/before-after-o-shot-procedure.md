@@ -22,7 +22,7 @@ Stronger orgasms, an end to embarrassing bladder leaks, and renewed natural lubr
 
 ## Quick Summary
 
-- The O-Shot, also known as the Orgasm Shot, is a procedure that uses platelet-rich plasma (PRP) prepared from a patient's own blood.
+- The O-Shot uses platelet-rich plasma (PRP) prepared from a sample of your blood.
 - The PRP is injected into selected areas of the vaginal or clitoral region, depending on the provider's treatment approach.
 - The procedure is marketed for concerns involving sexual function, sensitivity, vaginal lubrication, and urinary leakage.
 - Research into PRP injections for female sexual function is developing. A small randomized controlled trial published in 2026 reported encouraging early findings, but the evidence is not yet sufficient to guarantee specific outcomes.
@@ -109,7 +109,7 @@ Follow the specific instructions provided by your treating clinician. Do not ass
 
 ### What to Avoid Before Your Procedure
 
-Do not stop prescribed blood-thinning medication or other medication on your own before an O-Shot appointment. Although some medicines can affect bleeding or bruising, stopping them without medical guidance may create serious health risks. Ask the prescribing clinician and the provider performing the procedure whether any medication adjustments are appropriate.
+Never stop a prescription medication, including a blood thinner, without your prescriber's approval. Tell Dr. Berman about every medication and supplement you take, and ask before stopping aspirin, ibuprofen, or naproxen, especially if a doctor recommended it. Avoid alcohol and smoking for a few days before and after treatment, and stop vaginal creams, gels, or douches three days before unless your prescriber directs otherwise.
 
 Also ask whether you should temporarily avoid alcohol, smoking, vaginal creams, gels, or other products before treatment. These instructions may depend on your medical history and the provider's protocol.
 
@@ -151,7 +151,7 @@ Because the results are long-lasting but not permanent, many women choose to sch
 
 ## Is the O-Shot Safe? What You Need to Know
 
-The O-Shot involves injections of platelet-rich plasma (PRP) into sensitive genital tissue, so it should not automatically be considered risk-free simply because the PRP comes from the patient's own blood. Early research has reported generally mild side effects in some studies, but the available evidence is not sufficient to establish the long-term safety and effectiveness of every O-Shot technique or treatment protocol.
+The O-Shot involves injections, so it carries risks. Using your own blood lowers the chance of an allergic reaction to the PRP, but it does not remove the risk of pain, bleeding, bruising, swelling, infection, or changes in sensation. Numbing medicine can also cause reactions. Contact your provider if symptoms are severe or get worse.
 
 ### Understanding Common O-Shot Safety Claims
 
