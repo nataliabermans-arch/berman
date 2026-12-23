@@ -248,5 +248,5 @@ Morpheus 8 can be used on the face and neck, and on loose skin on areas such as 
 
 ## Conclusion
 
-Morpheus 8 combines microneedling and radiofrequency energy to rebuild collagen and help you feel confident in your skin, on the face and the body alike. Your results and safety depend on choosing a skilled, licensed provider. If you're ready to take the next step, you can reserve a [Morpheus 8 appointment](m/contact/) with Dr. Jennifer R. Berman.
+Morpheus 8 combines microneedling and radiofrequency energy to rebuild collagen and help you feel confident in your skin, on the face and the body alike. Your results and safety depend on choosing a skilled, licensed provider. If you're ready to take the next step, you can reserve a [Morpheus 8 appointment](/contact/) with Dr. Jennifer R. Berman.
 
