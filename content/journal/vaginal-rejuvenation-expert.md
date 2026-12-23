@@ -74,48 +74,9 @@ These physical shifts can have a ripple effect, impacting everything from your d
 
 As a leading authority in women’s sexual health, Dr. Berman seeks innovative, new ways to help her patients look and feel their best, from the inside and out. Please call 310-772-0072 to schedule your consultation with Dr. Berman. We look forward to helping you explore your options for vaginal rejuvenation and facilitating a lasting, positive change in your life.
 
-## **Surgical Methods of Vaginal Rejuvenation**
+## Does Dr. Berman Offer Labiaplasty?
 
-Female genital cosmetic surgery, vulvovaginal plastic surgery, designer vaginal surgery, female genital rejuvenation surgery all refers to a broad category of aesthetic and functional treatments for the vulvo-vaginal area. Surgical vaginal rejuvenation involves the use of general and/or local anesthesia and requires patients to be sedated while the surgeon performs the treatment. Specific vaginal rejuvenation procedures include:
-
-- Labiaplasty (Major and Menora)
-- Monsplasty
-- Perineal Repair
-- Clitoral Hood Reduction
-
-Surgery is considered an appropriate option for women with excess skin on the labia (majora and menorah) and clitoral hood as well as excess fat in the mons pubic region. For many patients, however, a surgical procedure, with six weeks downtime, is not a viable option. Here’s the good news. Today, with advances in medical technology, the vaginal rejuvenation treatment options now include minimally invasive, nonsurgical treatments that use radiofrequency heat, laser energy, micro needling with energy, HIFEM energy and electrical stimulation to shrink, lift, and tighten loose skin. These minimally invasive vaginal rejuvenation modalities are safe, effective and allow for quick recovery time.
-
-### Labiaplasty Techniques
-
-One of the most well-known surgical options is labiaplasty. This procedure is designed to change the size or shape of the labia—either the inner lips (labia minora) or the outer lips (labia majora). Women choose to have a labiaplasty for a variety of personal reasons. For some, it’s about physical comfort; elongated labia can sometimes cause chafing, twisting, or discomfort during exercise, intimacy, or when wearing certain types of clothing. For others, the motivation is aesthetic, aiming for a look that makes them feel more confident. The procedure is tailored to each individual’s anatomy and desired outcome, focusing on creating a result that feels natural and comfortable for them.
-
-#### Laser Reduction and Reshaping
-
-Modern surgical techniques often incorporate advanced tools, and lasers are a great example. In the context of vaginal rejuvenation, laser procedures can be used for precise tissue reshaping and tightening. Laser Vaginal Rejuvenation, for instance, is a specific surgical method that aims to tighten the vaginal canal, which can enhance sexual sensation and provide better support for the bladder, sometimes helping with mild stress urinary incontinence. The laser’s energy promotes collagen remodeling, leading to firmer tissue. While this is a surgical approach, similar results for tissue tightening can often be achieved with non-surgical, energy-based treatments like Votiva, which uses radiofrequency to achieve its effects with minimal downtime.
-
-### Perineoplasty
-
-The perineum is the area of skin and muscle between the vaginal opening and the anus, and it can be significantly affected by childbirth. A perineoplasty is a surgical procedure designed to repair and reconstruct this area. It’s often sought by women who have experienced tearing during delivery or feel that the vaginal opening has become too wide or lax. By repairing the underlying muscles and removing excess skin, a perineoplasty can restore the structure and tightness of the vaginal entrance. This can not only improve the cosmetic appearance of the area but also enhance friction and sensation during intercourse for both partners.
-
-### Other Procedures for the Outer Vaginal Area
-
-Beyond the labia and the vaginal canal, several other procedures focus on refining the appearance and contour of the entire external genital region, known as the vulva.
-
-#### Liposculpturing of the Mons Pubis
-
-The mons pubis is the fleshy mound located over the pubic bone. For some women, this area can have excess fatty tissue that creates a bulge, which might be more noticeable in tight clothing like leggings or swimsuits. Liposculpturing of the mons pubis is a procedure that specifically targets and removes this excess fat. It’s a form of liposuction that contours the area to create a flatter, smoother profile. The goal is to create a shape that is more in proportion with the rest of the lower abdomen and vulva, helping women feel more comfortable and confident in their bodies.
-
-#### Suprapubic Lift
-
-A suprapubic lift, also known as a monsplasty, addresses sagging skin and tissue in the pubic area. This sagging can happen as a result of aging, significant weight loss, or pregnancy. Unlike liposculpturing, which only removes fat, a suprapubic lift involves removing excess skin and tightening the underlying tissues to lift the entire mons pubis. This creates a firmer, more toned, and more youthful appearance for the whole area. It’s a more comprehensive procedure that provides a solution when skin laxity, not just excess fat, is the primary concern for a patient.
-
-#### Labia Majora Augmentation
-
-While many procedures focus on reduction, some women are concerned with a loss of volume in the outer labia (labia majora). Aging and hormonal changes can cause this area to appear deflated or wrinkled. Labia majora augmentation is a procedure designed to restore a fuller, plumper appearance. This is typically done through fat transfer, where a small amount of fat is taken from another area of the body, like the thighs or abdomen, purified, and then carefully injected into the labia majora. This adds volume and smooths the skin, creating a more youthful and rejuvenated look.
-
-### Combining Surgical Procedures for Comprehensive Results
-
-Every woman’s body is unique, and so are her aesthetic and functional goals. Because of this, it’s common for a surgeon to combine several procedures to achieve a comprehensive and harmonious result. For example, a woman might choose to have a labiaplasty to reduce the inner labia, a clitoral hood reduction for better symmetry, and a perineoplasty to tighten the vaginal opening, all within the same surgical session. This customized approach ensures that all of a patient’s concerns are addressed at once. A thorough consultation is key to developing a personalized treatment plan that aligns with your specific needs, and exploring all services available can help you understand your options.
+No. Dr. Berman does not offer labiaplasty. Her practice can discuss nonsurgical options based on your symptoms and goals.
 
 ## **The Benefits of Vaginal Rejuvenation with Dr. Jennifer Berman**
 
@@ -250,7 +211,7 @@ Whether you need pelvic floor tightening, tissue remodeling, and/or improvement 
 
 ### **Is Vaginal Rejuvenation safe?**
 
-Dr. Jennifer Berman’s Vaginal rejuvenation treatments are all FDA approved, and medically proven to be safe and effective options. Her treatments are all minimally invasive and provide results that you can see AND feel.
+All procedures carry risks. [The FDA warns](https://www.fda.gov/medical-devices/safety-communications/fda-warns-against-use-energy-based-devices-perform-vaginal-rejuvenation-or-vaginal-cosmetic) that the safety and effectiveness of energy-based devices for vaginal "rejuvenation" have not been established. It has not cleared or approved these devices for that use or for vaginal symptoms related to menopause, urinary incontinence, or sexual function. Reported risks include burns, scarring, pain during sex, and chronic pain.
 
 ### **How long does Vaginal Rejuvenation take?**
 
