@@ -120,25 +120,21 @@ For women experiencing related pelvic or urinary health concerns, the [Pelvic & 
 
 ## Moisturizing Treatments for Vaginal Dryness
 
-If you’re experiencing vaginal dryness, it’s not something you have to live with. we offer several non-invasive treatments to help. Here’s a look at three popular options:
+The right option depends on the cause of your dryness. Three device-based treatments are described below. Comfort and results vary, and more than one session may be needed.
 
 ### V-Tone
 
-V-Tone is a great option if you’re looking to restore vaginal tone and natural lubrication. This treatment uses electrical muscle stimulation (EMS) to strengthen the [pelvic floor](/services/pelvic-urinary/) muscles. It’s particularly helpful if you’ve noticed dryness along with incontinence or vaginal laxity.
-
-How it works is simple: the gentle electrical pulses stimulate your muscles, improving circulation and encouraging your body to produce natural lubrication. It’s a painless, quick, and easy treatment with no downtime, allowing you to go about your day right after.
+V-Tone uses electrical muscle stimulation to strengthen the [pelvic floor](/services/pelvic-urinary/) muscles. It is noninvasive, but its benefit for dryness is not well established.
 
 ### FormaV
 
-FormaV is another excellent option for [vaginal rejuvenation](/services/vaginal-rejuvenation/). This treatment uses radiofrequency energy to stimulate collagen production in the vaginal walls. The result? Improved elasticity, moisture, and overall vaginal health.
-
-The procedure is painless, and many women report noticing improvements in moisture levels after just one session. FormaV can also enhance sexual pleasure and reduce discomfort during intercourse, making it a fantastic all-around treatment.
+FormaV uses radiofrequency energy to heat vaginal tissue with the goal of stimulating collagen. Some women report better moisture and comfort.
 
 ### EmFemme 360
 
-EmFemme 360 is a next-level vaginal wellness treatment. Using electromagnetic energy, it targets the deep layers of vaginal tissue, promoting collagen production and restoring moisture. This treatment is particularly effective for those dealing with more severe cases of vaginal dryness or laxity.
+EmFemme 360 uses radiofrequency heat and involves no needles or surgery.
 
-Like our other treatments, EmFemme 360 is non-invasive, with no needles or surgery involved. It’s also a quick procedure, allowing you to resume your regular activities immediately afterward.
+The FDA has not cleared or approved energy-based devices, such as radiofrequency devices, to treat vaginal symptoms related to menopause. Discuss benefits and risks with your provider.
 
 ## Why Choose Berman Women’s Wellness Center?
 
@@ -146,12 +142,9 @@ At the Berman Women’s Wellness Center, we believe in addressing women’s heal
 
 Our team is experienced, compassionate, and committed to providing personalized care. Whether you’re struggling with vaginal dryness due to hormonal changes, stress, or other health concerns, we’re here to help you find a solution that works for you.
 
-### Take the Next Step Toward Comfort!
+### Take the Next Step Toward Comfort
 
-With modern **vaginal dryness treatments** like V-Tone, FormaV, andEmFemme 360**,** relief is just around the corner. These treatments can restore natural moisture, improve your comfort, and enhance your overall vaginal health. And best of all? They’re quick, painless, and non-invasive.
-
-If you’re ready to say goodbye to vaginal dryness, contact the Berman Women’s Wellness Center today to schedule a consultation. Let us help you get back to feeling like yourself again.
-
+V-Tone, FormaV, and EmFemme 360 are noninvasive options you can ask about. A consultation can help identify the cause of your dryness and which approach, if any, fits you.
 
 ## Frequently Asked Questions
 
@@ -177,11 +170,5 @@ Yes. Diabetes and certain autoimmune conditions may contribute to vaginal drynes
 
 ## Conclusion
 
-Vaginal dryness can develop for several reasons, including hormonal changes, medications, stress, and underlying medical conditions. Although it is commonly associated with menopause, it can also affect women after childbirth, during breastfeeding, and at other stages of life.
-
-Understanding the underlying cause is an important step toward addressing vaginal dryness. Hormonal changes, medication-related effects, psychological factors, and medical conditions can each contribute to reduced natural lubrication.
-
-This article also discusses V-Tone, FormaV, and EmFemme 360 as non-invasive vaginal wellness treatments. However, their effectiveness for vaginal dryness should be evaluated carefully because advertised treatment benefits do not automatically establish clinical effectiveness.
-
-If vaginal dryness is affecting your comfort or quality of life, a consultation with a qualified healthcare professional can help identify possible causes and discuss appropriate options. You can also explore the [Vaginal Rejuvenation Service](/services/vaginal-rejuvenation/) at Berman Women's Wellness Center to learn more about the available services.
+Vaginal dryness can result from hormonal changes, medications, stress, or medical conditions, and the right care depends on the cause. If dryness affects your comfort, you can explore [vaginal rejuvenation care in Beverly Hills](/services/vaginal-rejuvenation/) and discuss your options with Dr. Berman.
 
