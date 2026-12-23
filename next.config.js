@@ -12,7 +12,13 @@ const spreadsheetRedirects = [
       "https://bermansexualhealth.com/new-study-shows-how-womens-sex-life-declines-post-menopause/",
     permanent: true,
   },
-
+    {
+    source:
+      "/everything-you-need-to-know-about-labiaplasty-surgery-recovery-and-expectations/",
+    destination:
+      "https://bermansexualhealth.com/services/vaginal-rejuvenation/",
+    permanent: true,
+  },
     {
     source:
       "/aviva-plastic-surgery-reviews/",
